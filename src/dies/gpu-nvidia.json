@@ -694,6 +694,173 @@
         "NVIDIA Blackwell GeForce Specs",
         "Wikipedia GeForce RTX 50 Series"
       ]
+    },
+    {
+      "id": "nvidia-gp100",
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "codename": "GP100",
+      "stepping": null,
+      "architecture": "Pascal",
+      "role": "gpu_hbm_package",
+      "process": {
+        "foundry": "TSMC",
+        "node": "16nm FF+"
+      },
+      "transistors_billion": 15.3,
+      "dimensions": {
+        "area_mm2": 610.0,
+        "measured_area_mm2": 618.07,
+        "length_mm": 27.47,
+        "width_mm": 22.5,
+        "precision": "measured",
+        "note": "Fritzchens Fritz 顯微實測 27.471 × 22.499 mm（618.1 mm²），官方標稱 610 mm²；採 CoWoS-S 無頂蓋封裝搭配 4 顆 HBM2。"
+      },
+      "release_year": 2016,
+      "notes": "Pascal 資料中心與專業運算旗艦，用於 Tesla P100 與 Quadro GP100。",
+      "sources": [
+        "NVIDIA Pascal GP100 Whitepaper",
+        "Fritzchens Fritz / VLSI.kr (GP100 die shot)"
+      ]
+    },
+    {
+      "id": "nvidia-gv100",
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "codename": "GV100",
+      "stepping": null,
+      "architecture": "Volta",
+      "role": "gpu_hbm_package",
+      "process": {
+        "foundry": "TSMC",
+        "node": "12nm FFN"
+      },
+      "transistors_billion": 21.1,
+      "dimensions": {
+        "area_mm2": 815.0,
+        "measured_area_mm2": null,
+        "length_mm": null,
+        "width_mm": null,
+        "precision": "area_only",
+        "note": "官方標稱面積 815 mm²，貼近 26 × 33 mm 光罩極限；搭配 4 顆 HBM2 於 CoWoS-S 無頂蓋封裝（網傳 28.6 × 28.5 mm 為不合光罩寬度之開根號推算，故嚴格標記 area_only）。"
+      },
+      "release_year": 2017,
+      "notes": "Volta 旗艦核心，用於 Tesla V100、Quadro GV100 與消費收藏級 TITAN V。",
+      "sources": [
+        "NVIDIA Volta GV100 Architecture Whitepaper"
+      ]
+    },
+    {
+      "id": "nvidia-ga100",
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "codename": "GA100",
+      "stepping": null,
+      "architecture": "Ampere",
+      "role": "gpu_hbm_package",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N7"
+      },
+      "transistors_billion": 54.2,
+      "dimensions": {
+        "area_mm2": 826.0,
+        "measured_area_mm2": 829.78,
+        "length_mm": 32.35,
+        "width_mm": 25.65,
+        "precision": "measured",
+        "note": "Kurnal Insights 實測 32.35 × 25.65 mm（829.78 mm²），幾乎吃滿 33 × 26 mm 單光罩極限；CoWoS-S 中介層約 1,700 mm²，配 6 個 HBM 槽位（A100 啟用 5 顆＋1 結構假晶片）。"
+      },
+      "release_year": 2020,
+      "notes": "Ampere 資料中心旗艦，用於 A100、A800 與 A30。",
+      "sources": [
+        "NVIDIA Ampere GA100 Architecture Whitepaper",
+        "Kurnal Insights (GA100 metrology)"
+      ]
+    },
+    {
+      "id": "nvidia-gh100",
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "codename": "GH100",
+      "stepping": null,
+      "architecture": "Hopper",
+      "role": "gpu_hbm_package",
+      "process": {
+        "foundry": "TSMC",
+        "node": "4N"
+      },
+      "transistors_billion": 80.0,
+      "dimensions": {
+        "area_mm2": 814.0,
+        "measured_area_mm2": null,
+        "length_mm": null,
+        "width_mm": null,
+        "precision": "area_only",
+        "note": "官方標稱 814 mm²，CoWoS-S 中介層約 2,500 mm²，兩側共 6 個 HBM 槽位（H100 啟用 5 顆、H100 NVL / H200 全開 6 顆），採無頂蓋金屬強化環封裝。"
+      },
+      "release_year": 2022,
+      "notes": "Hopper AI 旗艦核心，涵蓋 H100、H200、H800 與 Grace Hopper GH200。",
+      "sources": [
+        "NVIDIA Hopper Architecture Whitepaper",
+        "SemiAnalysis / ServeTheHome H100 Teardowns"
+      ]
+    },
+    {
+      "id": "nvidia-gb102-dc",
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "codename": "Blackwell DC Compute Die (GB102 / GB100 Half)",
+      "stepping": null,
+      "architecture": "Blackwell Data Center",
+      "role": "gpu_gcd",
+      "process": {
+        "foundry": "TSMC",
+        "node": "4NP"
+      },
+      "transistors_billion": 104.0,
+      "dimensions": {
+        "area_mm2": 800.0,
+        "measured_area_mm2": null,
+        "length_mm": null,
+        "width_mm": null,
+        "precision": "area_only",
+        "note": "單顆達光罩極限（約 800 mm²、104B 電晶體）；每組 B200 / GB200 / B300 透過 10 TB/s NV-HBI 矽橋並聯 2 顆構成單一邏輯 GPU（208B 電晶體＋8 顆 HBM3e），採 CoWoS-L 無頂蓋直觸水冷。"
+      },
+      "release_year": 2024,
+      "notes": "Blackwell 資料中心運算晶粒，成對用於 HGX B200、GB200、B300 與 GB300。",
+      "sources": [
+        "NVIDIA Blackwell Architecture Technical Brief",
+        "TechInsights / SemiAnalysis CoWoS-L Reports"
+      ]
+    },
+    {
+      "id": "nvidia-gr100-dc",
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "codename": "Rubin Compute Die (R100 / GR100 Half)",
+      "stepping": null,
+      "architecture": "Rubin",
+      "role": "gpu_gcd",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N3 / N3P"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": null,
+        "measured_area_mm2": null,
+        "length_mm": null,
+        "width_mm": null,
+        "precision": "area_only",
+        "note": "2026 年下半年量產之 Vera Rubin 平台運算晶粒（單顆近光罩極限面積未公開）；每組封裝含 2 顆運算晶粒＋獨立 I/O 晶粒＋8 顆 12-Hi HBM4（總計約 336B 電晶體）。"
+      },
+      "release_year": 2026,
+      "notes": "用於 2026 年 NVIDIA Vera Rubin（VR200 NVL72）資料中心機櫃平台。",
+      "sources": [
+        "NVIDIA GTC 2026 Vera Rubin Disclosures",
+        "SemiAnalysis / ServeTheHome (2026)"
+      ]
     }
   ]
 }

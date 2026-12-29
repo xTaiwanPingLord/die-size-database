@@ -119,6 +119,151 @@
       ]
     },
     {
+      "id": "intel-lga2066",
+      "name": "Intel LGA 2066 (Socket R4)",
+      "vendor": "Intel",
+      "platform": "workstation",
+      "category": "cpu",
+      "socket": "LGA 2066",
+      "has_ihs": true,
+      "substrate_mm": {
+        "length": 52.5,
+        "width": 45.0
+      },
+      "ihs": {
+        "shape": "rectangular",
+        "outer_length_mm": 40.5,
+        "outer_width_mm": 36.74,
+        "contact_length_mm": 40.5,
+        "contact_width_mm": 36.74,
+        "thickness_mm": null,
+        "z_height_from_pcb_mm": null,
+        "mounting_pattern_mm": "80 × 80",
+        "notes": "基板 52.5 × 45.0 mm，標準兩階式頂蓋上方平面冷卻區為 40.5 × 36.74 mm（大型 Xeon W 封裝平面為 45.5 × 36.74 mm；Thermal Grizzly KryoSheet 建議 38 × 38 mm），與 LGA 2011 共用 80 × 80 mm 散熱器孔距。"
+      },
+      "notes": "對應 Intel Core-X（Skylake-X / Cascade Lake-X）與 Xeon W-2100 / W-2200 系列。",
+      "sources": [
+        "Intel Core-X / Xeon W Datasheet",
+        "Thermal Grizzly KryoSheet Compatibility Chart"
+      ]
+    },
+    {
+      "id": "intel-lga3647",
+      "name": "Intel LGA 3647 (Socket P0)",
+      "vendor": "Intel",
+      "platform": "server",
+      "category": "cpu",
+      "socket": "LGA 3647",
+      "has_ihs": true,
+      "substrate_mm": {
+        "length": 76.0,
+        "width": 56.5
+      },
+      "ihs": {
+        "shape": "rectangular",
+        "outer_length_mm": 70.0,
+        "outer_width_mm": 56.0,
+        "contact_length_mm": 68.0,
+        "contact_width_mm": 51.0,
+        "thickness_mm": null,
+        "z_height_from_pcb_mm": null,
+        "mounting_pattern_mm": "Square ILM (79×76) / Narrow ILM (95×68)",
+        "notes": "基板 76.0 × 56.5 mm；獨立頂蓋 CAD 屬 NDA，業界散熱參考尺寸：Noctua DX-3647 銅底 70.0 × 56.0 mm，Thermal Grizzly 預裁導熱片 68.0 × 51.0 mm。注意有 Square 與 Narrow 兩種不相容孔距。"
+      },
+      "notes": "對應 1st / 2nd Gen Xeon Scalable（Skylake-SP / Cascade Lake-SP）與 Xeon W-3175X。",
+      "sources": [
+        "Intel Xeon Scalable TMSDG (Doc 336063)",
+        "Noctua DX-3647 / Thermal Grizzly Specs"
+      ]
+    },
+    {
+      "id": "intel-lga4189",
+      "name": "Intel LGA 4189 (Socket P+)",
+      "vendor": "Intel",
+      "platform": "server",
+      "category": "cpu",
+      "socket": "LGA 4189",
+      "has_ihs": true,
+      "substrate_mm": {
+        "length": 77.5,
+        "width": 56.5
+      },
+      "ihs": {
+        "shape": "rectangular",
+        "outer_length_mm": 70.0,
+        "outer_width_mm": 56.0,
+        "contact_length_mm": 68.0,
+        "contact_width_mm": 51.0,
+        "thickness_mm": null,
+        "z_height_from_pcb_mm": null,
+        "mounting_pattern_mm": "LGA 4189 Unified Bolster (4× Torx T30)",
+        "notes": "基板較 LGA 3647 拉長 1.5 mm 為 77.5 × 56.5 mm；散熱參考接觸面為 Noctua DX-4189 70.0 × 56.0 mm / KryoSheet 68.0 × 51.0 mm。"
+      },
+      "notes": "對應 3rd Gen Xeon Scalable（Ice Lake-SP / Cooper Lake）與 Xeon W-3300 工作站系列。",
+      "sources": [
+        "Intel 3rd Gen Xeon TMSDG",
+        "Noctua DX-4189 / Thermal Grizzly Specs"
+      ]
+    },
+    {
+      "id": "intel-lga4677-4710",
+      "name": "Intel LGA 4677 / LGA 4710 (Socket E / E2)",
+      "vendor": "Intel",
+      "platform": "server",
+      "category": "cpu",
+      "socket": "LGA 4677 / LGA 4710",
+      "has_ihs": true,
+      "substrate_mm": {
+        "length": 77.5,
+        "width": 56.5
+      },
+      "ihs": {
+        "shape": "rectangular",
+        "outer_length_mm": 70.0,
+        "outer_width_mm": 56.0,
+        "contact_length_mm": 68.0,
+        "contact_width_mm": 51.0,
+        "thickness_mm": null,
+        "z_height_from_pcb_mm": null,
+        "mounting_pattern_mm": "Socket E / E2 Unified (4× Torx T30)",
+        "notes": "LGA 4677（Socket E）與 LGA 4710（Socket E2）共用 77.5 × 56.5 mm 封裝外框與散熱器扣具（Noctua DX-4677 70.0 × 56.0 mm / KryoSheet 68.0 × 51.0 mm），依核心類別搭配不同載具（E1A/E1B/E1C、E2A/E2B）。"
+      },
+      "notes": "涵蓋 Sapphire Rapids、Emerald Rapids、Xeon W-2400/2500/3400/3500 及 Xeon 6 6700E/6700P/6500P。",
+      "sources": [
+        "Intel 4th/5th Gen Xeon & Xeon 6 TMSDG",
+        "Noctua DX-4677 / Thermal Grizzly Specs"
+      ]
+    },
+    {
+      "id": "intel-lga7529",
+      "name": "Intel LGA 7529 (Socket BR / Birch Stream-AP)",
+      "vendor": "Intel",
+      "platform": "server",
+      "category": "cpu",
+      "socket": "LGA 7529",
+      "has_ihs": true,
+      "substrate_mm": {
+        "length": 104.5,
+        "width": 70.5
+      },
+      "ihs": {
+        "shape": "rectangular",
+        "outer_length_mm": 100.0,
+        "outer_width_mm": 68.0,
+        "contact_length_mm": 100.0,
+        "contact_width_mm": 68.0,
+        "thickness_mm": null,
+        "z_height_from_pcb_mm": null,
+        "mounting_pattern_mm": "Socket BR (4× Torx T30, BR1A Carrier)",
+        "notes": "目前 x86 領域最巨型的單路插槽封裝之一：基板達 104.5 × 70.5 mm（插座外框 112.5 × 75.5 mm），近全封裝大面積矩形金屬頂蓋（原廠 CAD 屬 NDA，此處外框參考 ~100 × 68 mm 級距，需專用訂製導熱材料或 OEM 預印 TIM），支援 500W+ TDP。"
+      },
+      "notes": "對應 Intel Xeon 6900P（Granite Rapids-AP，最多 3 顆 Compute Tile + 2 顆 I/O Tile）與客製化 Xeon 6900E。",
+      "sources": [
+        "TE Connectivity Socket BR (LGA 7529) Datasheet",
+        "Intel Xeon 6900 Mechanical Specifications"
+      ]
+    },
+    {
       "id": "amd-am4",
       "name": "AMD Socket AM4",
       "vendor": "AMD",
@@ -173,6 +318,93 @@
       "sources": [
         "AMD Socket AM5 Thermal & Mechanical Guidelines",
         "Igor's LAB / Thermal Grizzly AM5 Measurements"
+      ]
+    },
+    {
+      "id": "amd-sp3-str4",
+      "name": "AMD Socket SP3 / sTR4 / sTRX4 / sWRX8",
+      "vendor": "AMD",
+      "platform": "workstation",
+      "category": "cpu",
+      "socket": "SP3 / sTR4 / sTRX4 / sWRX8",
+      "has_ihs": true,
+      "substrate_mm": {
+        "length": 75.4,
+        "width": 58.5
+      },
+      "ihs": {
+        "shape": "rectangular",
+        "outer_length_mm": 70.0,
+        "outer_width_mm": 56.0,
+        "contact_length_mm": 68.0,
+        "contact_width_mm": 51.0,
+        "thickness_mm": null,
+        "z_height_from_pcb_mm": null,
+        "mounting_pattern_mm": "SP3 / TR4 Rectangular",
+        "notes": "LGA 4094 超大型矩形封裝（基板 75.4 × 58.5 mm）；原廠 CAD 圖受 NDA 保護，業界散熱參考尺寸：Noctua TR4-SP3 銅底 70.0 × 56.0 mm，Thermal Grizzly KryoSheet / Carbonaut 頂蓋平坦面專用規格為 68.0 × 51.0 mm。"
+      },
+      "notes": "涵蓋 Threadripper 1000～3000、Threadripper PRO 3000WX / 5000WX 及 EPYC 7001 / 7002 / 7003 系列。",
+      "sources": [
+        "AMD SP3 / sTR4 / sTRX4 / sWRX8 Platform Specs",
+        "Thermal Grizzly (TG-KS-68-51) / Noctua TR4-SP3 Specs"
+      ]
+    },
+    {
+      "id": "amd-str5-sp6",
+      "name": "AMD Socket sTR5 / SP6",
+      "vendor": "AMD",
+      "platform": "workstation",
+      "category": "cpu",
+      "socket": "sTR5 / SP6",
+      "has_ihs": true,
+      "substrate_mm": {
+        "length": 75.4,
+        "width": 58.5
+      },
+      "ihs": {
+        "shape": "rectangular",
+        "outer_length_mm": 70.0,
+        "outer_width_mm": 56.0,
+        "contact_length_mm": 68.0,
+        "contact_width_mm": 51.0,
+        "thickness_mm": null,
+        "z_height_from_pcb_mm": null,
+        "mounting_pattern_mm": "sTR5 / SP6 (High-Pressure)",
+        "notes": "LGA 4844 封裝，外觀沿用 75.4 × 58.5 mm 基板與 68.0 × 51.0 mm 平坦頂蓋接觸區（注意 sTR5 與 SP6 同尺寸，並非較寬的 SP5！但扣具下壓力需求高於舊代 sTRX4）。"
+      },
+      "notes": "涵蓋 Threadripper 7000 / PRO 7000WX、Threadripper 9000 / PRO 9000WX（Shimada Peak）與 EPYC 8004 Siena。",
+      "sources": [
+        "AMD sTR5 / SP6 Mechanical Specs",
+        "Thermal Grizzly (TG-KS-68-51) / Noctua TR5-SP6 Specs"
+      ]
+    },
+    {
+      "id": "amd-sp5",
+      "name": "AMD Socket SP5",
+      "vendor": "AMD",
+      "platform": "server",
+      "category": "cpu",
+      "socket": "SP5",
+      "has_ihs": true,
+      "substrate_mm": {
+        "length": 75.4,
+        "width": 72.0
+      },
+      "ihs": {
+        "shape": "rectangular",
+        "outer_length_mm": 75.0,
+        "outer_width_mm": 72.0,
+        "contact_length_mm": 75.0,
+        "contact_width_mm": 72.0,
+        "thickness_mm": null,
+        "z_height_from_pcb_mm": null,
+        "mounting_pattern_mm": "SP5 Server ILM (119.3 × 92.9 SRM)",
+        "notes": "LGA 6096 巨無霸伺服器封裝（基板 75.4 × 72.0 mm，比 SP3 / sTR5 寬了 13.5 mm）；Thermal Grizzly KryoSheet SP5 專用參考尺寸為 75.0 × 72.0 mm。"
+      },
+      "notes": "涵蓋 EPYC 9004（Genoa / Bergamo）與 EPYC 9005（Turin / Turin Dense），最多可容納 16 顆 CCD + 1 顆 sIOD。",
+      "sources": [
+        "Foxconn FIT Socket SP5 Mechanical Specs",
+        "Thermal Grizzly SP5 KryoSheet Spec"
       ]
     },
     {
@@ -396,6 +628,21 @@
       "notes": "掌機專用客製化 SoC / APU 裸晶封裝（如 Steam Deck、Nintendo Switch / Switch 2），無 CPU 頂蓋，採裸晶直觸散熱片或銅管（Switch 外部另覆金屬屏蔽／均熱罩）。",
       "sources": [
         "iFixit / Geekerwan / Fritzchens Fritz Handheld Teardowns"
+      ]
+    },
+    {
+      "id": "gpu-datacenter-cowos",
+      "name": "Data Center AI / HPC Accelerator (CoWoS / OAM / SXM / PCIe)",
+      "vendor": "Universal",
+      "platform": "server",
+      "category": "gpu",
+      "socket": "SXM / OAM / PCIe",
+      "has_ihs": false,
+      "substrate_mm": null,
+      "ihs": null,
+      "notes": "資料中心加速卡大型 CoWoS / 多晶粒封裝（整合 GPU 運算晶粒、IOD 與 4~12 顆 HBM 記憶體堆疊；依型號採金屬頂蓋或大型液冷／氣冷模組整面壓接，非消費級 DIY 裸晶）。",
+      "sources": [
+        "NVIDIA SXM / AMD OAM / OCP Accelerator Module Specs"
       ]
     }
   ]

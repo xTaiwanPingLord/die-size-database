@@ -173,12 +173,12 @@ for (const file of listJsonFiles(path.join(SRC_DIR, 'products'))) {
     if (!pkg) {
       errors.push(`Product "${product.id}" references unknown package_id "${product.package_id}".`);
     } else if (
-      product.platform === 'desktop' &&
-      (product.category === 'cpu' || product.category === 'apu') &&
+      ((product.platform === 'desktop' && (product.category === 'cpu' || product.category === 'apu')) ||
+        (['workstation', 'server'].includes(product.platform) && product.category === 'cpu')) &&
       !pkg.has_ihs
     ) {
       errors.push(
-        `Desktop CPU/APU "${product.id}" links to package "${product.package_id}" which has has_ihs=false.`
+        `Socketed CPU/APU "${product.id}" (${product.platform}) links to package "${product.package_id}" which has has_ihs=false.`
       );
     }
 

@@ -1914,6 +1914,344 @@
           "notes": null
         }
       ]
+    },
+    {
+      "id": "nvidia-quadro-p6000",
+      "name": "NVIDIA Quadro P6000",
+      "aliases": ["Quadro P6000", "P6000"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "workstation",
+      "series": "Quadro Pascal",
+      "release_year": 2016,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "gp102",
+          "label": "工作站滿血版 (共用 GP102)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-gp102", "count": 1, "active_note": "3,840 CUDA, 24GB GDDR5X (24.45 × 19.65 mm)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GP102-875-A1"], "stepping": [], "s_spec": [] },
+          "notes": "與 GTX 1080 Ti / TITAN Xp 共用 GP102 裸晶。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-quadro-rtx-6000-8000",
+      "name": "NVIDIA Quadro RTX 6000 / RTX 8000",
+      "aliases": ["Quadro RTX 6000", "Quadro RTX 8000"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "workstation",
+      "series": "Quadro RTX (Turing)",
+      "release_year": 2018,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "tu102",
+          "label": "工作站滿血版 (共用 TU102)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-tu102", "count": 1, "active_note": "4,608 CUDA, 24GB / 48GB GDDR6 ECC (30.92 × 24.72 mm)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["TU102-875-A1"], "stepping": [], "s_spec": [] },
+          "notes": "與 RTX 2080 Ti / TITAN RTX 共用 TU102 巨型裸晶。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-a6000",
+      "name": "NVIDIA RTX A6000 / A40 / RTX A5000 / A4500",
+      "aliases": ["RTX A6000", "A6000", "A40", "RTX A5000", "RTX A4500"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "workstation",
+      "series": "NVIDIA RTX Ampere Workstation",
+      "release_year": 2020,
+      "package_id": "gpu-bga-desktop",
+      "package_override": {
+        "substrate_length_mm": 51.0,
+        "substrate_width_mm": 51.0,
+        "notes": "與 RTX 3090 共用 51 × 51 mm GA102 封裝基板。"
+      },
+      "die_configs": [
+        {
+          "variant_id": "ga102",
+          "label": "工作站／資料中心視覺運算版 (共用 GA102)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-ga102", "count": 1, "active_note": "A6000/A40 滿血 10,752 CUDA 48GB ECC；A5000 24GB / A4500 20GB" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GA102-875-A1", "GA102-895-A1", "GA102-850-A1", "GA102-825-KD-A1"], "stepping": [], "s_spec": [] },
+          "notes": "與消費級 RTX 3080～3090 Ti 共用 628.4 mm² GA102 裸晶。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-a4000",
+      "name": "NVIDIA RTX A4000",
+      "aliases": ["RTX A4000", "A4000"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "workstation",
+      "series": "NVIDIA RTX Ampere Workstation",
+      "release_year": 2021,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "ga104",
+          "label": "單槽工作站版 (共用 GA104)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-ga104", "count": 1, "active_note": "6,144 CUDA 滿血 GA104, 16GB GDDR6 ECC (20.20 × 20.11 mm)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GA104-875-A1"], "stepping": [], "s_spec": [] },
+          "notes": "與 RTX 3070 / 3070 Ti 共用 GA104 裸晶。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-6000-ada",
+      "name": "NVIDIA RTX 6000 Ada / 5000 Ada / L40 / L40S",
+      "aliases": ["RTX 6000 Ada", "RTX 5000 Ada", "L40", "L40S"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "workstation",
+      "series": "NVIDIA RTX Ada Workstation / Data Center",
+      "release_year": 2022,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "ad102",
+          "label": "工作站／推論加速版 (共用 AD102)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-ad102", "count": 1, "active_note": "6000 Ada / L40 / L40S 為 18,176 CUDA 48GB ECC；5000 Ada 為 32GB (26.36 × 23.37 mm)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["AD102-870-A1", "AD102-895-A1", "AD102-850"], "stepping": [], "s_spec": [] },
+          "notes": "與 RTX 4090 共用 26.36 × 23.37 mm 的 AD102 旗艦裸晶。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-4500-4000-ada",
+      "name": "NVIDIA RTX 4500 Ada / 4000 Ada / L4",
+      "aliases": ["RTX 4500 Ada", "RTX 4000 Ada", "RTX 4000 SFF Ada", "L4"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "workstation",
+      "series": "NVIDIA RTX Ada Workstation / Data Center",
+      "release_year": 2023,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "ad104",
+          "label": "中階工作站／低功耗推論版 (共用 AD104)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-ad104", "count": 1, "active_note": "4500 Ada & L4 為 24GB；4000 Ada / SFF 為 20GB" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["AD104-875-A1", "AD104-850-K1-A1"], "stepping": [], "s_spec": [] },
+          "notes": "與 RTX 4070 / 4070 Ti 共用 294.5 mm² AD104 裸晶。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-pro-6000-blackwell",
+      "name": "NVIDIA RTX PRO 6000 / 5500 / 5000 Blackwell",
+      "aliases": ["RTX PRO 6000", "RTX PRO 6000 Blackwell", "RTX PRO 5000 Blackwell", "RTX PRO 5500"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "workstation",
+      "series": "NVIDIA RTX PRO Blackwell",
+      "release_year": 2025,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "gb202",
+          "label": "Blackwell 旗艦工作站／伺服器版 (共用 GB202)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-gb202", "count": 1, "active_note": "PRO 6000 達 24,064 CUDA / 96GB GDDR7 ECC；PRO 5000 為 48GB/72GB (31.60 × 24.10 mm)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GB202-870-A1"], "stepping": [], "s_spec": [] },
+          "notes": "與 RTX 5090 共用 750 mm²（31.60 × 24.10 mm）巨無霸 GB202 裸晶。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-pro-4500-4000-blackwell",
+      "name": "NVIDIA RTX PRO 4500 / 4000 Blackwell (含 SFF)",
+      "aliases": ["RTX PRO 4500 Blackwell", "RTX PRO 4000 Blackwell", "RTX PRO 4000 SFF"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "workstation",
+      "series": "NVIDIA RTX PRO Blackwell",
+      "release_year": 2025,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "gb203",
+          "label": "Blackwell 中高階工作站版 (共用 GB203)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-gb203", "count": 1, "active_note": "PRO 4500 32GB (256-bit) / PRO 4000 & SFF 24GB (192-bit)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GB203"], "stepping": [], "s_spec": [] },
+          "notes": "與 RTX 5080 / 5070 Ti 共用 378 mm² GB203 裸晶。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-tesla-p100",
+      "name": "NVIDIA Tesla P100 / Quadro GP100",
+      "aliases": ["Tesla P100", "P100", "Quadro GP100"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "server",
+      "series": "NVIDIA Tesla / Data Center (Pascal)",
+      "release_year": 2016,
+      "package_id": "gpu-datacenter-cowos",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "gp100",
+          "label": "CoWoS-S 加速卡 (GP100 + 4× HBM2)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-gp100", "count": 1, "active_note": "27.47 × 22.50 mm (610 mm²), 16GB/12GB HBM2" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GP100"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-tesla-v100",
+      "name": "NVIDIA Tesla V100 / Quadro GV100 / TITAN V",
+      "aliases": ["V100", "Tesla V100", "Quadro GV100", "TITAN V"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "server",
+      "series": "NVIDIA Volta Data Center",
+      "release_year": 2017,
+      "package_id": "gpu-datacenter-cowos",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "gv100",
+          "label": "CoWoS-S 加速卡 (GV100 + 4× HBM2)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-gv100", "count": 1, "active_note": "815 mm², 16GB/32GB HBM2 (TITAN V 為 12GB)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GV100"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-a100",
+      "name": "NVIDIA A100 / A800 / A30",
+      "aliases": ["A100", "A800", "A30", "A100 80GB"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "server",
+      "series": "NVIDIA Ampere Data Center",
+      "release_year": 2020,
+      "package_id": "gpu-datacenter-cowos",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "ga100",
+          "label": "CoWoS-S 加速卡 (GA100 + 5 啟用 + 1 假晶片 HBM2e)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-ga100", "count": 1, "active_note": "32.35 × 25.65 mm (826 mm²), 40GB/80GB HBM2e (A30 為 24GB)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GA100"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-h100-h200",
+      "name": "NVIDIA H100 / H200 / H800 / GH200",
+      "aliases": ["H100", "H200", "H800", "GH200", "H100 SXM5"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "server",
+      "series": "NVIDIA Hopper Data Center",
+      "release_year": 2022,
+      "package_id": "gpu-datacenter-cowos",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "gh100",
+          "label": "CoWoS-S 加速卡 (GH100 + 5~6× HBM3 / HBM3e)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-gh100", "count": 1, "active_note": "814 mm², H100 80GB (5× HBM3) / H200 141GB (6× HBM3e)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GH100"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-b200-gb200",
+      "name": "NVIDIA HGX B200 / GB200 / B300 / GB300 (Blackwell Ultra)",
+      "aliases": ["B200", "GB200", "B300", "GB300", "Blackwell Ultra"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "server",
+      "series": "NVIDIA Blackwell / Blackwell Ultra Data Center",
+      "release_year": 2024,
+      "package_id": "gpu-datacenter-cowos",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "gb100-dual-die",
+          "label": "雙光罩極限 MCM 封裝 (2× Blackwell DC Die + 8× HBM3e)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-gb102-dc", "count": 2, "active_note": "2× ~800 mm² 透過 10 TB/s NV-HBI 整合為單一 GPU (208B 電晶體)" }],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 1600.0,
+            "precision": "sum_of_dies",
+            "note": "B200/GB200 配 192GB 8-Hi HBM3e (1000–1200W)；2025 下半年 B300/GB300 升級為 288GB 12-Hi HBM3e（最高 1400W 液冷）。"
+          },
+          "identifiers": { "chip_marking": ["GB100", "GB102", "GB300"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-vera-rubin-r100",
+      "name": "NVIDIA Vera Rubin (VR200 NVL72 / R100 GPU)",
+      "aliases": ["Vera Rubin", "VR200", "R100", "GR100"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "server",
+      "series": "NVIDIA Rubin Data Center (2026)",
+      "release_year": 2026,
+      "package_id": "gpu-datacenter-cowos",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "rubin-dual-die",
+          "label": "CoWoS-L 多晶粒封裝 (2× N3 Compute Die + I/O + 8× HBM4)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-gr100-dc", "count": 2, "active_note": "2× 近光罩極限 3nm 運算晶粒 + 288GB HBM4 (~336B 電晶體)" }],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": null,
+            "precision": null,
+            "note": "2026 年下半年量產出貨，單卡採直接液冷無纜線運算托盤設計。"
+          },
+          "identifiers": { "chip_marking": ["R100", "GR100"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
     }
   ]
 }

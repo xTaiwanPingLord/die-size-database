@@ -1080,6 +1080,373 @@
           "notes": "2026 年中推出，與 RX 9060 XT 共用相同 199 mm² Navi 44 裸晶。"
         }
       ]
+    },
+    {
+      "id": "amd-radeon-pro-w6800",
+      "name": "AMD Radeon PRO W6800",
+      "aliases": ["W6800", "PRO W6800"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "workstation",
+      "series": "Radeon PRO W6000",
+      "release_year": 2021,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "navi21",
+          "label": "工作站版 (共用 Navi 21)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-navi21", "count": 1, "active_note": "60 CU, 32GB GDDR6 ECC (28.45 × 18.25 mm)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Navi 21 GLXL"], "stepping": [], "s_spec": [] },
+          "notes": "與消費級 RX 6800 / 6900 XT 共用 Navi 21 裸晶。"
+        }
+      ]
+    },
+    {
+      "id": "amd-radeon-pro-w6600",
+      "name": "AMD Radeon PRO W6600",
+      "aliases": ["W6600", "PRO W6600"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "workstation",
+      "series": "Radeon PRO W6000",
+      "release_year": 2021,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "navi23",
+          "label": "工作站版 (共用 Navi 23)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-navi23", "count": 1, "active_note": "28 CU, 8GB GDDR6 (16.51 × 14.28 mm)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Navi 23 GL"], "stepping": [], "s_spec": [] },
+          "notes": "與 RX 6600 系列共用 Navi 23 裸晶。"
+        }
+      ]
+    },
+    {
+      "id": "amd-radeon-pro-w7900",
+      "name": "AMD Radeon PRO W7900 / W7800",
+      "aliases": ["W7900", "W7800", "PRO W7900", "PRO W7800"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "workstation",
+      "series": "Radeon PRO W7000",
+      "release_year": 2023,
+      "package_id": "gpu-bga-desktop",
+      "package_override": {
+        "substrate_length_mm": 55.0,
+        "substrate_width_mm": 47.5,
+        "notes": "與 RX 7900 XTX 共用 55.0 × 47.5 mm Navi 31 封裝。"
+      },
+      "die_configs": [
+        {
+          "variant_id": "navi31-pro",
+          "label": "工作站 Chiplet 版 (1× Navi 31 GCD + 6× MCD)",
+          "status": "primary",
+          "dies": [
+            { "die_id": "amd-navi31-gcd", "count": 1, "active_note": "W7900 96 CU (48GB) / W7800 70 CU (32GB/48GB)" },
+            { "die_id": "amd-rdna3-mcd", "count": 6, "active_note": "W7900 6 顆全開；標準 W7800 啟用 4 顆" }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 522.0,
+            "precision": "sum_of_dies",
+            "note": "與消費級 RX 7900 XTX / XT 共用 Navi 31 Chiplet 核心。"
+          },
+          "identifiers": { "chip_marking": ["Navi 31"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-radeon-pro-w7700",
+      "name": "AMD Radeon PRO W7700",
+      "aliases": ["W7700", "PRO W7700"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "workstation",
+      "series": "Radeon PRO W7000",
+      "release_year": 2023,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "navi32-pro",
+          "label": "工作站 Chiplet 版 (1× Navi 32 GCD + 4× MCD)",
+          "status": "primary",
+          "dies": [
+            { "die_id": "amd-navi32-gcd", "count": 1, "active_note": "48 CU, 16GB GDDR6 ECC" },
+            { "die_id": "amd-rdna3-mcd", "count": 4, "active_note": "256-bit" }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 346.0,
+            "precision": "sum_of_dies",
+            "note": "與 RX 7800 XT / 7700 XT 共用 Navi 32。"
+          },
+          "identifiers": { "chip_marking": ["Navi 32"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-radeon-pro-w7600",
+      "name": "AMD Radeon PRO W7600 / W7500",
+      "aliases": ["W7600", "W7500", "PRO W7600"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "workstation",
+      "series": "Radeon PRO W7000",
+      "release_year": 2023,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "navi33-pro",
+          "label": "單體工作站版 (共用 Navi 33)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-navi33", "count": 1, "active_note": "32 CU (W7600) / 28 CU 70W (W7500)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Navi 33"], "stepping": [], "s_spec": [] },
+          "notes": "與 RX 7600 系列共用 Navi 33 單體核心。"
+        }
+      ]
+    },
+    {
+      "id": "amd-radeon-ai-pro-r9700",
+      "name": "AMD Radeon AI PRO R9700 / R9700S / R9600D",
+      "aliases": ["R9700", "R9700S", "R9600D", "AI PRO R9700"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "workstation",
+      "series": "Radeon AI PRO R9000",
+      "release_year": 2025,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "navi48-pro",
+          "label": "RDNA 4 工作站／推論版 (共用 Navi 48)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-navi48", "count": 1, "active_note": "R9700/S 64 CU / R9600D 48 CU，皆配 32GB GDDR6" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Navi 48 XTW"], "stepping": [], "s_spec": [] },
+          "notes": "與消費級 RX 9070 XT / 9070 共用 356.5 mm² Navi 48 單體核心。"
+        }
+      ]
+    },
+    {
+      "id": "amd-instinct-mi100",
+      "name": "AMD Instinct MI100",
+      "aliases": ["MI100"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "server",
+      "series": "Instinct MI100 (CDNA 1)",
+      "release_year": 2020,
+      "package_id": "gpu-datacenter-cowos",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "arcturus",
+          "label": "單體加速卡 (Arcturus + 4× HBM2)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-arcturus", "count": 1, "active_note": "120 CU, 32GB HBM2, 300W PCIe" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Arcturus"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-instinct-mi210",
+      "name": "AMD Instinct MI210",
+      "aliases": ["MI210"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "server",
+      "series": "Instinct MI200 (CDNA 2)",
+      "release_year": 2022,
+      "package_id": "gpu-datacenter-cowos",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "aldebaran-1gcd",
+          "label": "單 GCD PCIe 版 (1× Aldebaran + 4× HBM2e)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-aldebaran", "count": 1, "active_note": "104 CU, 64GB HBM2e, 300W PCIe" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Aldebaran"], "stepping": [], "s_spec": [] },
+          "notes": "MI250X 的單顆 GCD 精簡 PCIe 版本。"
+        }
+      ]
+    },
+    {
+      "id": "amd-instinct-mi250x",
+      "name": "AMD Instinct MI250X / MI250",
+      "aliases": ["MI250X", "MI250"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "server",
+      "series": "Instinct MI200 (CDNA 2)",
+      "release_year": 2021,
+      "package_id": "gpu-datacenter-cowos",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "aldebaran-2gcd",
+          "label": "雙 GCD OAM 模組 (2× Aldebaran + 8× HBM2e)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-aldebaran", "count": 2, "active_note": "220 CU (MI250X) / 208 CU (MI250), 128GB HBM2e" }],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 1448.0,
+            "precision": "sum_of_dies",
+            "note": "兩顆 724 mm² Aldebaran GCD 透過 EFB 矽橋封裝並搭配 8 顆 HBM2e。"
+          },
+          "identifiers": { "chip_marking": ["Aldebaran MCM"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-instinct-mi300x",
+      "name": "AMD Instinct MI300X / MI325X",
+      "aliases": ["MI300X", "MI325X"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "server",
+      "series": "Instinct MI300 (CDNA 3)",
+      "release_year": 2023,
+      "package_id": "gpu-datacenter-cowos",
+      "package_override": {
+        "substrate_length_mm": 76.8,
+        "substrate_width_mm": 72.0,
+        "notes": "TechInsights 實測 MI300X 整組封裝約 76.8 × 72.0 × 4.9 mm，CoWoS-S 中介層約 3,000 mm²。"
+      },
+      "die_configs": [
+        {
+          "variant_id": "aqua-vanjaram-gpu",
+          "label": "3.5D 多晶粒封裝 (8× XCD + 4× IOD + 8× HBM3/3e)",
+          "status": "primary",
+          "dies": [
+            { "die_id": "amd-mi300-xcd", "count": 8, "active_note": "304 CU，3D SoIC 堆疊於基底 IOD 上" },
+            { "die_id": "amd-mi300-iod", "count": 4, "active_note": "4 顆 29 × 13 mm N6 基底 IOD" }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 2388.0,
+            "precision": "sum_of_dies",
+            "note": "MI300X (192GB HBM3, 750W) 與 2024 年 MI325X (256GB HBM3e, 1000W) 使用相同 153B 電晶體運算矽組件。"
+          },
+          "identifiers": { "chip_marking": ["Aqua Vanjaram"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-instinct-mi300a",
+      "name": "AMD Instinct MI300A (Exascale APU)",
+      "aliases": ["MI300A"],
+      "vendor": "AMD",
+      "category": "apu",
+      "platform": "server",
+      "series": "Instinct MI300 (CDNA 3 + Zen 4)",
+      "release_year": 2023,
+      "package_id": "gpu-datacenter-cowos",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "aqua-vanjaram-apu",
+          "label": "異質 3.5D 封裝 (6× XCD + 3× Zen 4 CCD + 4× IOD + 8× HBM3)",
+          "status": "primary",
+          "dies": [
+            { "die_id": "amd-mi300-xcd", "count": 6, "active_note": "228 CU CDNA 3" },
+            { "die_id": "amd-zen4-ccd", "count": 3, "active_note": "24 核心 Zen 4 (TSV 3D 堆疊改版)" },
+            { "die_id": "amd-mi300-iod", "count": 4, "active_note": "4 顆 29 × 13 mm N6 基底 IOD" }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 2381.0,
+            "precision": "sum_of_dies",
+            "note": "資料中心旗艦 APU，總電晶體 146B，搭配 128GB 統一 HBM3 記憶體（SH5 腳位）。"
+          },
+          "identifiers": { "chip_marking": ["Aqua Vanjaram APU"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-instinct-mi355x",
+      "name": "AMD Instinct MI355X / MI350X",
+      "aliases": ["MI355X", "MI350X"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "server",
+      "series": "Instinct MI350 (CDNA 4)",
+      "release_year": 2025,
+      "package_id": "gpu-datacenter-cowos",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "cdna4-oam",
+          "label": "3D SoIC 多晶粒 (8× 3nm XCD + 2× 6nm IOD + 8× HBM3e)",
+          "status": "primary",
+          "dies": [
+            { "die_id": "amd-mi350-xcd", "count": 8, "active_note": "256 CU (TSMC N3P, 110 mm²/顆)" },
+            { "die_id": "amd-mi350-iod", "count": 2, "active_note": "2 顆大型鏡像基底 IOD (TSMC N6)" }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": null,
+            "precision": null,
+            "note": "總電晶體 185B，搭配 288GB 12-Hi HBM3e（MI350X 氣冷 1000W / MI355X 液冷 1400W）。"
+          },
+          "identifiers": { "chip_marking": ["CDNA 4"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-instinct-mi455x",
+      "name": "AMD Instinct MI455X / MI450X / MI430X",
+      "aliases": ["MI455X", "MI450X", "MI430X", "MI400"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "server",
+      "series": "Instinct MI400 (CDNA 5)",
+      "release_year": 2026,
+      "package_id": "gpu-datacenter-cowos",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "cdna5-helios",
+          "label": "2nm CoWoS-L 旗艦封裝 (8× N2 XCD + N3P FCD/IOD + HBM4)",
+          "status": "primary",
+          "dies": [
+            { "die_id": "amd-mi450-xcd", "count": 8, "active_note": "TSMC N2 運算晶粒，MI455X 搭 12× HBM4 (432GB) / MI450X & MI430X 搭 8× HBM4 (288GB)" }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": null,
+            "precision": null,
+            "note": "2026 年 7 月發布、2H 2026 起出貨（Helios 機櫃平台），MI455X 總封裝約 320B 電晶體（含 2× FCD 與 2× IOD），各子晶粒精確面積待後續公開。"
+          },
+          "identifiers": { "chip_marking": ["CDNA 5"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
     }
   ]
 }

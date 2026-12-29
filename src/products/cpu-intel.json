@@ -1460,6 +1460,465 @@
           "notes": null
         }
       ]
+    },
+    {
+      "id": "intel-core-i9-7900x",
+      "name": "Intel Core i9-7900X / i7-7820X",
+      "aliases": ["7900X", "i9-7900X", "7820X"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "workstation",
+      "series": "Core X-Series (Skylake-X LCC)",
+      "release_year": 2017,
+      "package_id": "intel-lga2066",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "skl-lcc",
+          "label": "10 核心 LCC 單體裸晶",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-skl-sp-lcc", "count": 1, "active_note": "10C/20T (22.43 × 14.44 mm, 矽脂 pTIM)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["H0"], "s_spec": [] },
+          "notes": "同在 LGA 2066 腳位下，10 核以下採較小的 LCC 裸晶（322 mm²），12~18 核改採 HCC 大核心（484 mm²）。"
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i9-7980xe",
+      "name": "Intel Core i9-7980XE / 9980XE / 10980XE / Xeon W-2295",
+      "aliases": ["7980XE", "9980XE", "10980XE", "W-2295"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "workstation",
+      "series": "Core X-Series / Xeon W (Skylake-X / Cascade Lake-X HCC)",
+      "release_year": 2017,
+      "package_id": "intel-lga2066",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "skl-hcc",
+          "label": "18 核心 HCC 單體裸晶",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-skl-sp-hcc", "count": 1, "active_note": "18C/36T (22.26 × 21.31 mm)；9980XE / 10980XE 升級釬焊 STIM" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
+          "notes": "涵蓋三代 LGA 2066 18 核旗艦與工作站 Xeon W-2295。"
+        }
+      ]
+    },
+    {
+      "id": "intel-xeon-w-3175x",
+      "name": "Intel Xeon W-3175X",
+      "aliases": ["W-3175X", "Xeon W-3175X"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "workstation",
+      "series": "Xeon W-3100 (Skylake-X XCC)",
+      "release_year": 2018,
+      "package_id": "intel-lga3647",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "skl-xcc",
+          "label": "28 核心 XCC 單體巨芯",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-skl-sp-xcc", "count": 1, "active_note": "28C/56T 可超頻工作站旗艦 (31.78 × 21.31 mm 級距)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
+          "notes": "與伺服器旗艦 Xeon Platinum 8180 / 8280 共用 28 核 XCC 大核心。"
+        }
+      ]
+    },
+    {
+      "id": "intel-xeon-w-3375",
+      "name": "Intel Xeon W-3375 (Ice Lake-W)",
+      "aliases": ["W-3375", "Xeon W-3375"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "workstation",
+      "series": "Xeon W-3300 (Ice Lake-W)",
+      "release_year": 2021,
+      "package_id": "intel-lga4189",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "icl-sp-xcc",
+          "label": "Ice Lake XCC 單體核心",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-icl-sp-xcc", "count": 1, "active_note": "38C/76T, 270W" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["D2"], "s_spec": [] },
+          "notes": "與伺服器 Xeon Platinum 8380 共用 Ice Lake-SP XCC 單體裸晶。"
+        }
+      ]
+    },
+    {
+      "id": "intel-xeon-w7-2495x",
+      "name": "Intel Xeon w7-2495X / w7-2595X (Sapphire Rapids MCC)",
+      "aliases": ["w7-2495X", "w7-2595X", "Xeon W-2400", "Xeon W-2500"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "workstation",
+      "series": "Xeon W-2400 / W-2500 (Sapphire Rapids-WS)",
+      "release_year": 2023,
+      "package_id": "intel-lga4677-4710",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "spr-mcc",
+          "label": "單體 MCC 大核心 (E1B 載具)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-spr-mcc", "count": 1, "active_note": "24C (2495X) / 26C (2024 2595X Refresh)，~770 mm² 單體裸晶" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
+          "notes": "注意：2024 年 Xeon W-2500 系列屬 Sapphire Rapids Refresh，與 W-2400 及 Xeon 8462Y+ 共用單體 MCC 核心（與 W-3400/3500 四磚拼接完全不同）。"
+        }
+      ]
+    },
+    {
+      "id": "intel-xeon-w9-3495x",
+      "name": "Intel Xeon w9-3495X / w9-3595X (Sapphire Rapids XCC)",
+      "aliases": ["w9-3495X", "w9-3595X", "Xeon W-3400", "Xeon W-3500"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "workstation",
+      "series": "Xeon W-3400 / W-3500 (Sapphire Rapids-WS)",
+      "release_year": 2023,
+      "package_id": "intel-lga4677-4710",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "spr-xcc-4tile",
+          "label": "四磚 EMIB 拼接 (4× SPR XCC Tile / E1A 載具)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-spr-xcc-tile", "count": 4, "active_note": "56C (3495X) / 60C (2024 3595X Refresh)，4× 20.56 × 20.31 mm" }],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 1575.5,
+            "precision": "sum_of_dies",
+            "note": "透過 10 條 EMIB 矽橋連接 4 顆運算晶粒，與伺服器旗艦 Xeon Platinum 8490H 共用相同核心組件。"
+          },
+          "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-xeon-8180-8280",
+      "name": "Intel Xeon Platinum 8180 / 8280 (Skylake / Cascade Lake-SP XCC)",
+      "aliases": ["Xeon 8180", "Xeon 8280", "Platinum 8280"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "server",
+      "series": "1st / 2nd Gen Xeon Scalable (XCC)",
+      "release_year": 2017,
+      "package_id": "intel-lga3647",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "skl-clx-xcc",
+          "label": "28 核旗艦 XCC 單體核心",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-skl-sp-xcc", "count": 1, "active_note": "28C/56T (31.78 × 21.31 mm)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
+          "notes": "代表 1st/2nd Gen Xeon Scalable 最高階 XCC 家族（中階 Gold 6154/6254 採 HCC、入門 Silver 4114/4210 採 LCC）。"
+        }
+      ]
+    },
+    {
+      "id": "intel-xeon-6154-6254",
+      "name": "Intel Xeon Gold 6154 / 6254 (Skylake / Cascade Lake-SP HCC)",
+      "aliases": ["Xeon 6154", "Xeon 6254"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "server",
+      "series": "1st / 2nd Gen Xeon Scalable (HCC)",
+      "release_year": 2017,
+      "package_id": "intel-lga3647",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "skl-clx-hcc",
+          "label": "18 核中階 HCC 單體核心",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-skl-sp-hcc", "count": 1, "active_note": "18C/36T (22.26 × 21.31 mm)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-xeon-4114-4210",
+      "name": "Intel Xeon Silver 4114 / 4210 (Skylake / Cascade Lake-SP LCC)",
+      "aliases": ["Xeon 4114", "Xeon 4210"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "server",
+      "series": "1st / 2nd Gen Xeon Scalable (LCC)",
+      "release_year": 2017,
+      "package_id": "intel-lga3647",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "skl-clx-lcc",
+          "label": "10 核入門 LCC 單體核心",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-skl-sp-lcc", "count": 1, "active_note": "10C/20T (22.43 × 14.44 mm)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-xeon-8380",
+      "name": "Intel Xeon Platinum 8380 (Ice Lake-SP XCC)",
+      "aliases": ["Xeon 8380", "Platinum 8380"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "server",
+      "series": "3rd Gen Xeon Scalable (Ice Lake-SP)",
+      "release_year": 2021,
+      "package_id": "intel-lga4189",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "icl-sp-xcc",
+          "label": "40 核 XCC 單體核心",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-icl-sp-xcc", "count": 1, "active_note": "40C/80T (~650 mm²)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["D2"], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-xeon-5320-6342",
+      "name": "Intel Xeon Gold 5320 / 6342 (Ice Lake-SP HCC)",
+      "aliases": ["Xeon 5320", "Xeon 6342"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "server",
+      "series": "3rd Gen Xeon Scalable (Ice Lake-SP)",
+      "release_year": 2021,
+      "package_id": "intel-lga4189",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "icl-sp-hcc",
+          "label": "26 核級 HCC 單體核心",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-icl-sp-hcc", "count": 1, "active_note": "26C (5320) / 24C (6342), ~510 mm²" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["M1"], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-xeon-8490h",
+      "name": "Intel Xeon Platinum 8490H (4th Gen Sapphire Rapids XCC)",
+      "aliases": ["Xeon 8490H", "8490H", "8480+"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "server",
+      "series": "4th Gen Xeon Scalable (Sapphire Rapids)",
+      "release_year": 2023,
+      "package_id": "intel-lga4677-4710",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "spr-xcc-4tile",
+          "label": "4× SPR XCC Tile (EMIB / E1A 載具)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-spr-xcc-tile", "count": 4, "active_note": "60C/120T, 4× 20.56 × 20.31 mm" }],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 1575.5,
+            "precision": "sum_of_dies",
+            "note": null
+          },
+          "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-xeon-8462y-plus",
+      "name": "Intel Xeon Platinum 8462Y+ (4th Gen Sapphire Rapids MCC)",
+      "aliases": ["Xeon 8462Y+", "8462Y+"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "server",
+      "series": "4th Gen Xeon Scalable (Sapphire Rapids)",
+      "release_year": 2023,
+      "package_id": "intel-lga4677-4710",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "spr-mcc",
+          "label": "單體 MCC 核心 (E1B 載具)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-spr-mcc", "count": 1, "active_note": "32C/64T (~770 mm² 單體)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-xeon-8592-plus",
+      "name": "Intel Xeon Platinum 8592+ / Gold 6530 (5th Gen Emerald Rapids XCC)",
+      "aliases": ["Xeon 8592+", "8592+", "Xeon 6530"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "server",
+      "series": "5th Gen Xeon Scalable (Emerald Rapids)",
+      "release_year": 2023,
+      "package_id": "intel-lga4677-4710",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "emr-xcc-2tile",
+          "label": "雙巨芯 EMIB 拼接 (2× EMR XCC Tile / E1A 載具)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-emr-xcc-tile", "count": 2, "active_note": "64C/320MB L3 (8592+)；2× 30.58 × 25.05 mm" }],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 1526.1,
+            "precision": "sum_of_dies",
+            "note": "相較前代 4 磚拼接改為 2 顆近光罩極限大晶粒拼接，延遲更低、L3 容量暴增至 320MB。"
+          },
+          "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-xeon-8562y-plus",
+      "name": "Intel Xeon Platinum 8562Y+ / Gold 6548Y+ (5th Gen Emerald Rapids MCC)",
+      "aliases": ["Xeon 8562Y+", "Xeon 6548Y+"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "server",
+      "series": "5th Gen Xeon Scalable (Emerald Rapids)",
+      "release_year": 2023,
+      "package_id": "intel-lga4677-4710",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "emr-mcc",
+          "label": "單體 MCC 核心 (E1B 載具)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-emr-mcc", "count": 1, "active_note": "32C/64T, 60MB L3 單體設計" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-xeon-6980p",
+      "name": "Intel Xeon 6980P (Granite Rapids-AP 128C)",
+      "aliases": ["Xeon 6980P", "6980P", "Granite Rapids-AP"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "server",
+      "series": "Xeon 6 6900P (Granite Rapids-AP)",
+      "release_year": 2024,
+      "package_id": "intel-lga7529",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "gnr-ap-3compute",
+          "label": "5 晶粒 EMIB 旗艦 (3× GNR XCC Compute + 2× I/O)",
+          "status": "primary",
+          "dies": [
+            { "die_id": "intel-gnr-xcc-tile", "count": 3, "active_note": "128C/256T P-core, 504MB L3, 12 通道 DDR5 (Intel 3)" },
+            { "die_id": "intel-birch-stream-io", "count": 2, "active_note": "兩端共 2 顆 Birch Stream I/O Tile (Intel 7)" }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 2276.0,
+            "precision": "sum_of_dies",
+            "note": "總主動矽面積超過 2,270 mm²，安裝於超巨型 LGA 7529（104.5 × 70.5 mm 基板）500W 封裝中。"
+          },
+          "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-xeon-6787p",
+      "name": "Intel Xeon 6787P (Granite Rapids-SP 86C)",
+      "aliases": ["Xeon 6787P", "6787P", "Granite Rapids-SP"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "server",
+      "series": "Xeon 6 6700P (Granite Rapids-SP)",
+      "release_year": 2025,
+      "package_id": "intel-lga4677-4710",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "gnr-sp-2compute",
+          "label": "4 晶粒 EMIB (2× GNR XCC Compute + 2× I/O / E2A)",
+          "status": "primary",
+          "dies": [
+            { "die_id": "intel-gnr-xcc-tile", "count": 2, "active_note": "86C/172T P-core, 336MB L3, 8 通道 DDR5" },
+            { "die_id": "intel-birch-stream-io", "count": 2, "active_note": null }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 1678.0,
+            "precision": "sum_of_dies",
+            "note": "與 6980P 共用同一顆 Intel 3 XCC Compute Tile 與 Birch Stream I/O Tile，改採 2 顆封裝於 LGA 4710。"
+          },
+          "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-xeon-6780e",
+      "name": "Intel Xeon 6780E / 6766E (Sierra Forest-SP 144C)",
+      "aliases": ["Xeon 6780E", "Xeon 6766E", "6780E", "Sierra Forest"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "server",
+      "series": "Xeon 6 6700E (Sierra Forest-SP)",
+      "release_year": 2024,
+      "package_id": "intel-lga4677-4710",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "srf-sp-1compute",
+          "label": "3 晶粒 EMIB (1× 144E Compute + 2× I/O / E2B)",
+          "status": "primary",
+          "dies": [
+            { "die_id": "intel-srf-compute-tile", "count": 1, "active_note": "144 顆純 E-core (Intel 3, ~578 mm²)" },
+            { "die_id": "intel-birch-stream-io", "count": 2, "active_note": "與 Granite Rapids 共用 Birch Stream I/O Tile" }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 1060.0,
+            "precision": "sum_of_dies",
+            "note": null
+          },
+          "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
     }
   ]
 }

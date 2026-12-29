@@ -1,9 +1,9 @@
-# CPU / GPU Die 與桌上型頂蓋 (IHS) 尺寸資料庫
+# CPU / GPU Die 與處理器頂蓋 (IHS) 尺寸資料庫
 
-一套專為靜態網頁部署（如 GitHub Pages）設計的 CPU / GPU 晶片裸晶（Die）與桌上型處理器頂蓋（IHS）尺寸資料庫，完整支援：
+一套專為靜態網頁部署（如 GitHub Pages）設計的 2016–2026 消費級、工作站／HEDT 與伺服器／資料中心 CPU / GPU / Apple Silicon / 掌機裸晶（Die）與處理器頂蓋（IHS）尺寸資料庫，完整支援：
 
-- **查型號看尺寸**：同時顯示裸晶 Die 尺寸（含多晶粒 Chiplet / Tile 組成），桌上型 CPU 額外自動關聯 **頂蓋（IHS）與基板尺寸**。
-- **一 Die 多型號（共用家族反查）**：快速列出所有共用同一顆 Die（或同一顆 IOD / MCD / Stepping）的桌機與筆電型號。
+- **查型號看尺寸**：同時顯示裸晶 Die 尺寸（含多晶粒 Chiplet / Tile / CoWoS 組成），桌上型、HEDT 與伺服器 CPU 額外自動關聯 **頂蓋（IHS）與基板尺寸**。
+- **一 Die 多型號（共用家族反查）**：快速列出所有跨桌機、筆電、工作站與伺服器共用同一顆 Die（或同一顆 CCD / IOD / MCD / Stepping）的型號。
 - **一型號多 Die（混用版本警示）**：清楚標註同一個市售型號出過哪些不同 Die，並附上晶片刻印（Chip Marking）、Stepping、Intel S-Spec 等辨識依據。
 - **量測可信度分級**：嚴格區分「顯微／物理實測長寬（`measured`）」與「僅官方公開面積（`area_only`）」，不憑空編造未經實測的邊長。
 
@@ -19,9 +19,9 @@
 │   ├── dies.schema.json      # 矽晶片 (Die / Chiplet / Tile) 規格
 │   └── products.schema.json  # 市售型號與 Die 關聯（含混用變體）
 ├── src/                      # 原始維護資料（人類編輯區，按廠牌與類別分檔）
-│   ├── packages.json         # AM4 / AM5 / LGA 1200 / LGA 1700 / LGA 1851 IHS 與行動/GPU封裝
-│   ├── dies/                 # 所有獨立矽晶粒定義
-│   └── products/             # 市售 CPU / GPU 型號定義與 die_configs 關聯
+│   ├── packages.json         # AM4/AM5/sTR5/SP5 與 LGA 1151–7529 IHS、行動與 CoWoS 封裝
+│   ├── dies/                 # 所有獨立矽晶粒定義（消費級、工作站與資料中心）
+│   └── products/             # 市售 CPU / GPU / Apple Silicon / 掌機與資料中心型號關聯
 ├── scripts/
 │   └── build.mjs             # 驗證腳本＋靜態資料庫編譯器
 └── dist/                     # 編譯輸出（可直接放進 GitHub Pages 靜態網站供前端 fetch）
@@ -36,8 +36,8 @@
 ### 1. 三層正規化實體（`packages`、`dies`、`products`）
 
 1. **`packages.json`（封裝與頂蓋 IHS）**
-   - 桌上型 CPU（如 `amd-am4`、`amd-am5`、`intel-lga1700`、`intel-lga1851`）記錄 `substrate_mm`（基板大小）與 `ihs`（金屬頂蓋外框 `outer_length_mm × outer_width_mm`、有效平面接觸區 `contact_length_mm × contact_width_mm`、形狀 `square / rectangular / notched_square`、厚度與散熱器孔距）。
-   - 筆電 CPU 與獨立 GPU 則標記 `has_ihs: false`（裸晶接觸）。
+   - 桌上型（`AM4`、`AM5`、`LGA 1151/1200/1700/1851`）以及 HEDT / 伺服器腳位（`sTR4/SP3`、`sTR5/SP6`、`SP5`、`LGA 2066/3647/4189/4677/7529`）記錄 `substrate_mm`（基板大小）與 `ihs`（金屬頂蓋外框 `outer_length_mm × outer_width_mm`、有效平面接觸區 `contact_length_mm × contact_width_mm`、形狀 `square / rectangular / notched_square`、厚度與散熱器孔距）。
+   - 筆電 CPU、獨立 GPU 與 CoWoS 加速器模組則標記 `has_ihs: false`（裸晶接觸）。
    - 產品檔只需填寫 `package_id`，不需要在數十顆 CPU 上重複填寫相同的頂蓋尺寸。
 
 2. **`dies/*.json`（實體裸晶 Die）**

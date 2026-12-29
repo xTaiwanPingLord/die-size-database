@@ -555,6 +555,199 @@
         "AMD Radeon RX 9060 XT Specs",
         "Wikipedia RDNA 4"
       ]
+    },
+    {
+      "id": "amd-arcturus",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "Arcturus (CDNA 1)",
+      "stepping": null,
+      "architecture": "CDNA 1",
+      "role": "gpu_hbm_package",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N7"
+      },
+      "transistors_billion": 25.6,
+      "dimensions": {
+        "area_mm2": 750.0,
+        "measured_area_mm2": null,
+        "length_mm": null,
+        "width_mm": null,
+        "precision": "area_only",
+        "note": "官方標稱純 GPU 面積 750 mm²，搭配 4 顆 HBM2 堆疊於 CoWoS 中介層。"
+      },
+      "release_year": 2020,
+      "notes": "AMD 首代純運算 CDNA 架構核心，用於 Instinct MI100。",
+      "sources": [
+        "AMD / TechPowerUp (Arcturus MI100)"
+      ]
+    },
+    {
+      "id": "amd-aldebaran",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "Aldebaran GCD (CDNA 2)",
+      "stepping": null,
+      "architecture": "CDNA 2",
+      "role": "gpu_gcd",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N6"
+      },
+      "transistors_billion": 29.1,
+      "dimensions": {
+        "area_mm2": 724.0,
+        "measured_area_mm2": null,
+        "length_mm": null,
+        "width_mm": null,
+        "precision": "area_only",
+        "note": "TechInsights / OCP 拆解單顆 GCD 面積 724 mm²（雙顆 MI250X 總主動運算矽約 1,448 mm²，外加 8× HBM2e）。"
+      },
+      "release_year": 2021,
+      "notes": "單顆用於 PCIe 版 Instinct MI210，雙顆 MCM 透過 EFB 矽橋封裝於 OAM 版 Instinct MI250 / MI250X。",
+      "sources": [
+        "TechInsights / Open Compute Project (Aldebaran)"
+      ]
+    },
+    {
+      "id": "amd-mi300-xcd",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "Aqua Vanjaram XCD (CDNA 3)",
+      "stepping": null,
+      "architecture": "CDNA 3",
+      "role": "gpu_xcd",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N5"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 110.0,
+        "measured_area_mm2": null,
+        "length_mm": null,
+        "width_mm": null,
+        "precision": "area_only",
+        "note": "ISSCC 2024 / SemiAnalysis 拆解單顆 XCD（Banff）約 110 mm²（101–115 mm² 區間），採 3D SoIC 垂直堆疊於 N6 IOD 之上。"
+      },
+      "release_year": 2023,
+      "notes": "MI300X / MI325X 配置 8 顆 XCD；MI300A APU 配置 6 顆 XCD + 3 顆 Zen 4 CCD。",
+      "sources": [
+        "AMD ISSCC 2024 Paper 11.1",
+        "SemiAnalysis / TechInsights (MI300)"
+      ]
+    },
+    {
+      "id": "amd-mi300-iod",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "Aqua Vanjaram IOD / AID (CDNA 3)",
+      "stepping": null,
+      "architecture": "CDNA 3 Active Interposer Die",
+      "role": "gpu_iod",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N6"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 377.0,
+        "measured_area_mm2": 377.0,
+        "length_mm": 29.0,
+        "width_mm": 13.0,
+        "precision": "official",
+        "note": "ISSCC 2024 論文公開約 29 × 13 mm（約 377 mm²，0.45 倍光罩尺寸），每顆 MI300 封裝含 4 顆基底 IOD（承載上方 XCD/CCD 與 256MB Infinity Cache）。"
+      },
+      "release_year": 2023,
+      "notes": "Instinct MI300A / MI300X / MI325X 共用基底主動中介晶粒。",
+      "sources": [
+        "AMD ISSCC 2024 Paper 11.1 (Alan Smith et al.)",
+        "Hardwareluxx / SemiAnalysis"
+      ]
+    },
+    {
+      "id": "amd-mi350-xcd",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "MI350 XCD (CDNA 4)",
+      "stepping": null,
+      "architecture": "CDNA 4",
+      "role": "gpu_xcd",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N3P"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 110.0,
+        "measured_area_mm2": null,
+        "length_mm": null,
+        "width_mm": null,
+        "precision": "area_only",
+        "note": "ISSCC 2026 官方論文公布單顆 3nm XCD 面積 110 mm²，8 顆堆疊於 2 顆大型 N6 IOD 之上（整組封裝達 185B 電晶體）。"
+      },
+      "release_year": 2025,
+      "notes": "用於 Instinct MI350X 與液冷旗艦 MI355X（288GB HBM3e）。",
+      "sources": [
+        "AMD ISSCC 2026 Paper 2.1",
+        "Tom's Hardware / AMD Advancing AI 2025"
+      ]
+    },
+    {
+      "id": "amd-mi350-iod",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "MI350 Base IOD (CDNA 4)",
+      "stepping": null,
+      "architecture": "CDNA 4 Base I/O Die",
+      "role": "gpu_iod",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N6"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": null,
+        "measured_area_mm2": null,
+        "length_mm": null,
+        "width_mm": null,
+        "precision": "area_only",
+        "note": "將前代 4 顆 IOD 整併為 2 顆鏡像大型基底 IOD（官方未公開精確面積，外媒估算單顆約 600–732 mm²）。"
+      },
+      "release_year": 2025,
+      "notes": "Instinct MI350X / MI355X 共用基底晶粒。",
+      "sources": [
+        "AMD ISSCC 2026 Paper 2.1"
+      ]
+    },
+    {
+      "id": "amd-mi450-xcd",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "MI400 / MI455X XCD (CDNA 5)",
+      "stepping": null,
+      "architecture": "CDNA 5",
+      "role": "gpu_xcd",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N2"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": null,
+        "measured_area_mm2": null,
+        "length_mm": null,
+        "width_mm": null,
+        "precision": "area_only",
+        "note": "2026 年 7 月發布之 2nm（TSMC N2）運算晶粒，單顆面積尚未公開；MI455X 整組封裝含 8× XCD + 2× N3P FCD + 2× N3P IOD + 12× HBM4（約 320B 電晶體）。"
+      },
+      "release_year": 2026,
+      "notes": "用於 Instinct MI455X / MI450X / MI430X（Helios 機櫃平台）。",
+      "sources": [
+        "AMD Advancing AI 2026 / Hot Chips 2026",
+        "ServeTheHome / Tom's Hardware"
+      ]
     }
   ]
 }

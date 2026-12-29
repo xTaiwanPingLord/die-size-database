@@ -1594,6 +1594,666 @@
           "notes": "2026 年 AM5 桌機新款 APU，外部為標準 AM5 八爪魚頂蓋。"
         }
       ]
+    },
+    {
+      "id": "amd-tr-1950x",
+      "name": "AMD Ryzen Threadripper 1950X / 1920X",
+      "aliases": ["1950X", "1920X", "TR 1950X"],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "workstation",
+      "series": "Threadripper 1000 (Whitehaven)",
+      "release_year": 2017,
+      "package_id": "amd-sp3-str4",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "whitehaven-2die",
+          "label": "雙主動裸晶 + 雙結構假晶片 (2× 14nm Zeppelin)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-zeppelin-14nm", "count": 2, "active_note": "2 顆主動 14nm Zeppelin + 2 顆結構支撐假矽片（共 4 槽位）" }],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 426.0,
+            "precision": "sum_of_dies",
+            "note": "與桌機 Ryzen 1800X 共用相同 22.05 × 9.66 mm 裸晶，覆蓋於 75.4 × 58.5 mm sTR4 大型頂蓋下。"
+          },
+          "identifiers": { "chip_marking": [], "stepping": ["B1"], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-tr-2950x",
+      "name": "AMD Ryzen Threadripper 2950X / 2920X",
+      "aliases": ["2950X", "2920X", "TR 2950X"],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "workstation",
+      "series": "Threadripper 2000 (Colfax)",
+      "release_year": 2018,
+      "package_id": "amd-sp3-str4",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "colfax-2die",
+          "label": "雙主動裸晶 + 雙結構假晶片 (2× 12nm Zeppelin)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-zeppelin-12nm", "count": 2, "active_note": "16C/32T，與 2700X 共用 12nm Zeppelin" }],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 423.4,
+            "precision": "sum_of_dies",
+            "note": null
+          },
+          "identifiers": { "chip_marking": [], "stepping": ["B2"], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-tr-2990wx",
+      "name": "AMD Ryzen Threadripper 2990WX / 2970WX",
+      "aliases": ["2990WX", "2970WX", "TR 2990WX"],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "workstation",
+      "series": "Threadripper 2000 (Colfax)",
+      "release_year": 2018,
+      "package_id": "amd-sp3-str4",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "colfax-4die",
+          "label": "四主動裸晶滿配 (4× 12nm Zeppelin)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-zeppelin-12nm", "count": 4, "active_note": "32C/64T (2990WX) / 24C (2970WX)" }],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 846.9,
+            "precision": "sum_of_dies",
+            "note": null
+          },
+          "identifiers": { "chip_marking": [], "stepping": ["B2"], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-tr-3970x",
+      "name": "AMD Ryzen Threadripper 3970X / 3960X",
+      "aliases": ["3970X", "3960X", "TR 3970X"],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "workstation",
+      "series": "Threadripper 3000 (Castle Peak)",
+      "release_year": 2019,
+      "package_id": "amd-sp3-str4",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "castle-peak-4ccd",
+          "label": "4× Zen 2 CCD + 1× Rome sIOD",
+          "status": "primary",
+          "dies": [
+            { "die_id": "amd-zen2-ccd", "count": 4, "active_note": "32C (3970X) / 24C (3960X)" },
+            { "die_id": "amd-rome-siod", "count": 1, "active_note": "416 mm² 12nm sIOD" }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 712.0,
+            "precision": "sum_of_dies",
+            "note": null
+          },
+          "identifiers": { "chip_marking": [], "stepping": ["B0"], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-tr-3990x",
+      "name": "AMD Ryzen Threadripper 3990X / PRO 3995WX",
+      "aliases": ["3990X", "3995WX", "TR 3990X"],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "workstation",
+      "series": "Threadripper 3000 (Castle Peak)",
+      "release_year": 2020,
+      "package_id": "amd-sp3-str4",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "castle-peak-8ccd",
+          "label": "8× Zen 2 CCD + 1× Rome sIOD",
+          "status": "primary",
+          "dies": [
+            { "die_id": "amd-zen2-ccd", "count": 8, "active_note": "64C/128T" },
+            { "die_id": "amd-rome-siod", "count": 1, "active_note": null }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 1008.0,
+            "precision": "sum_of_dies",
+            "note": "與伺服器 EPYC 7742 採用完全相同的 8× Zen 2 CCD + 1× Rome sIOD 晶粒組合！"
+          },
+          "identifiers": { "chip_marking": [], "stepping": ["B0"], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-tr-pro-5975wx",
+      "name": "AMD Ryzen Threadripper PRO 5975WX / 5965WX",
+      "aliases": ["5975WX", "5965WX"],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "workstation",
+      "series": "Threadripper PRO 5000WX (Chagall)",
+      "release_year": 2022,
+      "package_id": "amd-sp3-str4",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "chagall-4ccd",
+          "label": "4× Zen 3 CCD + 1× Milan sIOD",
+          "status": "primary",
+          "dies": [
+            { "die_id": "amd-zen3-ccd", "count": 4, "active_note": "32C (5975WX) / 24C (5965WX)" },
+            { "die_id": "amd-rome-siod", "count": 1, "active_note": "沿用 416 mm² GF 12nm sIOD" }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 738.8,
+            "precision": "sum_of_dies",
+            "note": null
+          },
+          "identifiers": { "chip_marking": [], "stepping": ["B2"], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-tr-pro-5995wx",
+      "name": "AMD Ryzen Threadripper PRO 5995WX",
+      "aliases": ["5995WX", "TR 5995WX"],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "workstation",
+      "series": "Threadripper PRO 5000WX (Chagall)",
+      "release_year": 2022,
+      "package_id": "amd-sp3-str4",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "chagall-8ccd",
+          "label": "8× Zen 3 CCD + 1× Milan sIOD",
+          "status": "primary",
+          "dies": [
+            { "die_id": "amd-zen3-ccd", "count": 8, "active_note": "64C/128T" },
+            { "die_id": "amd-rome-siod", "count": 1, "active_note": null }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 1061.6,
+            "precision": "sum_of_dies",
+            "note": "與伺服器 EPYC 7763 共用完全相同的 8× Zen 3 CCD + 1× sIOD 晶粒組合！"
+          },
+          "identifiers": { "chip_marking": [], "stepping": ["B2"], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-tr-7970x",
+      "name": "AMD Ryzen Threadripper 7970X / 7960X / PRO 7975WX",
+      "aliases": ["7970X", "7960X", "7975WX", "7965WX"],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "workstation",
+      "series": "Threadripper 7000 (Storm Peak)",
+      "release_year": 2023,
+      "package_id": "amd-str5-sp6",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "storm-peak-4ccd",
+          "label": "4× Zen 4 CCD + 1× Genoa sIOD",
+          "status": "primary",
+          "dies": [
+            { "die_id": "amd-zen4-ccd", "count": 4, "active_note": "32C (7970X/7975WX) / 24C (7960X/7965WX)" },
+            { "die_id": "amd-genoa-siod", "count": 1, "active_note": "24.79 × 16.00 mm 6nm sIOD" }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 680.6,
+            "precision": "sum_of_dies",
+            "note": null
+          },
+          "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-tr-7980x",
+      "name": "AMD Ryzen Threadripper 7980X / PRO 7985WX",
+      "aliases": ["7980X", "7985WX", "TR 7980X"],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "workstation",
+      "series": "Threadripper 7000 (Storm Peak)",
+      "release_year": 2023,
+      "package_id": "amd-str5-sp6",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "storm-peak-8ccd",
+          "label": "8× Zen 4 CCD + 1× Genoa sIOD",
+          "status": "primary",
+          "dies": [
+            { "die_id": "amd-zen4-ccd", "count": 8, "active_note": "64C/128T" },
+            { "die_id": "amd-genoa-siod", "count": 1, "active_note": null }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 964.6,
+            "precision": "sum_of_dies",
+            "note": null
+          },
+          "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-tr-pro-7995wx",
+      "name": "AMD Ryzen Threadripper PRO 7995WX",
+      "aliases": ["7995WX", "TR 7995WX"],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "workstation",
+      "series": "Threadripper PRO 7000WX (Storm Peak)",
+      "release_year": 2023,
+      "package_id": "amd-str5-sp6",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "storm-peak-12ccd",
+          "label": "12× Zen 4 CCD + 1× Genoa sIOD",
+          "status": "primary",
+          "dies": [
+            { "die_id": "amd-zen4-ccd", "count": 12, "active_note": "96C/192T" },
+            { "die_id": "amd-genoa-siod", "count": 1, "active_note": "8 通道 DDR5 (PRO)" }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 1248.6,
+            "precision": "sum_of_dies",
+            "note": "與伺服器 EPYC 9654 共用完全相同的 12× Zen 4 CCD + 1× Genoa sIOD 晶粒組合（封裝在更緊湊的 sTR5 75.4 × 58.5 mm 基板中）！"
+          },
+          "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-tr-9970x",
+      "name": "AMD Ryzen Threadripper 9970X / 9960X / PRO 9975WX",
+      "aliases": ["9970X", "9960X", "9975WX", "9965WX"],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "workstation",
+      "series": "Threadripper 9000 (Shimada Peak)",
+      "release_year": 2025,
+      "package_id": "amd-str5-sp6",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "shimada-peak-4ccd",
+          "label": "4× Zen 5 CCD + 1× Turin sIOD",
+          "status": "primary",
+          "dies": [
+            { "die_id": "amd-zen5-ccd", "count": 4, "active_note": "32C (9970X) / 24C (9960X)，與桌機 9950X 共用 Zen 5 CCD" },
+            { "die_id": "amd-turin-siod", "count": 1, "active_note": "Turin 衍生 6nm sIOD (DDR5-6400)" }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 679.4,
+            "precision": "sum_of_dies",
+            "note": null
+          },
+          "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-tr-9980x",
+      "name": "AMD Ryzen Threadripper 9980X / PRO 9985WX",
+      "aliases": ["9980X", "9985WX", "TR 9980X"],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "workstation",
+      "series": "Threadripper 9000 (Shimada Peak)",
+      "release_year": 2025,
+      "package_id": "amd-str5-sp6",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "shimada-peak-8ccd",
+          "label": "8× Zen 5 CCD + 1× Turin sIOD",
+          "status": "primary",
+          "dies": [
+            { "die_id": "amd-zen5-ccd", "count": 8, "active_note": "64C/128T" },
+            { "die_id": "amd-turin-siod", "count": 1, "active_note": null }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 961.8,
+            "precision": "sum_of_dies",
+            "note": null
+          },
+          "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-tr-pro-9995wx",
+      "name": "AMD Ryzen Threadripper PRO 9995WX",
+      "aliases": ["9995WX", "TR 9995WX"],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "workstation",
+      "series": "Threadripper PRO 9000WX (Shimada Peak)",
+      "release_year": 2025,
+      "package_id": "amd-str5-sp6",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "shimada-peak-12ccd",
+          "label": "12× Zen 5 CCD + 1× Turin sIOD",
+          "status": "primary",
+          "dies": [
+            { "die_id": "amd-zen5-ccd", "count": 12, "active_note": "96C/192T, 384MB L3" },
+            { "die_id": "amd-turin-siod", "count": 1, "active_note": "8 通道 DDR5-6400" }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 1244.2,
+            "precision": "sum_of_dies",
+            "note": "sTR5 旗艦 96 核心 Zen 5 工作站處理器（沿用 sTR5 75.4 × 58.5 mm 封裝）。"
+          },
+          "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-epyc-7601",
+      "name": "AMD EPYC 7601 (Naples)",
+      "aliases": ["EPYC 7601", "Naples"],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "server",
+      "series": "EPYC 7001 (Naples)",
+      "release_year": 2017,
+      "package_id": "amd-sp3-str4",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "naples-4die",
+          "label": "4× 14nm Zeppelin MCM",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-zeppelin-14nm", "count": 4, "active_note": "32C/64T，初代 EPYC 採四顆 Zeppelin 互連" }],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 852.0,
+            "precision": "sum_of_dies",
+            "note": null
+          },
+          "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-epyc-7742",
+      "name": "AMD EPYC 7742 / 7702 (Rome)",
+      "aliases": ["EPYC 7742", "EPYC 7702", "Rome"],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "server",
+      "series": "EPYC 7002 (Rome)",
+      "release_year": 2019,
+      "package_id": "amd-sp3-str4",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "rome-8ccd",
+          "label": "8× Zen 2 CCD + 1× Rome sIOD",
+          "status": "primary",
+          "dies": [
+            { "die_id": "amd-zen2-ccd", "count": 8, "active_note": "64C/128T" },
+            { "die_id": "amd-rome-siod", "count": 1, "active_note": "416 mm² GF 12nm" }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 1008.0,
+            "precision": "sum_of_dies",
+            "note": null
+          },
+          "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-epyc-7763",
+      "name": "AMD EPYC 7763 / 7773X (Milan / Milan-X)",
+      "aliases": ["EPYC 7763", "EPYC 7773X", "Milan", "Milan-X"],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "server",
+      "series": "EPYC 7003 (Milan)",
+      "release_year": 2021,
+      "package_id": "amd-sp3-str4",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "milan-8ccd",
+          "label": "8× Zen 3 CCD + 1× Milan sIOD",
+          "status": "primary",
+          "dies": [
+            { "die_id": "amd-zen3-ccd", "count": 8, "active_note": "64C/128T；7773X (Milan-X) 於每顆 CCD 頂面堆疊 41 mm² 3D V-Cache 共 768MB L3" },
+            { "die_id": "amd-rome-siod", "count": 1, "active_note": null }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 1061.6,
+            "precision": "sum_of_dies",
+            "note": null
+          },
+          "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-epyc-9654",
+      "name": "AMD EPYC 9654 / 9684X (Genoa / Genoa-X)",
+      "aliases": ["EPYC 9654", "EPYC 9684X", "Genoa"],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "server",
+      "series": "EPYC 9004 (Genoa)",
+      "release_year": 2022,
+      "package_id": "amd-sp5",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "genoa-12ccd",
+          "label": "12× Zen 4 CCD + 1× Genoa sIOD",
+          "status": "primary",
+          "dies": [
+            { "die_id": "amd-zen4-ccd", "count": 12, "active_note": "96C/192T（9684X 每顆堆疊 36 mm² 3D V-Cache 達 1,152MB L3）" },
+            { "die_id": "amd-genoa-siod", "count": 1, "active_note": "12 通道 DDR5" }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 1248.6,
+            "precision": "sum_of_dies",
+            "note": "總電晶體約 90B，採用大型 SP5（75.4 × 72.0 mm）封裝。"
+          },
+          "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-epyc-9754",
+      "name": "AMD EPYC 9754 (Bergamo 128C)",
+      "aliases": ["EPYC 9754", "Bergamo"],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "server",
+      "series": "EPYC 97x4 (Bergamo)",
+      "release_year": 2023,
+      "package_id": "amd-sp5",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "bergamo-8ccd",
+          "label": "8× Zen 4c CCD + 1× Genoa sIOD",
+          "status": "primary",
+          "dies": [
+            { "die_id": "amd-zen4c-ccd", "count": 8, "active_note": "128C/256T (16C/CCD, 72.7 mm²)" },
+            { "die_id": "amd-genoa-siod", "count": 1, "active_note": "與 Genoa 共用同顆 6nm sIOD" }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 978.2,
+            "precision": "sum_of_dies",
+            "note": "總電晶體約 82B，SP5 腳位相容。"
+          },
+          "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-epyc-8534p",
+      "name": "AMD EPYC 8534P (Siena SP6)",
+      "aliases": ["EPYC 8534P", "Siena"],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "server",
+      "series": "EPYC 8004 (Siena)",
+      "release_year": 2023,
+      "package_id": "amd-str5-sp6",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "siena-4ccd",
+          "label": "4× Zen 4c CCD + 1× Genoa sIOD (SP6 6-ch)",
+          "status": "primary",
+          "dies": [
+            { "die_id": "amd-zen4c-ccd", "count": 4, "active_note": "64C/128T" },
+            { "die_id": "amd-genoa-siod", "count": 1, "active_note": "確認沿用 Genoa 同款 6nm sIOD，縮減為 6 通道 DDR5 單路邊緣規格" }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 687.4,
+            "precision": "sum_of_dies",
+            "note": null
+          },
+          "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-epyc-9755",
+      "name": "AMD EPYC 9755 (Turin 128C Zen 5)",
+      "aliases": ["EPYC 9755", "Turin"],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "server",
+      "series": "EPYC 9005 (Turin)",
+      "release_year": 2024,
+      "package_id": "amd-sp5",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "turin-16ccd",
+          "label": "16× Zen 5 CCD + 1× Turin sIOD",
+          "status": "primary",
+          "dies": [
+            { "die_id": "amd-zen5-ccd", "count": 16, "active_note": "128C/256T, 512MB L3（與桌機 9950X 共用同款 Zen 5 CCD）" },
+            { "die_id": "amd-turin-siod", "count": 1, "active_note": "16 通道 GMI3-W, 12 通道 DDR5-6000" }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 1526.6,
+            "precision": "sum_of_dies",
+            "note": "SP5 封裝下塞入高達 16 顆 Zen 5 CCD + 1 顆 sIOD（共 17 顆裸晶）。"
+          },
+          "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-epyc-9965",
+      "name": "AMD EPYC 9965 (Turin Dense 192C Zen 5c)",
+      "aliases": ["EPYC 9965", "Turin Dense"],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "server",
+      "series": "EPYC 9005 (Turin Dense)",
+      "release_year": 2024,
+      "package_id": "amd-sp5",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "turin-dense-12ccd",
+          "label": "12× Zen 5c CCD (N3E) + 1× Turin sIOD",
+          "status": "primary",
+          "dies": [
+            { "die_id": "amd-zen5c-ccd", "count": 12, "active_note": "192C/384T (14.83 × 5.70 mm, TSMC N3E)" },
+            { "die_id": "amd-turin-siod", "count": 1, "active_note": null }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 1411.4,
+            "precision": "sum_of_dies",
+            "note": "總電晶體上看 150B，為 SP5 腳位單顆核心數最高型號。"
+          },
+          "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
     }
   ]
 }

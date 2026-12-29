@@ -45,7 +45,7 @@
           },
           "platform": {
             "type": "string",
-            "enum": ["desktop", "mobile", "handheld", "tablet", "workstation"]
+            "enum": ["desktop", "mobile", "handheld", "tablet", "workstation", "server"]
           },
           "series": { "type": "string" },
           "release_year": {

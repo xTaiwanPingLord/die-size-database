@@ -8,7 +8,8 @@ const PLATFORM_LABELS = {
   mobile: '筆電',
   handheld: '掌機',
   tablet: '平板',
-  workstation: '工作站',
+  workstation: '工作站 / HEDT',
+  server: '伺服器 / DC',
   universal: '通用'
 };
 
@@ -230,14 +231,14 @@ function renderDieBlueprintSvg(items, { ihs = null } = {}) {
   const padTop = 36;
   const padBottom = 42;
 
-  const slotWidthsMm = shapes.map((s) => Math.max(s.w, 22));
+  const slotWidthsMm = shapes.map((s) => Math.max(s.w, 26));
   const gapMm = 10;
   const totalMmW =
     slotWidthsMm.reduce((acc, w) => acc + w, 0) + gapMm * Math.max(0, shapes.length - 1);
   const maxMmH = Math.max(...shapes.map((s) => s.h), 12);
 
-  // Scale down only if total width exceeds 540px so everything stays sharp and proportional
-  const targetMaxW = 540;
+  // Scale down only if total width exceeds 560px so everything stays sharp and proportional
+  const targetMaxW = 560;
   const effectiveScale = Math.min(pxPerMm, (targetMaxW - padX * 2) / Math.max(totalMmW, 1));
   const svgW = Math.max(320, Math.round(totalMmW * effectiveScale + padX * 2));
   const svgH = Math.round(maxMmH * effectiveScale + padTop + padBottom);
@@ -673,7 +674,7 @@ function renderIhsView() {
       return matchesTokens(hay, tokens);
     });
 
-  $('#result-count').textContent = `共 ${ihsPkgs.length} 種桌上型頂蓋（IHS）封裝規範`;
+  $('#result-count').textContent = `共 ${ihsPkgs.length} 種桌上型／工作站／伺服器頂蓋（IHS）封裝規範`;
   const grid = $('#ihs-grid');
 
   grid.innerHTML = ihsPkgs
@@ -787,7 +788,7 @@ function renderProductDetail(productId) {
   const ihsSection = pkg?.has_ihs && pkg.ihs
     ? `
       <div class="detail-section">
-        <h3>桌上型頂蓋（IHS）與封裝尺寸</h3>
+        <h3>頂蓋（IHS）與封裝尺寸</h3>
         <div class="callout callout-ihs">
           <strong>${esc(pkg.name)}</strong>：頂蓋外框 <span class="mono">${fmtNum(pkg.ihs.outer_length_mm)} × ${fmtNum(pkg.ihs.outer_width_mm)} mm</span>
           ${
@@ -1139,7 +1140,7 @@ function openDrawer(type, id, { pushHistory = true, updateHash = true } = {}) {
     kicker.textContent = '矽晶粒與共用家族';
     body.innerHTML = renderDieDetail(id);
   } else if (type === 'package') {
-    kicker.textContent = '桌上型頂蓋 IHS 規範';
+    kicker.textContent = '處理器頂蓋 IHS 規範';
     body.innerHTML = renderPackageDetail(id);
   }
 
@@ -1403,7 +1404,7 @@ async function init() {
   populateSelectOptions();
 
   const s = DB.meta.stats;
-  $('#header-meta').textContent = `2016–2026 消費級硬體 · ${s.product_count} 款型號 · ${s.die_count} 顆 Die（${s.dies_with_measured_lxw} 顆實測長寬）· ${s.multi_die_product_count} 款混用 · ${s.desktop_ihs_package_count} 種桌機頂蓋`;
+  $('#header-meta').textContent = `2016–2026 消費級／工作站／伺服器 · ${s.product_count} 款型號 · ${s.die_count} 顆 Die（${s.dies_with_measured_lxw} 顆實測長寬）· ${s.multi_die_product_count} 款混用 · ${s.desktop_ihs_package_count} 種頂蓋`;
   $('#count-products').textContent = s.product_count;
   $('#count-dies').textContent = s.die_count;
   $('#count-mixed').textContent = s.multi_die_product_count;

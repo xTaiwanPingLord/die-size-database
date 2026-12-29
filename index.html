@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>CPU / GPU Die 與頂蓋尺寸資料庫</title>
-  <meta name="description" content="2016–2026 消費級 CPU、GPU、Apple Silicon 與掌機裸晶 Die 尺寸、桌上型頂蓋 IHS、一 Die 多型號反查與同型號混用 Die 清單。" />
+  <meta name="description" content="2016–2026 消費級、工作站／HEDT 與伺服器／資料中心 CPU、GPU、Apple Silicon 與掌機裸晶 Die 尺寸、處理器頂蓋 IHS、一 Die 多型號反查與同型號混用 Die 清單。" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
@@ -31,7 +31,7 @@
           混用多 Die <span class="count-pill warn" id="count-mixed">-</span>
         </button>
         <button class="tab-btn" role="tab" aria-selected="false" data-tab="ihs">
-          桌機頂蓋 IHS <span class="count-pill" id="count-ihs">-</span>
+          頂蓋 IHS <span class="count-pill" id="count-ihs">-</span>
         </button>
       </div>
     </nav>
@@ -46,7 +46,7 @@
         <input
           id="search-input"
           type="search"
-          placeholder="搜尋型號、Die 代號、S-Spec、刻印、腳位（例：13400、AD103、SRMBF、AM5、Switch 2）…  按 / 聚焦"
+          placeholder="搜尋型號、Die 代號、S-Spec、刻印、腳位（例：13400、AD103、AM5、EPYC、Xeon、B200）…  按 / 聚焦"
           autocomplete="off"
           spellcheck="false"
         />
@@ -69,6 +69,8 @@
           <option value="desktop">桌機 Desktop</option>
           <option value="mobile">筆電 Mobile</option>
           <option value="handheld">掌機 Handheld</option>
+          <option value="workstation">工作站 / HEDT</option>
+          <option value="server">伺服器 / 資料中心</option>
         </select>
         <select id="sort-products" aria-label="排序方式">
           <option value="year_desc">年份：新 → 舊</option>
@@ -132,7 +134,7 @@
       </div>
 
       <div id="filters-ihs" class="filter-row" hidden>
-        <span class="toolbar-hint">桌上型處理器金屬頂蓋（IHS）與基板尺寸參考；點選腳位可查看所有對應型號</span>
+        <span class="toolbar-hint">桌上型、HEDT 工作站與伺服器處理器金屬頂蓋（IHS）與基板尺寸參考；點選腳位可查看所有對應型號</span>
       </div>
 
       <div class="result-bar">

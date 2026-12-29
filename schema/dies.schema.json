@@ -49,6 +49,8 @@
               "monolithic_gpu",
               "gpu_gcd",
               "gpu_mcd",
+              "gpu_xcd",
+              "gpu_iod",
               "gpu_hbm_package",
               "monolithic_cpu",
               "monolithic_apu",

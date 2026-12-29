@@ -398,7 +398,7 @@
         "foundry": "TSMC",
         "node": "N5"
       },
-      "transistors_billion": null,
+      "transistors_billion": 6.57,
       "dimensions": {
         "area_mm2": 71.0,
         "measured_area_mm2": 69.5,
@@ -510,7 +510,7 @@
         "foundry": "TSMC",
         "node": "N4P / N4X"
       },
-      "transistors_billion": null,
+      "transistors_billion": 8.32,
       "dimensions": {
         "area_mm2": 70.6,
         "measured_area_mm2": 70.2,
@@ -634,6 +634,143 @@
       "sources": [
         "AMD CES 2025 / 2026 Disclosures",
         "TechPowerUp / ComputerBase (Krackan Point)"
+      ]
+    },
+    {
+      "id": "amd-rome-siod",
+      "vendor": "AMD",
+      "category": "cpu",
+      "codename": "Rome / Milan Server IOD (sIOD)",
+      "stepping": null,
+      "architecture": "Zen 2 / Zen 3 Server I/O",
+      "role": "cpu_iod",
+      "process": {
+        "foundry": "GlobalFoundries",
+        "node": "12LP"
+      },
+      "transistors_billion": 8.34,
+      "dimensions": {
+        "area_mm2": 416.0,
+        "measured_area_mm2": null,
+        "length_mm": null,
+        "width_mm": null,
+        "precision": "area_only",
+        "note": "官方公布面積 416 mm²、8.34B 電晶體，支援 8 通道 DDR4、128 條 PCIe 4.0 與最多 8 顆 CCD。"
+      },
+      "release_year": 2019,
+      "notes": "同時用於 EPYC 7002 (Rome)、EPYC 7003 (Milan / Milan-X)、Threadripper 3000 與 Threadripper PRO 3000WX / 5000WX。",
+      "sources": [
+        "AMD ISSCC / TechPowerUp / HardwareLuxx (Rome sIOD)"
+      ]
+    },
+    {
+      "id": "amd-genoa-siod",
+      "vendor": "AMD",
+      "category": "cpu",
+      "codename": "Genoa / Storm Peak / Siena Server IOD (sIOD)",
+      "stepping": null,
+      "architecture": "Zen 4 Server/HEDT I/O",
+      "role": "cpu_iod",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N6"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 396.6,
+        "measured_area_mm2": 396.64,
+        "length_mm": 24.79,
+        "width_mm": 16.0,
+        "precision": "die_shot",
+        "note": "Die Shot 分析尺寸 24.79 × 16.00 mm（396.64 mm²，ISSCC 淨面積約 384–388 mm²），支援最多 12 通道 DDR5、128 條 PCIe 5.0 與 12 顆 CCD。"
+      },
+      "release_year": 2022,
+      "notes": "高度跨平台共用：EPYC 9004 (Genoa / Bergamo)、EPYC 8004 (Siena，屏蔽為 6 通道 / 4 CCD) 與 Threadripper 7000 / PRO 7000WX 皆共用此 6nm sIOD。",
+      "sources": [
+        "Locuza / Angstronomics / XFastest (Genoa sIOD die shot)",
+        "ServeTheHome / TechPowerUp (Siena & Storm Peak)"
+      ]
+    },
+    {
+      "id": "amd-turin-siod",
+      "vendor": "AMD",
+      "category": "cpu",
+      "codename": "Turin / Shimada Peak Server IOD (sIOD)",
+      "stepping": null,
+      "architecture": "Zen 5 Server/HEDT I/O",
+      "role": "cpu_iod",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N6"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 397.0,
+        "measured_area_mm2": null,
+        "length_mm": null,
+        "width_mm": null,
+        "precision": "area_only",
+        "note": "維持與 Genoa 相近的 ~397 mm² 級距，升級支援最多 16 條 GMI3-W 通道（最高 16 顆 CCD）與原生 DDR5-6000 / 6400。"
+      },
+      "release_year": 2024,
+      "notes": "用於 EPYC 9005 (Turin / Turin Dense) 與 2025 年 Threadripper 9000 / PRO 9000WX（Shimada Peak）。",
+      "sources": [
+        "TechInsights / Chips and Cheese / SemiAnalysis (Turin sIOD)"
+      ]
+    },
+    {
+      "id": "amd-zen4c-ccd",
+      "vendor": "AMD",
+      "category": "cpu",
+      "codename": "Bergamo / Siena CCD (Zen 4c 16-Core)",
+      "stepping": null,
+      "architecture": "Zen 4c",
+      "role": "cpu_ccd",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N5"
+      },
+      "transistors_billion": 9.0,
+      "dimensions": {
+        "area_mm2": 72.7,
+        "measured_area_mm2": null,
+        "length_mm": null,
+        "width_mm": null,
+        "precision": "area_only",
+        "note": "AMD ISSCC / Hot Chips 公布面積 72.7 mm²，在幾乎與標準 8 核 Zen 4 CCD 相同面積內塞入 16 顆緊湊型 Zen 4c 核心（2× 8C CCX）。"
+      },
+      "release_year": 2023,
+      "notes": "用於 EPYC 97x4 (Bergamo, 8× CCD = 128C) 與 EPYC 8004 (Siena, 4× CCD = 64C)。",
+      "sources": [
+        "AMD ISSCC / Hot Chips / SemiAnalysis (Zen 4c CCD)"
+      ]
+    },
+    {
+      "id": "amd-zen5c-ccd",
+      "vendor": "AMD",
+      "category": "cpu",
+      "codename": "Turin Dense CCD (Zen 5c 16-Core / Prometheus)",
+      "stepping": null,
+      "architecture": "Zen 5c",
+      "role": "cpu_ccd",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N3E"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 84.53,
+        "measured_area_mm2": 84.53,
+        "length_mm": 14.83,
+        "width_mm": 5.7,
+        "precision": "measured",
+        "note": "TechInsights 數位樓層圖實測 14.83 × 5.70 mm（84.53 mm²），細長單一 16 核 CCX 佈局，首款台積電 N3E 製程 Zen CCD。"
+      },
+      "release_year": 2024,
+      "notes": "用於 192 核心旗艦 EPYC 9965（12× Zen 5c CCD + 1× Turin sIOD）。",
+      "sources": [
+        "TechInsights (EPYC 9965 KSCCD floorplan)",
+        "Tom's Hardware / Expreview"
       ]
     }
   ]
