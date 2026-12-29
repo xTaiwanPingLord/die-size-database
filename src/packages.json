@@ -1,0 +1,402 @@
+{
+  "$schema": "../schema/packages.schema.json",
+  "schema_version": "1.0.0",
+  "packages": [
+    {
+      "id": "intel-lga1700",
+      "name": "Intel LGA 1700",
+      "vendor": "Intel",
+      "platform": "desktop",
+      "category": "cpu",
+      "socket": "LGA 1700",
+      "has_ihs": true,
+      "substrate_mm": {
+        "length": 45.0,
+        "width": 37.5
+      },
+      "ihs": {
+        "shape": "rectangular",
+        "outer_length_mm": 38.3,
+        "outer_width_mm": 28.3,
+        "contact_length_mm": 38.3,
+        "contact_width_mm": 28.3,
+        "thickness_mm": null,
+        "z_height_from_pcb_mm": "6.53-7.53",
+        "mounting_pattern_mm": "78 × 78",
+        "notes": "長方形金屬頂蓋設計，基板 45.0 × 37.5 mm，封裝總高度上限約 4.36 mm（從底部接點至頂蓋表面）。對應第 12 / 13 / 14 代桌上型 Core 處理器。"
+      },
+      "notes": "相較前代 LGA 1200 顯著拉長，散熱器需使用 78 × 78 mm 扣具。",
+      "sources": [
+        "Intel 12th/13th/14th Gen Core Processor Datasheet Vol. 1",
+        "Igor's LAB LGA 1700 Mechanical Analysis"
+      ]
+    },
+    {
+      "id": "intel-lga1851",
+      "name": "Intel LGA 1851",
+      "vendor": "Intel",
+      "platform": "desktop",
+      "category": "cpu",
+      "socket": "LGA 1851",
+      "has_ihs": true,
+      "substrate_mm": {
+        "length": 45.0,
+        "width": 37.5
+      },
+      "ihs": {
+        "shape": "rectangular",
+        "outer_length_mm": 38.3,
+        "outer_width_mm": 28.3,
+        "contact_length_mm": 38.3,
+        "contact_width_mm": 28.3,
+        "thickness_mm": null,
+        "z_height_from_pcb_mm": "6.53-7.53",
+        "mounting_pattern_mm": "78 × 78",
+        "notes": "沿用與 LGA 1700 相同的基板外觀尺寸、頂蓋外型、Z 軸高度與散熱器孔距，散熱器扣具完全相容；但因 Arrow Lake 採分離式 Tile 設計，核心主要發熱點位置略有偏移。"
+      },
+      "notes": "對應 Core Ultra 200S（Arrow Lake-S）桌上型處理器。",
+      "sources": [
+        "Intel Core Ultra 200S Platform Mechanical Specifications",
+        "Tom's Hardware / Coolaler LGA 1851 Coverage"
+      ]
+    },
+    {
+      "id": "intel-lga1200",
+      "name": "Intel LGA 1200",
+      "vendor": "Intel",
+      "platform": "desktop",
+      "category": "cpu",
+      "socket": "LGA 1200",
+      "has_ihs": true,
+      "substrate_mm": {
+        "length": 37.5,
+        "width": 37.5
+      },
+      "ihs": {
+        "shape": "square",
+        "outer_length_mm": 32.0,
+        "outer_width_mm": 32.0,
+        "contact_length_mm": 32.0,
+        "contact_width_mm": 32.0,
+        "thickness_mm": null,
+        "z_height_from_pcb_mm": "7.45-8.12",
+        "mounting_pattern_mm": "75 × 75",
+        "notes": "傳統正方形封裝（37.5 × 37.5 mm 基板），頂蓋平坦接觸區約 31–32 × 31–32 mm（市售預裁導熱片規格 32 × 32 mm，底部外緣法蘭約 34.2 mm），與 LGA 115x 共用 75 × 75 mm 散熱器孔距。"
+      },
+      "notes": "對應第 10 / 11 代桌上型 Core 處理器（Comet Lake / Rocket Lake）。",
+      "sources": [
+        "Intel 10th/11th Gen S-Processor Datasheet Vol. 1",
+        "Thermal Grizzly LGA 115x/1200 Specifications"
+      ]
+    },
+    {
+      "id": "intel-lga1151",
+      "name": "Intel LGA 1151 (v1 / v2)",
+      "vendor": "Intel",
+      "platform": "desktop",
+      "category": "cpu",
+      "socket": "LGA 1151",
+      "has_ihs": true,
+      "substrate_mm": {
+        "length": 37.5,
+        "width": 37.5
+      },
+      "ihs": {
+        "shape": "square",
+        "outer_length_mm": 32.0,
+        "outer_width_mm": 32.0,
+        "contact_length_mm": 32.0,
+        "contact_width_mm": 32.0,
+        "thickness_mm": null,
+        "z_height_from_pcb_mm": "7.45-8.12",
+        "mounting_pattern_mm": "75 × 75",
+        "notes": "與 LGA 1200 封裝外觀與散熱幾何完全一致：37.5 × 37.5 mm 基板、頂蓋平坦區約 31–32 mm 正方形（預裁導熱片常見 32 × 32 mm）、封裝總厚約 4.38 mm。對應第 6～9 代桌上型 Core 處理器。"
+      },
+      "notes": "涵蓋 Skylake / Kaby Lake（v1）與 Coffee Lake / Coffee Lake Refresh（v2）。",
+      "sources": [
+        "Intel 6th–9th Gen S-Processor Datasheet Vol. 1",
+        "Intel LGA 115x TMDG / Thermal Grizzly Specs"
+      ]
+    },
+    {
+      "id": "amd-am4",
+      "name": "AMD Socket AM4",
+      "vendor": "AMD",
+      "platform": "desktop",
+      "category": "cpu",
+      "socket": "AM4",
+      "has_ihs": true,
+      "substrate_mm": {
+        "length": 40.0,
+        "width": 40.0
+      },
+      "ihs": {
+        "shape": "square",
+        "outer_length_mm": 37.4,
+        "outer_width_mm": 37.4,
+        "contact_length_mm": 37.4,
+        "contact_width_mm": 37.4,
+        "thickness_mm": 3.3,
+        "z_height_from_pcb_mm": null,
+        "mounting_pattern_mm": "90 × 54",
+        "notes": "整片平整正方形金屬頂蓋（約 37.4 × 37.4 mm），頂蓋厚度約 3.3 mm，連同基板總高度約 4.57 mm。"
+      },
+      "notes": "對應 Ryzen 1000～5000 系列桌上型處理器（PGA 針腳式封裝）。",
+      "sources": [
+        "AMD AM4 Package Mechanical Reference"
+      ]
+    },
+    {
+      "id": "amd-am5",
+      "name": "AMD Socket AM5",
+      "vendor": "AMD",
+      "platform": "desktop",
+      "category": "cpu",
+      "socket": "AM5",
+      "has_ihs": true,
+      "substrate_mm": {
+        "length": 40.0,
+        "width": 40.0
+      },
+      "ihs": {
+        "shape": "notched_square",
+        "outer_length_mm": 37.0,
+        "outer_width_mm": 37.0,
+        "contact_length_mm": 29.0,
+        "contact_width_mm": 29.0,
+        "thickness_mm": 3.65,
+        "z_height_from_pcb_mm": null,
+        "mounting_pattern_mm": "90 × 54",
+        "notes": "標誌性八爪魚缺口頂蓋：含突出邊角外框約 37 × 37 mm，中央無缺口連續接觸平面約 29 × 29 mm（市售相變片/石墨片常見搭配 30×30～32×32 mm）。為了相容 AM4 散熱器高度，頂蓋厚度加厚至約 3.6–3.7 mm。"
+      },
+      "notes": "對應 Ryzen 7000 / 8000G / 9000 系列桌上型處理器（LGA 1718 封裝）。",
+      "sources": [
+        "AMD Socket AM5 Thermal & Mechanical Guidelines",
+        "Igor's LAB / Thermal Grizzly AM5 Measurements"
+      ]
+    },
+    {
+      "id": "gpu-bga-desktop",
+      "name": "Desktop Discrete GPU Bare-Die (BGA)",
+      "vendor": "Universal",
+      "platform": "desktop",
+      "category": "gpu",
+      "socket": null,
+      "has_ihs": false,
+      "substrate_mm": null,
+      "ihs": null,
+      "notes": "桌上型獨立顯示卡 BGA 裸晶封裝，無金屬頂蓋，散熱器直接接觸裸晶表面（部分高階核心周圍配有防壓金屬保護框）。實際基板尺寸依各 GPU 核心等級而異。",
+      "sources": [
+        "Standard Desktop GPU BGA Packaging"
+      ]
+    },
+    {
+      "id": "gpu-bga-mobile",
+      "name": "Mobile Discrete GPU Bare-Die (BGA)",
+      "vendor": "Universal",
+      "platform": "mobile",
+      "category": "gpu",
+      "socket": null,
+      "has_ihs": false,
+      "substrate_mm": null,
+      "ihs": null,
+      "notes": "筆記型電腦獨立顯示卡 BGA 裸晶封裝，無頂蓋，散熱模組直接接觸裸晶。",
+      "sources": [
+        "Standard Mobile GPU BGA Packaging"
+      ]
+    },
+    {
+      "id": "intel-bga1744-mobile",
+      "name": "Intel BGA1744 Mobile (CPU + On-Package PCH)",
+      "vendor": "Intel",
+      "platform": "mobile",
+      "category": "cpu",
+      "socket": "FCBGA1744",
+      "has_ihs": false,
+      "substrate_mm": {
+        "length": 50.0,
+        "width": 25.0
+      },
+      "ihs": null,
+      "notes": "Intel 第 12 / 13 代筆電 P / H 系列採用的多晶片封裝（MCP），在同一塊 50 × 25 mm 基板上並排放置 CPU 裸晶與 PCH-P 南橋裸晶，無頂蓋。",
+      "sources": [
+        "Intel 12th/13th Gen Mobile Processor Datasheet",
+        "Notebookcheck Alder Lake-P Package Analysis"
+      ]
+    },
+    {
+      "id": "intel-bga1964-hx",
+      "name": "Intel BGA1964 Mobile HX (Bare-Die Desktop Silicon)",
+      "vendor": "Intel",
+      "platform": "mobile",
+      "category": "cpu",
+      "socket": "FCBGA1964",
+      "has_ihs": false,
+      "substrate_mm": {
+        "length": 45.0,
+        "width": 37.5
+      },
+      "ihs": null,
+      "notes": "高階電競筆電 HX 系列專用封裝，將桌機等級裸晶直接焊於 45.0 × 37.5 mm BGA 基板上（無頂蓋，PCH 獨立設於主機板）。",
+      "sources": [
+        "Intel 12th/13th/14th Gen HX-Series Datasheet"
+      ]
+    },
+    {
+      "id": "intel-foveros-mobile",
+      "name": "Intel Mobile Disaggregated Foveros BGA",
+      "vendor": "Intel",
+      "platform": "mobile",
+      "category": "cpu",
+      "socket": "FCBGA2049 / FCBGA2540",
+      "has_ihs": false,
+      "substrate_mm": null,
+      "ihs": null,
+      "notes": "Meteor Lake / Arrow Lake-H / Panther Lake 等多 Tile Foveros 3D 行動封裝，無頂蓋，頂部由多顆緊密排列的邏輯 Tile 與結構填充矽共同構成散熱接觸面。",
+      "sources": [
+        "Intel Core Ultra Mobile Platform Briefs"
+      ]
+    },
+    {
+      "id": "intel-bga2833-lunar-lake",
+      "name": "Intel BGA2833 MoP (Lunar Lake)",
+      "vendor": "Intel",
+      "platform": "mobile",
+      "category": "cpu",
+      "socket": "FCBGA2833",
+      "has_ihs": false,
+      "substrate_mm": null,
+      "ihs": null,
+      "notes": "Lunar Lake（Core Ultra 200V）專用 Memory-on-Package 封裝，將 LPDDR5X 記憶體直接整合於封裝基板側邊，中央為 Compute Tile + Platform Controller Tile 裸晶模組，無頂蓋。",
+      "sources": [
+        "Intel Core Ultra 200V Architecture Overview"
+      ]
+    },
+    {
+      "id": "amd-fp7-fp8-mobile",
+      "name": "AMD FP7 / FP8 Mobile APU (BGA)",
+      "vendor": "AMD",
+      "platform": "mobile",
+      "category": "apu",
+      "socket": "FP7 / FP7r2 / FP8",
+      "has_ihs": false,
+      "substrate_mm": {
+        "length": 40.0,
+        "width": 25.0
+      },
+      "ihs": null,
+      "notes": "AMD 主流筆電與掌機單體式 APU 封裝（Rembrandt / Phoenix / Hawk Point / Strix Point），無頂蓋，裸晶直接接觸散熱器。",
+      "sources": [
+        "AMD Mobile Platform Specifications"
+      ]
+    },
+    {
+      "id": "amd-fp11-strix-halo",
+      "name": "AMD FP11 High-Power Mobile Chiplet (BGA)",
+      "vendor": "AMD",
+      "platform": "mobile",
+      "category": "apu",
+      "socket": "FP11",
+      "has_ihs": false,
+      "substrate_mm": null,
+      "ihs": null,
+      "notes": "AMD Ryzen AI Max（Strix Halo）大型多晶粒行動封裝，無頂蓋，基板上裸露 1~2 顆 Zen 5 CCD 與 1 顆大型 IOD/iGPU 晶粒。",
+      "sources": [
+        "AMD Strix Halo Architecture Disclosures"
+      ]
+    },
+    {
+      "id": "amd-fl1-mobile",
+      "name": "AMD FL1 Mobile HX Chiplet (BGA)",
+      "vendor": "AMD",
+      "platform": "mobile",
+      "category": "cpu",
+      "socket": "FL1",
+      "has_ihs": false,
+      "substrate_mm": {
+        "length": 40.0,
+        "width": 40.0
+      },
+      "ihs": null,
+      "notes": "AMD Dragon Range / Fire Range 高階電競筆電 HX 封裝，將桌機級多晶粒（CCD + cIOD）移植至 40 × 40 mm BGA 基板，無頂蓋。",
+      "sources": [
+        "AMD Ryzen 7045HX / 9000HX Platform Briefs"
+      ]
+    },
+    {
+      "id": "gpu-hbm-interposer",
+      "name": "Desktop GPU HBM2 Silicon Interposer BGA",
+      "vendor": "AMD",
+      "platform": "desktop",
+      "category": "gpu",
+      "socket": null,
+      "has_ihs": false,
+      "substrate_mm": null,
+      "ihs": null,
+      "notes": "GPU 主核心與 2~4 顆 HBM2 堆疊記憶體共同封裝於同一矽中介層（Silicon Interposer），整組裸晶需同時與散熱底座接觸（Vega 10 另有封膠平整 Molded 與未封膠高低差 Unmolded 兩種封裝批次）。",
+      "sources": [
+        "AMD Hot Chips 29 / Igor's LAB Vega Packaging Analysis"
+      ]
+    },
+    {
+      "id": "intel-bga-mobile-monolithic",
+      "name": "Intel Mobile Monolithic BGA (Ice Lake / Tiger Lake)",
+      "vendor": "Intel",
+      "platform": "mobile",
+      "category": "cpu",
+      "socket": "FCBGA1526 / FCBGA1449 / FCBGA1787",
+      "has_ihs": false,
+      "substrate_mm": null,
+      "ihs": null,
+      "notes": "Intel 第 10 / 11 代行動版單體裸晶封裝（無頂蓋，部分 U 系列同基板另附小型 PCH 裸晶）。",
+      "sources": [
+        "Intel 10th/11th Gen Mobile Processor Datasheets"
+      ]
+    },
+    {
+      "id": "apple-sip-bare-die",
+      "name": "Apple Silicon SiP (Bare Die + On-Package Unified Memory)",
+      "vendor": "Apple",
+      "platform": "universal",
+      "category": "soc",
+      "socket": null,
+      "has_ihs": false,
+      "substrate_mm": null,
+      "ihs": null,
+      "notes": "Apple M 系列標準版／Pro／Max 採用系統級封裝（SiP），LPDDR4X/5/5X 統一記憶體顆粒緊鄰 SoC 裸晶並排在同塊有機基板側邊；SoC 裸晶本身無頂蓋，直接接觸散熱模組或石墨導熱片。",
+      "sources": [
+        "Apple Silicon Platform Teardowns / TechInsights"
+      ]
+    },
+    {
+      "id": "apple-ultrafusion-package",
+      "name": "Apple Silicon Ultra Package (UltraFusion + Unified Heat Spreader)",
+      "vendor": "Apple",
+      "platform": "desktop",
+      "category": "soc",
+      "socket": null,
+      "has_ihs": false,
+      "substrate_mm": null,
+      "ihs": null,
+      "notes": "Apple M1 / M2 / M3 / M5 Ultra 專用高階桌機封裝：透過 UltraFusion 矽橋接雙倍核心，外部覆蓋一體式鍍鎳銅質大型金屬均熱蓋（同時涵蓋多顆裸晶與四周統一記憶體顆粒；官方未公布精確金屬蓋長寬 mm）。",
+      "sources": [
+        "TechInsights / Apple Mac Studio Teardowns"
+      ]
+    },
+    {
+      "id": "handheld-soc-bga",
+      "name": "Gaming Handheld Custom SoC / APU (Bare-Die BGA)",
+      "vendor": "Universal",
+      "platform": "handheld",
+      "category": "soc",
+      "socket": null,
+      "has_ihs": false,
+      "substrate_mm": null,
+      "ihs": null,
+      "notes": "掌機專用客製化 SoC / APU 裸晶封裝（如 Steam Deck、Nintendo Switch / Switch 2），無 CPU 頂蓋，採裸晶直觸散熱片或銅管（Switch 外部另覆金屬屏蔽／均熱罩）。",
+      "sources": [
+        "iFixit / Geekerwan / Fritzchens Fritz Handheld Teardowns"
+      ]
+    }
+  ]
+}

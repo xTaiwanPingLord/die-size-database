@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CPU / GPU Die 與頂蓋尺寸資料庫</title>
+  <meta name="description" content="2016–2026 消費級 CPU、GPU、Apple Silicon 與掌機裸晶 Die 尺寸、桌上型頂蓋 IHS、一 Die 多型號反查與同型號混用 Die 清單。" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>CPU / GPU Die 與頂蓋尺寸資料庫</h1>
+        <p id="header-meta" class="meta-line">載入資料中…</p>
+      </div>
+      <div class="header-actions">
+        <button id="theme-toggle" class="btn-ghost" type="button" title="切換淺色 / 深色介面">深色模式</button>
+      </div>
+    </div>
+
+    <nav class="tab-bar" aria-label="主要視圖">
+      <div class="container tab-list" role="tablist">
+        <button class="tab-btn active" role="tab" aria-selected="true" data-tab="products">
+          型號查詢 <span class="count-pill" id="count-products">-</span>
+        </button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="dies">
+          Die 共用家族 <span class="count-pill" id="count-dies">-</span>
+        </button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="mixed">
+          混用多 Die <span class="count-pill warn" id="count-mixed">-</span>
+        </button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="ihs">
+          桌機頂蓋 IHS <span class="count-pill" id="count-ihs">-</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container main-content">
+    <div id="load-error" class="error-banner" hidden></div>
+
+    <!-- Toolbar (shared search + contextual filters) -->
+    <section id="toolbar" class="toolbar" aria-label="搜尋與篩選">
+      <div class="search-wrap">
+        <input
+          id="search-input"
+          type="search"
+          placeholder="搜尋型號、Die 代號、S-Spec、刻印、腳位（例：13400、AD103、SRMBF、AM5、Switch 2）…  按 / 聚焦"
+          autocomplete="off"
+          spellcheck="false"
+        />
+        <button id="clear-filters" class="btn-ghost btn-sm" type="button" hidden>重設</button>
+      </div>
+
+      <div id="filters-products" class="filter-row">
+        <select id="filter-category" aria-label="依類別篩選">
+          <option value="">全部類別</option>
+          <option value="gpu">GPU 顯示卡</option>
+          <option value="cpu">CPU 處理器</option>
+          <option value="apu">APU 整合處理器</option>
+          <option value="soc">SoC 系統單晶片</option>
+        </select>
+        <select id="filter-vendor" aria-label="依廠牌篩選">
+          <option value="">全部廠牌</option>
+        </select>
+        <select id="filter-platform" aria-label="依平台篩選">
+          <option value="">全部平台</option>
+          <option value="desktop">桌機 Desktop</option>
+          <option value="mobile">筆電 Mobile</option>
+          <option value="handheld">掌機 Handheld</option>
+        </select>
+        <select id="sort-products" aria-label="排序方式">
+          <option value="year_desc">年份：新 → 舊</option>
+          <option value="year_asc">年份：舊 → 新</option>
+          <option value="area_desc">裸晶面積：大 → 小</option>
+          <option value="area_asc">裸晶面積：小 → 大</option>
+          <option value="name_asc">名稱：A → Z</option>
+        </select>
+        <label class="checkbox-label">
+          <input id="filter-only-mixed" type="checkbox" />
+          僅顯示混用多 Die
+        </label>
+        <label class="checkbox-label">
+          <input id="filter-only-ihs" type="checkbox" />
+          僅顯示含頂蓋 IHS
+        </label>
+      </div>
+
+      <div id="filters-dies" class="filter-row" hidden>
+        <select id="die-filter-vendor" aria-label="依晶片商篩選">
+          <option value="">全部廠商</option>
+        </select>
+        <select id="die-filter-category" aria-label="依類別篩選">
+          <option value="">全部類別</option>
+          <option value="gpu">GPU</option>
+          <option value="cpu">CPU</option>
+          <option value="apu">APU</option>
+          <option value="soc">SoC</option>
+          <option value="chipset">Chipset / PCH</option>
+        </select>
+        <select id="die-filter-precision" aria-label="依量測精度篩選">
+          <option value="">全部量測狀態</option>
+          <option value="measured">僅已實測長寬 (L×W)</option>
+          <option value="area_only">僅公開面積 (Area only)</option>
+        </select>
+        <select id="sort-dies" aria-label="排序方式">
+          <option value="shared_desc">共用型號數：多 → 少</option>
+          <option value="area_desc">面積：大 → 小</option>
+          <option value="area_asc">面積：小 → 大</option>
+          <option value="year_desc">年份：新 → 舊</option>
+          <option value="name_asc">代號：A → Z</option>
+        </select>
+        <label class="checkbox-label">
+          <input id="die-only-shared" type="checkbox" />
+          僅顯示 2 款以上共用
+        </label>
+      </div>
+
+      <div id="filters-mixed" class="filter-row" hidden>
+        <select id="mixed-filter-category" aria-label="依類別篩選">
+          <option value="">全部類別</option>
+          <option value="gpu">GPU</option>
+          <option value="cpu">CPU</option>
+          <option value="apu">APU</option>
+          <option value="soc">SoC</option>
+        </select>
+        <select id="mixed-filter-vendor" aria-label="依廠牌篩選">
+          <option value="">全部廠牌</option>
+        </select>
+        <span class="toolbar-hint">列出同一個市售型號（或同款掌機機身）實際存在多種不同實體 Die 的清單</span>
+      </div>
+
+      <div id="filters-ihs" class="filter-row" hidden>
+        <span class="toolbar-hint">桌上型處理器金屬頂蓋（IHS）與基板尺寸參考；點選腳位可查看所有對應型號</span>
+      </div>
+
+      <div class="result-bar">
+        <span id="result-count" class="result-count"></span>
+        <span class="legend">
+          <span class="badge badge-measured">實測</span> 物理／顯微實測長寬
+          <span class="badge badge-area">僅面積</span> 僅公開總面積（未驗證邊長）
+          <span class="badge badge-mixed">混用</span> 同型號具多種 Die
+        </span>
+      </div>
+    </section>
+
+    <!-- View 1: Products Table -->
+    <section id="view-products" class="view-section">
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>型號 / 系列</th>
+              <th>平台</th>
+              <th>年份</th>
+              <th>使用 Die（實測長寬 / 面積）</th>
+              <th>頂蓋 IHS / 封裝</th>
+              <th>狀態</th>
+            </tr>
+          </thead>
+          <tbody id="products-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- View 2: Dies Table -->
+    <section id="view-dies" class="view-section" hidden>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Die 代號 / 架構</th>
+              <th>製程</th>
+              <th>年份</th>
+              <th class="num">實測長 × 寬 (mm)</th>
+              <th class="num">面積 (mm²)</th>
+              <th class="num">共用型號</th>
+              <th>代表型號預覽</th>
+            </tr>
+          </thead>
+          <tbody id="dies-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- View 3: Mixed-Die Comparison Table -->
+    <section id="view-mixed" class="view-section" hidden>
+      <div id="mixed-list" class="mixed-list"></div>
+    </section>
+
+    <!-- View 4: Desktop IHS Reference -->
+    <section id="view-ihs" class="view-section" hidden>
+      <div id="ihs-grid" class="ihs-grid"></div>
+    </section>
+  </main>
+
+  <!-- Slide-over Detail Drawer -->
+  <div id="drawer-backdrop" class="drawer-backdrop" hidden></div>
+  <aside id="detail-drawer" class="detail-drawer" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="drawer-header">
+      <div class="drawer-nav">
+        <button id="drawer-back" class="btn-ghost btn-sm" type="button" hidden>← 返回</button>
+        <span id="drawer-kicker" class="drawer-kicker"></span>
+      </div>
+      <button id="drawer-close" class="btn-ghost btn-sm" type="button" aria-label="關閉詳情">✕ 關閉</button>
+    </div>
+    <div id="drawer-body" class="drawer-body"></div>
+  </aside>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>資料來源涵蓋廠商白皮書、TechPowerUp、Fritzchens Fritz、Kurnal Insights、TechInsights 等公開量測紀錄。</span>
+      <span>未經物理實測之邊長均保持空白（標示為「僅面積」），不以平方根推測。</span>
+    </div>
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

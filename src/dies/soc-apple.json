@@ -1,0 +1,445 @@
+{
+  "$schema": "../../schema/dies.schema.json",
+  "schema_version": "1.0.0",
+  "dies": [
+    {
+      "id": "apple-m1",
+      "vendor": "Apple",
+      "category": "soc",
+      "codename": "Apple M1 (T8103 / APL1102)",
+      "stepping": null,
+      "architecture": "Firestorm + Icestorm / G13G",
+      "role": "monolithic_soc",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N5"
+      },
+      "transistors_billion": 16.0,
+      "dimensions": {
+        "area_mm2": 120.5,
+        "measured_area_mm2": 123.04,
+        "length_mm": 11.34,
+        "width_mm": 10.85,
+        "precision": "measured",
+        "note": "Kurnal Insights 實測 11.34 × 10.85 mm（123.04 mm²，TechInsights 淨面積約 118.9–120.5 mm²）。側邊並排整合 LPDDR4X 統一記憶體。"
+      },
+      "release_year": 2020,
+      "notes": "首款 Mac / iPad 跨平台自研 M 系列 SoC。",
+      "sources": [
+        "Kurnal Insights (Apple M1 measurement)",
+        "TechInsights / Apple Official Specs"
+      ]
+    },
+    {
+      "id": "apple-m1-pro",
+      "vendor": "Apple",
+      "category": "soc",
+      "codename": "Apple M1 Pro (T6000 / Jade Chop)",
+      "stepping": null,
+      "architecture": "Firestorm + Icestorm / G13S",
+      "role": "monolithic_soc",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N5"
+      },
+      "transistors_billion": 33.7,
+      "dimensions": {
+        "area_mm2": 245.0,
+        "measured_area_mm2": 253.17,
+        "length_mm": 18.95,
+        "width_mm": 13.36,
+        "precision": "measured",
+        "note": "Kurnal Insights 實測 18.95 × 13.36 mm（253.2 mm²，TechInsights 約 245–251 mm²）。"
+      },
+      "release_year": 2021,
+      "notes": "用於 2021 年 MacBook Pro 14 吋與 16 吋。",
+      "sources": [
+        "Kurnal Insights (Apple M1 Pro measurement)",
+        "TechInsights / Apple Official Specs"
+      ]
+    },
+    {
+      "id": "apple-m1-max",
+      "vendor": "Apple",
+      "category": "soc",
+      "codename": "Apple M1 Max (T6001 / Jade C)",
+      "stepping": null,
+      "architecture": "Firestorm + Icestorm / G13C",
+      "role": "monolithic_soc",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N5"
+      },
+      "transistors_billion": 57.0,
+      "dimensions": {
+        "area_mm2": 420.24,
+        "measured_area_mm2": 420.24,
+        "length_mm": 22.06,
+        "width_mm": 19.05,
+        "precision": "measured",
+        "note": "TechInsights 實測 22.06 × 19.05 mm（420.24 mm²）；邊緣預留 UltraFusion 互連接點，2 顆並聯即構成 M1 Ultra。"
+      },
+      "release_year": 2021,
+      "notes": "單顆用於 MacBook Pro 14/16 與 Mac Studio，雙顆透過 UltraFusion 封裝即成為 M1 Ultra。",
+      "sources": [
+        "TechInsights (Dick James M1 Max measurement)",
+        "Apple Official Specs"
+      ]
+    },
+    {
+      "id": "apple-m2",
+      "vendor": "Apple",
+      "category": "soc",
+      "codename": "Apple M2 (T8112 / Staten)",
+      "stepping": null,
+      "architecture": "Avalanche + Blizzard / G14G",
+      "role": "monolithic_soc",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N5P"
+      },
+      "transistors_billion": 20.0,
+      "dimensions": {
+        "area_mm2": 155.25,
+        "measured_area_mm2": 153.22,
+        "length_mm": 12.93,
+        "width_mm": 11.85,
+        "precision": "measured",
+        "note": "Kurnal Insights 實測 12.93 × 11.85 mm（153.22 mm²，TechInsights 約 155.25 mm²）。"
+      },
+      "release_year": 2022,
+      "notes": "廣泛共用在 MacBook Air/Pro、Mac mini、iPad Pro/Air 與初代 Apple Vision Pro。",
+      "sources": [
+        "Kurnal Insights (Apple M2 measurement)",
+        "TechInsights / Apple Official Specs"
+      ]
+    },
+    {
+      "id": "apple-m2-pro",
+      "vendor": "Apple",
+      "category": "soc",
+      "codename": "Apple M2 Pro (T6020 / Rhodes Chop)",
+      "stepping": null,
+      "architecture": "Avalanche + Blizzard / G14S",
+      "role": "monolithic_soc",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N5P"
+      },
+      "transistors_billion": 40.0,
+      "dimensions": {
+        "area_mm2": 293.06,
+        "measured_area_mm2": 294.73,
+        "length_mm": 20.77,
+        "width_mm": 14.19,
+        "precision": "measured",
+        "note": "Kurnal Insights 實測 20.77 × 14.19 mm（294.73 mm²，TechInsights 293.06 mm²）。"
+      },
+      "release_year": 2023,
+      "notes": "用於 2023 MacBook Pro 14/16 吋與 Mac mini (M2 Pro)。",
+      "sources": [
+        "Kurnal Insights / TechInsights (Apple M2 Pro)"
+      ]
+    },
+    {
+      "id": "apple-m2-max",
+      "vendor": "Apple",
+      "category": "soc",
+      "codename": "Apple M2 Max (T6021 / Rhodes 1C)",
+      "stepping": null,
+      "architecture": "Avalanche + Blizzard / G14C",
+      "role": "monolithic_soc",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N5P"
+      },
+      "transistors_billion": 67.0,
+      "dimensions": {
+        "area_mm2": 485.6,
+        "measured_area_mm2": null,
+        "length_mm": null,
+        "width_mm": null,
+        "precision": "area_only",
+        "note": "業界追蹤面積約 485.6 mm²（公開一級顯微邊長尚未開放驗證）。雙顆以 UltraFusion 連接構成 M2 Ultra。"
+      },
+      "release_year": 2023,
+      "notes": "單顆用於 MacBook Pro 14/16 與 Mac Studio，雙顆構成 Mac Studio / Mac Pro 的 M2 Ultra。",
+      "sources": [
+        "Apple Official Specs / TechInsights DFQ Reference"
+      ]
+    },
+    {
+      "id": "apple-m3",
+      "vendor": "Apple",
+      "category": "soc",
+      "codename": "Apple M3 (T8122 / Ibiza)",
+      "stepping": null,
+      "architecture": "M3 CPU + G15G GPU",
+      "role": "monolithic_soc",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N3B"
+      },
+      "transistors_billion": 25.0,
+      "dimensions": {
+        "area_mm2": 146.0,
+        "measured_area_mm2": 152.53,
+        "length_mm": 13.57,
+        "width_mm": 11.24,
+        "precision": "measured",
+        "note": "Kurnal Insights 實測 13.57 × 11.24 mm（152.53 mm²，淨面積約 146 mm²）。"
+      },
+      "release_year": 2023,
+      "notes": "首代 3nm Mac SoC，涵蓋 MacBook Pro 14、iMac 24、MacBook Air 與 2025 iPad Air。",
+      "sources": [
+        "Kurnal Insights (Apple M3 measurement)",
+        "Apple Official Specs"
+      ]
+    },
+    {
+      "id": "apple-m3-pro",
+      "vendor": "Apple",
+      "category": "soc",
+      "codename": "Apple M3 Pro (T6030 / Lobos)",
+      "stepping": null,
+      "architecture": "M3 CPU + G15S GPU",
+      "role": "monolithic_soc",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N3B"
+      },
+      "transistors_billion": 37.0,
+      "dimensions": {
+        "area_mm2": 219.22,
+        "measured_area_mm2": 219.22,
+        "length_mm": 15.92,
+        "width_mm": 13.77,
+        "precision": "measured",
+        "note": "Kurnal Insights 實測 15.92 × 13.77 mm（219.22 mm²），因 3nm 微縮且記憶體匯流排改為 192-bit，面積顯著小於 M2 Pro。"
+      },
+      "release_year": 2023,
+      "notes": "用於 2023 MacBook Pro 14/16 吋。",
+      "sources": [
+        "Kurnal Insights (Apple M3 Pro measurement)",
+        "Apple Official Specs"
+      ]
+    },
+    {
+      "id": "apple-m3-max",
+      "vendor": "Apple",
+      "category": "soc",
+      "codename": "Apple M3 Max (T6031 / Palma)",
+      "stepping": null,
+      "architecture": "M3 CPU + G15C GPU",
+      "role": "monolithic_soc",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N3B"
+      },
+      "transistors_billion": 92.0,
+      "dimensions": {
+        "area_mm2": 531.0,
+        "measured_area_mm2": null,
+        "length_mm": null,
+        "width_mm": null,
+        "precision": "area_only",
+        "note": "社群與報告推估面積約 531–537 mm²，具備 UltraFusion 互連接點，2025 年用於打造 M3 Ultra。"
+      },
+      "release_year": 2023,
+      "notes": "單顆用於 MacBook Pro 14/16，雙顆於 2025 年 3 月以 M3 Ultra 形態推出於 Mac Studio。",
+      "sources": [
+        "Apple Official Specs / High Yield / TechInsights"
+      ]
+    },
+    {
+      "id": "apple-m4",
+      "vendor": "Apple",
+      "category": "soc",
+      "codename": "Apple M4 (T8132 / Donan)",
+      "stepping": null,
+      "architecture": "ARMv9.2 / G16G",
+      "role": "monolithic_soc",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N3E"
+      },
+      "transistors_billion": 28.0,
+      "dimensions": {
+        "area_mm2": 165.0,
+        "measured_area_mm2": 169.35,
+        "length_mm": 13.21,
+        "width_mm": 12.82,
+        "precision": "measured",
+        "note": "Kurnal Insights 實測 13.21 × 12.82 mm（169.35 mm²），極接近正方形。"
+      },
+      "release_year": 2024,
+      "notes": "涵蓋 iPad Pro (2024)、MacBook Pro 14、iMac 24、Mac mini、MacBook Air (2025) 與 iPad Air (2026)。",
+      "sources": [
+        "Kurnal Insights (Apple M4 measurement)",
+        "TechInsights / Apple Official Specs"
+      ]
+    },
+    {
+      "id": "apple-m4-pro",
+      "vendor": "Apple",
+      "category": "soc",
+      "codename": "Apple M4 Pro (T6040 / Brava S)",
+      "stepping": null,
+      "architecture": "ARMv9.2 / G16S",
+      "role": "monolithic_soc",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N3E"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 325.0,
+        "measured_area_mm2": null,
+        "length_mm": null,
+        "width_mm": null,
+        "precision": "area_only",
+        "note": "資料庫與拆解報告估計約 320–330 mm²，恢復 256-bit LPDDR5X 記憶體介面。"
+      },
+      "release_year": 2024,
+      "notes": "用於 2024 年底 MacBook Pro 14/16 吋與新版 Mac mini。",
+      "sources": [
+        "TechInsights DFQ Reference / Apple Official Specs"
+      ]
+    },
+    {
+      "id": "apple-m4-max",
+      "vendor": "Apple",
+      "category": "soc",
+      "codename": "Apple M4 Max (T6041 / Brava C)",
+      "stepping": null,
+      "architecture": "ARMv9.2 / G16C",
+      "role": "monolithic_soc",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N3E"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 454.0,
+        "measured_area_mm2": null,
+        "length_mm": null,
+        "width_mm": null,
+        "precision": "area_only",
+        "note": "面積約 454 mm²（450–470 mm² 區間）；未配置 UltraFusion 介面，因此無 M4 Ultra。"
+      },
+      "release_year": 2024,
+      "notes": "用於 MacBook Pro 14/16 吋（2024）與 Mac Studio（2025）。",
+      "sources": [
+        "TechInsights DFQ (TM5J94) / Apple Official Specs"
+      ]
+    },
+    {
+      "id": "apple-m5",
+      "vendor": "Apple",
+      "category": "soc",
+      "codename": "Apple M5 (T8142 / Hidra)",
+      "stepping": null,
+      "architecture": "M5 ARMv9 + Neural Accelerator GPU",
+      "role": "monolithic_soc",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N3P"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 155.8,
+        "measured_area_mm2": null,
+        "length_mm": null,
+        "width_mm": null,
+        "precision": "area_only",
+        "note": "報告指出面積約 154.0–157.5 mm²，維持單體裸晶設計。"
+      },
+      "release_year": 2025,
+      "notes": "用於 2025 年底 iPad Pro、MacBook Pro 14、Vision Pro (M5) 與 2026 MacBook Air。",
+      "sources": [
+        "Notebookcheck / Wikipedia / Apple Official Specs (2025–2026)"
+      ]
+    },
+    {
+      "id": "apple-m5-fusion-cpu-tile",
+      "vendor": "Apple",
+      "category": "soc",
+      "codename": "Apple M5 Pro/Max CPU Tile (Fusion Arch)",
+      "stepping": null,
+      "architecture": "M5 Fusion (18C CPU + NPU)",
+      "role": "cpu_compute_tile",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N3P (SoIC-mH)"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 166.85,
+        "measured_area_mm2": 166.85,
+        "length_mm": 17.98,
+        "width_mm": 9.28,
+        "precision": "measured",
+        "note": "2026 年 Counterpoint / TechInsights 拆解實測 17.98 × 9.28 mm（166.85 mm²）；Apple 首度將高階 M 系列拆分為獨立 CPU 與 GPU 雙裸晶。"
+      },
+      "release_year": 2026,
+      "notes": "M5 Pro、M5 Max 與四裸晶 M5 Ultra 全面共用這顆 18 核心 CPU Tile。",
+      "sources": [
+        "TechInsights / Counterpoint Research (M5 Fusion Teardown 2026)"
+      ]
+    },
+    {
+      "id": "apple-m5-pro-gpu-tile",
+      "vendor": "Apple",
+      "category": "gpu",
+      "codename": "Apple M5 Pro GPU Tile (20C)",
+      "stepping": null,
+      "architecture": "M5 GPU + Media/Memory PHY",
+      "role": "cpu_gpu_tile",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N3P (SoIC-mH)"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 160.47,
+        "measured_area_mm2": 160.47,
+        "length_mm": 19.57,
+        "width_mm": 8.2,
+        "precision": "measured",
+        "note": "Counterpoint / TechInsights 實測 19.57 × 8.20 mm（160.47 mm²），與 CPU Tile 透過 SoIC-mH 構成 M5 Pro（總計 327.3 mm²）。"
+      },
+      "release_year": 2026,
+      "notes": "M5 Pro 專屬 20 核心 GPU Tile。",
+      "sources": [
+        "TechInsights / Counterpoint Research (2026)"
+      ]
+    },
+    {
+      "id": "apple-m5-max-gpu-tile",
+      "vendor": "Apple",
+      "category": "gpu",
+      "codename": "Apple M5 Max GPU Tile (40C)",
+      "stepping": null,
+      "architecture": "M5 GPU + Media/Memory PHY",
+      "role": "cpu_gpu_tile",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N3P (SoIC-mH)"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 300.0,
+        "measured_area_mm2": null,
+        "length_mm": null,
+        "width_mm": null,
+        "precision": "area_only",
+        "note": "40 核心 GPU Tile 估計面積約 300 mm²，搭配共用 CPU Tile 構成 M5 Max（雙倍組合成四裸晶 M5 Ultra）。"
+      },
+      "release_year": 2026,
+      "notes": "用於 M5 Max 與雙倍串接的 M5 Ultra。",
+      "sources": [
+        "TechInsights / Counterpoint Research / Apple (2026)"
+      ]
+    }
+  ]
+}

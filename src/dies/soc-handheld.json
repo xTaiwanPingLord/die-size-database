@@ -1,0 +1,89 @@
+{
+  "$schema": "../../schema/dies.schema.json",
+  "schema_version": "1.0.0",
+  "dies": [
+    {
+      "id": "nvidia-tegra-x1-erista",
+      "vendor": "NVIDIA",
+      "category": "soc",
+      "codename": "Tegra X1 Erista (T210 / ODNX02)",
+      "stepping": "A2",
+      "architecture": "ARM Cortex-A57 + Maxwell GM20B",
+      "role": "monolithic_soc",
+      "process": {
+        "foundry": "TSMC",
+        "node": "20nm (20SoC)"
+      },
+      "transistors_billion": 2.0,
+      "dimensions": {
+        "area_mm2": 118.0,
+        "measured_area_mm2": null,
+        "length_mm": null,
+        "width_mm": null,
+        "precision": "area_only",
+        "note": "官方與拆解面積約 118 mm²。"
+      },
+      "release_year": 2017,
+      "notes": "初代 Nintendo Switch V1（HAC-001）使用核心，2019 年起在續航版改為 16nm Mariko。",
+      "sources": [
+        "TechInsights / Chipworks (Tegra X1)",
+        "Chips and Cheese"
+      ]
+    },
+    {
+      "id": "nvidia-tegra-x1-mariko",
+      "vendor": "NVIDIA",
+      "category": "soc",
+      "codename": "Tegra X1+ Mariko (T210B01 / ODNX10)",
+      "stepping": "A1",
+      "architecture": "ARM Cortex-A57 + Maxwell",
+      "role": "monolithic_soc",
+      "process": {
+        "foundry": "TSMC",
+        "node": "16nm FinFET"
+      },
+      "transistors_billion": 2.0,
+      "dimensions": {
+        "area_mm2": 100.0,
+        "measured_area_mm2": null,
+        "length_mm": null,
+        "width_mm": null,
+        "precision": "area_only",
+        "note": "16nm 微縮版面積約 98–100 mm²，較初代 Erista 縮小約 15% 且發熱大幅降低。"
+      },
+      "release_year": 2019,
+      "notes": "全面共用在 Switch 電力加強版 V2（HAC-001(-01)）、Switch Lite 與 Switch OLED。",
+      "sources": [
+        "TechInsights / Wikipedia / Notebookcheck (Tegra X1+)"
+      ]
+    },
+    {
+      "id": "nvidia-tegra-t239",
+      "vendor": "NVIDIA",
+      "category": "soc",
+      "codename": "Tegra T239 (GMLX30)",
+      "stepping": "A1",
+      "architecture": "ARM Cortex-A78C + Ampere (12 SM / DLSS)",
+      "role": "monolithic_soc",
+      "process": {
+        "foundry": "Samsung",
+        "node": "8N (8nm)"
+      },
+      "transistors_billion": 10.2,
+      "dimensions": {
+        "area_mm2": 207.35,
+        "measured_area_mm2": 207.35,
+        "length_mm": 16.25,
+        "width_mm": 12.76,
+        "precision": "measured",
+        "note": "Kurnal Insights 與 Geekerwan 顯微實測 16.25 × 12.76 mm（207.35 mm²），面積超過前代 Mariko 兩倍。"
+      },
+      "release_year": 2025,
+      "notes": "Nintendo Switch 2 專屬客製化 SoC（1,536 CUDA 核心，支援光追與 DLSS）。",
+      "sources": [
+        "Kurnal Insights / Geekerwan Switch 2 Teardown (2025)",
+        "TechPowerUp / Notebookcheck"
+      ]
+    }
+  ]
+}

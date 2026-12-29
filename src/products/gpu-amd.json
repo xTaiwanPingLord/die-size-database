@@ -1,0 +1,1085 @@
+{
+  "$schema": "../../schema/products.schema.json",
+  "schema_version": "1.0.0",
+  "products": [
+    {
+      "id": "amd-rx-480",
+      "name": "Radeon RX 480",
+      "aliases": ["RX 480", "480"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 400",
+      "release_year": 2016,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "polaris10",
+          "label": "標準版 (Polaris 10)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-polaris10", "count": 1, "active_note": "36 CU 滿血版" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Polaris 10 XT"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-rx-470",
+      "name": "Radeon RX 470 / RX 470D",
+      "aliases": ["RX 470", "RX 470D", "470"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 400",
+      "release_year": 2016,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "polaris10",
+          "label": "標準版 (Polaris 10)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-polaris10", "count": 1, "active_note": "32 CU (470) / 28 CU (470D)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Polaris 10 PRO", "215-0876204"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-rx-460",
+      "name": "Radeon RX 460",
+      "aliases": ["RX 460", "460"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 400",
+      "release_year": 2016,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "polaris11",
+          "label": "標準版 (Polaris 11)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-polaris11", "count": 1, "active_note": "14 CU (896 SP)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Polaris 11 PRO", "215-0895088"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-rx-590",
+      "name": "Radeon RX 590",
+      "aliases": ["RX 590", "590"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 500",
+      "release_year": 2018,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "polaris30",
+          "label": "標準版 (12nm Polaris 30)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-polaris30", "count": 1, "active_note": "36 CU, GF 12nm LP" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Polaris 30 XT"], "stepping": [], "s_spec": [] },
+          "notes": "注意：區域特供版 RX 590 GME 實為 14nm Polaris 20，與此型號獨立收錄。"
+        }
+      ]
+    },
+    {
+      "id": "amd-rx-590-gme",
+      "name": "Radeon RX 590 GME",
+      "aliases": ["RX 590 GME", "590GME"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 500",
+      "release_year": 2020,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "polaris20",
+          "label": "14nm 超頻馬甲版 (Polaris 20)",
+          "status": "regional",
+          "dies": [{ "die_id": "amd-polaris20", "count": 1, "active_note": "36 CU, GF 14nm LPP" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Polaris 20 XTX"], "stepping": [], "s_spec": [] },
+          "notes": "中國特供版，實為 14nm Polaris 20（與 RX 580 相同裸晶），尺寸與 12nm Polaris 30 相同皆為 232 mm²。"
+        }
+      ]
+    },
+    {
+      "id": "amd-rx-580",
+      "name": "Radeon RX 580 / RX 580 2048SP",
+      "aliases": ["RX 580", "580", "RX 580 2048SP"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 500",
+      "release_year": 2017,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "polaris20",
+          "label": "標準版 (Polaris 20)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-polaris20", "count": 1, "active_note": "2304SP (XTX) 與 2048SP (XL) 實體裸晶大小完全相同" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Polaris 20 XTX", "Polaris 20 XL"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-rx-570",
+      "name": "Radeon RX 570",
+      "aliases": ["RX 570", "570"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 500",
+      "release_year": 2017,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "polaris20",
+          "label": "標準版 (Polaris 20)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-polaris20", "count": 1, "active_note": "32 CU (2048 SP)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Polaris 20 XL"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-rx-560-xt",
+      "name": "Radeon RX 560 XT",
+      "aliases": ["RX 560 XT"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 500",
+      "release_year": 2019,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "polaris10",
+          "label": "大核心區域版 (Polaris 10)",
+          "status": "regional",
+          "dies": [{ "die_id": "amd-polaris10", "count": 1, "active_note": "28 CU (1792 SP)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Polaris 10 XL"], "stepping": [], "s_spec": [] },
+          "notes": "注意：RX 560 XT 使用的是與 RX 470D 相同的 232 mm² 大核心 Polaris 10，面積幾乎是標準 RX 560（Polaris 21, 123 mm²）的兩倍！"
+        }
+      ]
+    },
+    {
+      "id": "amd-rx-560",
+      "name": "Radeon RX 560 / RX 560D",
+      "aliases": ["RX 560", "560", "RX 560D"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 500",
+      "release_year": 2017,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "polaris21",
+          "label": "標準版 (Polaris 21)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-polaris21", "count": 1, "active_note": "16 CU (1024 SP) 與後期精簡 14 CU (896 SP) 共用同一 123 mm² 裸晶" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Polaris 21 XT", "Polaris 21 XL"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-rx-550",
+      "name": "Radeon RX 550",
+      "aliases": ["RX 550", "550", "RX 550 640SP"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 500",
+      "release_year": 2017,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "polaris12",
+          "label": "標準版 (Polaris 12 / Lexa)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-polaris12", "count": 1, "active_note": "8 CU (512 SP) 及後期 10 CU Lexa" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Polaris 12 PRO", "Lexa"], "stepping": [], "s_spec": [] },
+          "notes": "標準主力版本，實測 12.06 × 8.65 mm（101 mm²）。"
+        },
+        {
+          "variant_id": "polaris21",
+          "label": "降規混用版 (Polaris 21 / Baffin LE 640SP)",
+          "status": "secondary",
+          "dies": [{ "die_id": "amd-polaris21", "count": 1, "active_note": "10 CU (640 SP)，面積比 Lexa 大 22%" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Polaris 21 LE", "Baffin LE"], "stepping": [], "s_spec": [] },
+          "notes": "如 Sapphire Pulse RX 550 640SP 等批次採用高一階的 Polaris 21 核心（12.15 × 10.65 mm，123 mm²），可透過 GPU-Z 檢視 GPU 代號為 Baffin 或 Lexa 辨識。"
+        }
+      ]
+    },
+    {
+      "id": "amd-rx-vega-64",
+      "name": "Radeon RX Vega 64 / Vega 56",
+      "aliases": ["Vega 64", "Vega 56", "RX Vega 64", "RX Vega 56"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX Vega",
+      "release_year": 2017,
+      "package_id": "gpu-hbm-interposer",
+      "package_override": {
+        "substrate_length_mm": 47.5,
+        "substrate_width_mm": 47.5,
+        "notes": "47.5 × 47.5 mm 封裝基板，含 1 顆 GPU 與 2 顆 HBM2 堆疊於矽中介層上。"
+      },
+      "die_configs": [
+        {
+          "variant_id": "vega10",
+          "label": "GPU + 2× HBM2 中介層封裝 (Vega 10)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-vega10", "count": 1, "active_note": "64 CU (Vega 64) / 56 CU (Vega 56) + 2× HBM2" }],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 670.0,
+            "precision": "sum_of_dies",
+            "note": "純 GPU 實測 26.10 × 19.53 mm，加上兩顆 HBM2 總矽面積約 670–694 mm²。注意同型號存在 Molded（封膠齊平）與 Unmolded（HBM2 略低約 40 µm）兩種封裝批次。"
+          },
+          "identifiers": { "chip_marking": ["Vega 10 XT", "Vega 10 XL"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-radeon-vii",
+      "name": "AMD Radeon VII",
+      "aliases": ["Radeon VII", "Radeon 7"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX Vega (7nm)",
+      "release_year": 2019,
+      "package_id": "gpu-hbm-interposer",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "vega20",
+          "label": "GPU + 4× HBM2 CoWoS 中介層封裝 (Vega 20)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-vega20", "count": 1, "active_note": "60 CU + 16GB (4× HBM2)" }],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 699.0,
+            "precision": "sum_of_dies",
+            "note": "純 GPU 實測 22.87 × 14.47 mm（331 mm²），兩側排列 4 顆 HBM2 堆疊（各約 92 mm²），共 5 顆矽晶粒同處散熱底座下方。"
+          },
+          "identifiers": { "chip_marking": ["Vega 20"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-rx-5700-xt",
+      "name": "Radeon RX 5700 XT",
+      "aliases": ["RX 5700 XT", "5700XT"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 5000",
+      "release_year": 2019,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "navi10",
+          "label": "標準版 (Navi 10)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-navi10", "count": 1, "active_note": "40 CU 滿血版" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Navi 10 XT", "Navi 10 XTX"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-rx-5700",
+      "name": "Radeon RX 5700",
+      "aliases": ["RX 5700", "5700"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 5000",
+      "release_year": 2019,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "navi10",
+          "label": "標準版 (Navi 10)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-navi10", "count": 1, "active_note": "36 CU" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Navi 10 XL"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-rx-5600-xt",
+      "name": "Radeon RX 5600 XT",
+      "aliases": ["RX 5600 XT", "5600XT"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 5000",
+      "release_year": 2020,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "navi10",
+          "label": "標準版 (Navi 10)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-navi10", "count": 1, "active_note": "36 CU, 192-bit" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Navi 10 XLE"], "stepping": [], "s_spec": [] },
+          "notes": "與高階 RX 5700 XT 共用完全相同 Navi 10 裸晶（17.64 × 14.15 mm）。"
+        }
+      ]
+    },
+    {
+      "id": "amd-rx-5500-xt",
+      "name": "Radeon RX 5500 XT / RX 5300",
+      "aliases": ["RX 5500 XT", "5500XT", "RX 5300", "RX 5500M"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 5000",
+      "release_year": 2019,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "navi14",
+          "label": "標準版 (Navi 14)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-navi14", "count": 1, "active_note": "22 CU (13.62 × 11.52 mm)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Navi 14 XT", "Navi 14 XL"], "stepping": [], "s_spec": [] },
+          "notes": "亦用於 2019 MacBook Pro 16 吋 Radeon Pro 5300M / 5500M。"
+        }
+      ]
+    },
+    {
+      "id": "amd-rx-6950-xt",
+      "name": "Radeon RX 6950 XT",
+      "aliases": ["RX 6950 XT", "6950XT"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 6000",
+      "release_year": 2022,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "navi21",
+          "label": "標準版 (Navi 21)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-navi21", "count": 1, "active_note": "Navi 21 KXTX" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Navi 21 KXTX"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-rx-6900-xt",
+      "name": "Radeon RX 6900 XT",
+      "aliases": ["RX 6900 XT", "6900XT"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 6000",
+      "release_year": 2020,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "navi21",
+          "label": "標準版 (Navi 21)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-navi21", "count": 1, "active_note": "Navi 21 XTX / XTXH" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Navi 21 XTX", "Navi 21 XTXH"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-rx-6800-xt",
+      "name": "Radeon RX 6800 XT",
+      "aliases": ["RX 6800 XT", "6800XT"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 6000",
+      "release_year": 2020,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "navi21",
+          "label": "標準版 (Navi 21)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-navi21", "count": 1, "active_note": "Navi 21 XT" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Navi 21 XT"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-rx-6800",
+      "name": "Radeon RX 6800",
+      "aliases": ["RX 6800", "6800"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 6000",
+      "release_year": 2020,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "navi21",
+          "label": "標準版 (Navi 21)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-navi21", "count": 1, "active_note": "Navi 21 XL" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Navi 21 XL"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-rx-6750-xt",
+      "name": "Radeon RX 6750 XT",
+      "aliases": ["RX 6750 XT", "6750XT"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 6000",
+      "release_year": 2022,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "navi22",
+          "label": "標準版 (Navi 22)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-navi22", "count": 1, "active_note": "Navi 22 KXT" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Navi 22 KXT"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-rx-6700-xt",
+      "name": "Radeon RX 6700 XT",
+      "aliases": ["RX 6700 XT", "6700XT"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 6000",
+      "release_year": 2021,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "navi22",
+          "label": "標準版 (Navi 22)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-navi22", "count": 1, "active_note": "Navi 22 XT" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Navi 22 XT"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-rx-6750-gre",
+      "name": "Radeon RX 6750 GRE (10GB / 12GB)",
+      "aliases": ["RX 6750 GRE", "6750GRE"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 6000",
+      "release_year": 2023,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "navi22",
+          "label": "標準版 (Navi 22)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-navi22", "count": 1, "active_note": "10GB (XL) 與 12GB (XT) 皆為 Navi 22" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Navi 22 XT", "Navi 22 XL"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-rx-6800m",
+      "name": "Radeon RX 6800M",
+      "aliases": ["RX 6800M"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "Radeon RX 6000M",
+      "release_year": 2021,
+      "package_id": "gpu-bga-mobile",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "navi22",
+          "label": "標準版 (Navi 22)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-navi22", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Navi 22 XM"], "stepping": [], "s_spec": [] },
+          "notes": "與桌機 RX 6700 XT 共用 Navi 22 核心。"
+        }
+      ]
+    },
+    {
+      "id": "amd-rx-6650-xt",
+      "name": "Radeon RX 6650 XT",
+      "aliases": ["RX 6650 XT", "6650XT"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 6000",
+      "release_year": 2022,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "navi23",
+          "label": "標準版 (Navi 23)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-navi23", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Navi 23 KXT"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-rx-6600-xt",
+      "name": "Radeon RX 6600 XT",
+      "aliases": ["RX 6600 XT", "6600XT"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 6000",
+      "release_year": 2021,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "navi23",
+          "label": "標準版 (Navi 23)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-navi23", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Navi 23 XT"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-rx-6600",
+      "name": "Radeon RX 6600",
+      "aliases": ["RX 6600", "6600"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 6000",
+      "release_year": 2021,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "navi23",
+          "label": "標準版 (Navi 23)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-navi23", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Navi 23 XL"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-rx-6500-xt",
+      "name": "Radeon RX 6500 XT",
+      "aliases": ["RX 6500 XT", "6500XT"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 6000",
+      "release_year": 2022,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "navi24",
+          "label": "標準版 (Navi 24)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-navi24", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Navi 24 XT"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-rx-6400",
+      "name": "Radeon RX 6400",
+      "aliases": ["RX 6400", "6400"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 6000",
+      "release_year": 2022,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "navi24",
+          "label": "標準版 (Navi 24)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-navi24", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Navi 24 XL"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-rx-7900-xtx",
+      "name": "Radeon RX 7900 XTX",
+      "aliases": ["RX 7900 XTX", "7900XTX"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 7000",
+      "release_year": 2022,
+      "package_id": "gpu-bga-desktop",
+      "package_override": {
+        "substrate_length_mm": 55.0,
+        "substrate_width_mm": 47.5,
+        "notes": "Navi 31 標準旗艦封裝基板為 55.0 × 47.5 mm。"
+      },
+      "die_configs": [
+        {
+          "variant_id": "navi31-xtx",
+          "label": "Chiplet 滿配版 (1× GCD + 6× MCD)",
+          "status": "primary",
+          "dies": [
+            { "die_id": "amd-navi31-gcd", "count": 1, "active_note": "96 CU 全開" },
+            { "die_id": "amd-rdna3-mcd", "count": 6, "active_note": "6 顆全啟用 (384-bit / 96MB Infinity Cache)" }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 522.0,
+            "precision": "sum_of_dies",
+            "note": "總矽晶粒面積約 522–533 mm²（中央 GCD 兩側各緊密排列 3 顆 MCD，整體構成單一散熱接觸區）。"
+          },
+          "identifiers": { "chip_marking": ["Navi 31 XTX"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-rx-7900-xt",
+      "name": "Radeon RX 7900 XT",
+      "aliases": ["RX 7900 XT", "7900XT"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 7000",
+      "release_year": 2022,
+      "package_id": "gpu-bga-desktop",
+      "package_override": {
+        "substrate_length_mm": 55.0,
+        "substrate_width_mm": 47.5,
+        "notes": "與 RX 7900 XTX 共用 55.0 × 47.5 mm 封裝基板。"
+      },
+      "die_configs": [
+        {
+          "variant_id": "navi31-xt",
+          "label": "Chiplet 精簡版 (1× GCD + 5 啟用 + 1 結構假晶片 MCD)",
+          "status": "primary",
+          "dies": [
+            { "die_id": "amd-navi31-gcd", "count": 1, "active_note": "84 CU" },
+            { "die_id": "amd-rdna3-mcd", "count": 6, "active_note": "5 顆有效 MCD + 1 顆無功能結構支撐假晶粒" }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 522.0,
+            "precision": "sum_of_dies",
+            "note": "雖然僅啟用 5 顆 MCD，但第 6 槽仍放入同高度矽假晶粒以維持散熱壓力平衡，實體接觸面積與 RX 7900 XTX 完全相同。"
+          },
+          "identifiers": { "chip_marking": ["Navi 31 XT"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-rx-7900-gre",
+      "name": "Radeon RX 7900 GRE",
+      "aliases": ["RX 7900 GRE", "7900GRE"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 7000",
+      "release_year": 2023,
+      "package_id": "gpu-bga-desktop",
+      "package_override": {
+        "substrate_length_mm": null,
+        "substrate_width_mm": null,
+        "notes": "採縮小版 Navi 31 封裝基板（尺寸接近 Navi 32 封裝，比 XTX/XT 基板更緊湊）。"
+      },
+      "die_configs": [
+        {
+          "variant_id": "navi31-xl",
+          "label": "Chiplet 緊湊封裝版 (1× GCD + 4× MCD)",
+          "status": "primary",
+          "dies": [
+            { "die_id": "amd-navi31-gcd", "count": 1, "active_note": "80 CU" },
+            { "die_id": "amd-rdna3-mcd", "count": 4, "active_note": "4 顆啟用 (256-bit)" }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 448.0,
+            "precision": "sum_of_dies",
+            "note": "核心本體仍為 Navi 31 GCD，但僅配 4 顆 MCD 並改用更小的基板封裝。"
+          },
+          "identifiers": { "chip_marking": ["Navi 31 XL"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-rx-7800-xt",
+      "name": "Radeon RX 7800 XT",
+      "aliases": ["RX 7800 XT", "7800XT"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 7000",
+      "release_year": 2023,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "navi32-xt",
+          "label": "Chiplet 滿配版 (1× Navi 32 GCD + 4× MCD)",
+          "status": "primary",
+          "dies": [
+            { "die_id": "amd-navi32-gcd", "count": 1, "active_note": "60 CU 全開" },
+            { "die_id": "amd-rdna3-mcd", "count": 4, "active_note": "4 顆全啟用 (256-bit)" }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 346.0,
+            "precision": "sum_of_dies",
+            "note": "總有效矽面積約 346–350 mm²（1× 200 mm² GCD + 4× ~37 mm² MCD）。"
+          },
+          "identifiers": { "chip_marking": ["Navi 32 XT"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-rx-7700-xt",
+      "name": "Radeon RX 7700 XT",
+      "aliases": ["RX 7700 XT", "7700XT"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 7000",
+      "release_year": 2023,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "navi32-xl",
+          "label": "Chiplet 精簡版 (1× Navi 32 GCD + 3 啟用 + 1 假晶片 MCD)",
+          "status": "primary",
+          "dies": [
+            { "die_id": "amd-navi32-gcd", "count": 1, "active_note": "54 CU" },
+            { "die_id": "amd-rdna3-mcd", "count": 4, "active_note": "3 顆有效 MCD + 1 顆結構支撐假晶粒" }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 346.0,
+            "precision": "sum_of_dies",
+            "note": "保留第 4 顆結構假晶粒維持平整，實體散熱覆蓋區與 RX 7800 XT 相同。"
+          },
+          "identifiers": { "chip_marking": ["Navi 32 XL"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-rx-7600-xt",
+      "name": "Radeon RX 7600 XT",
+      "aliases": ["RX 7600 XT", "7600XT"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 7000",
+      "release_year": 2024,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "navi33",
+          "label": "單體版 (Navi 33)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-navi33", "count": 1, "active_note": "16GB VRAM" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Navi 33 XT"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-rx-7600",
+      "name": "Radeon RX 7600",
+      "aliases": ["RX 7600", "7600"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 7000",
+      "release_year": 2023,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "navi33",
+          "label": "單體版 (Navi 33)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-navi33", "count": 1, "active_note": "8GB VRAM" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Navi 33 XL"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-rx-7600m-xt",
+      "name": "Radeon RX 7600M XT",
+      "aliases": ["RX 7600M XT", "7600M XT"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "Radeon RX 7000M",
+      "release_year": 2023,
+      "package_id": "gpu-bga-mobile",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "navi33",
+          "label": "單體版 (Navi 33)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-navi33", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Navi 33"], "stepping": [], "s_spec": [] },
+          "notes": "亦廣泛用於外接顯卡盒（如 GPD G1 / ONEXGPU）。"
+        }
+      ]
+    },
+    {
+      "id": "amd-rx-9070-xt",
+      "name": "Radeon RX 9070 XT",
+      "aliases": ["RX 9070 XT", "9070XT"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 9000",
+      "release_year": 2025,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "navi48-xt",
+          "label": "單體版 (Navi 48)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-navi48", "count": 1, "active_note": "64 CU 滿血版" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Navi 48 XTX"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-rx-9070",
+      "name": "Radeon RX 9070",
+      "aliases": ["RX 9070", "9070"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 9000",
+      "release_year": 2025,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "navi48-xl",
+          "label": "單體版 (Navi 48)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-navi48", "count": 1, "active_note": "56 CU" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Navi 48 XT"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-rx-9060-xt",
+      "name": "Radeon RX 9060 XT (8GB / 16GB)",
+      "aliases": ["RX 9060 XT", "9060XT"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 9000",
+      "release_year": 2025,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "navi44",
+          "label": "單體版 (Navi 44)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-navi44", "count": 1, "active_note": "32 CU" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Navi 44 XT"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-rx-9070-gre",
+      "name": "Radeon RX 9070 GRE",
+      "aliases": ["RX 9070 GRE", "9070GRE"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 9000",
+      "release_year": 2025,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "navi48-gre",
+          "label": "單體版 (Navi 48)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-navi48", "count": 1, "active_note": "48 CU, 12GB 192-bit" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Navi 48 XL"], "stepping": [], "s_spec": [] },
+          "notes": "2025 年 5 月中國首發，2026 年 6 月全球零售上市，與 RX 9070 XT 共用 Navi 48 裸晶。"
+        }
+      ]
+    },
+    {
+      "id": "amd-rx-9060",
+      "name": "Radeon RX 9060",
+      "aliases": ["RX 9060", "9060"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 9000",
+      "release_year": 2025,
+      "package_id": "gpu-bga-desktop",
+      "package_override": {
+        "substrate_length_mm": 29.0,
+        "substrate_width_mm": 29.0,
+        "notes": "Navi 44 採用 29.0 × 29.0 mm BGA1137 基板。"
+      },
+      "die_configs": [
+        {
+          "variant_id": "navi44-xl",
+          "label": "單體版 (Navi 44)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-navi44", "count": 1, "active_note": "28 CU, 8GB (主要 OEM/SI 出貨)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Navi 44 XL"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "amd-rx-9050",
+      "name": "Radeon RX 9050 (8GB / 4GB)",
+      "aliases": ["RX 9050", "9050"],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 9000",
+      "release_year": 2026,
+      "package_id": "gpu-bga-desktop",
+      "package_override": {
+        "substrate_length_mm": 29.0,
+        "substrate_width_mm": 29.0,
+        "notes": "Navi 44 採用 29.0 × 29.0 mm BGA1137 基板。"
+      },
+      "die_configs": [
+        {
+          "variant_id": "navi44-xe",
+          "label": "單體版 (Navi 44)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-navi44", "count": 1, "active_note": "16 CU, 92W 入門版本" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Navi 44 XE"], "stepping": [], "s_spec": [] },
+          "notes": "2026 年中推出，與 RX 9060 XT 共用相同 199 mm² Navi 44 裸晶。"
+        }
+      ]
+    }
+  ]
+}

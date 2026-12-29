@@ -1,0 +1,1465 @@
+{
+  "$schema": "../../schema/products.schema.json",
+  "schema_version": "1.0.0",
+  "products": [
+    {
+      "id": "intel-core-i7-6700k",
+      "name": "Intel Core i7-6700K / i5-6600K",
+      "aliases": ["6700K", "i7-6700K", "6600K", "i5-6600K", "6500", "6400"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "6th Gen Core (Skylake-S)",
+      "release_year": 2015,
+      "package_id": "intel-lga1151",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "skl-s-4p2",
+          "label": "標準版 (Skylake-S 4+2 R0)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-skl-s-4p2", "count": 1, "active_note": "4 核心 (13.52 × 9.05 mm)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["R0"], "s_spec": [] },
+          "notes": "LGA 1151 頂蓋尺寸約 32 × 32 mm，頂蓋內採矽脂導熱（pTIM）。"
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i3-6100",
+      "name": "Intel Core i3-6100 / i3-6300",
+      "aliases": ["6100", "i3-6100", "6300"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "6th Gen Core (Skylake-S)",
+      "release_year": 2015,
+      "package_id": "intel-lga1151",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "skl-s-2p2",
+          "label": "原生雙核版 (Skylake-S 2+2 S0)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-skl-s-2p2", "count": 1, "active_note": "2C/4T" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["S0"], "s_spec": ["SR2HG"] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-pentium-g4400",
+      "name": "Intel Pentium G4400",
+      "aliases": ["G4400", "Pentium G4400"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "6th Gen Pentium (Skylake-S)",
+      "release_year": 2015,
+      "package_id": "intel-lga1151",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "skl-s-2p2",
+          "label": "原生雙核版 (S0 步進 / 散片)",
+          "status": "mixed",
+          "dies": [{ "die_id": "intel-skl-s-2p2", "count": 1, "active_note": "98.6 mm² 原生 2+2 裸晶" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["S0"], "s_spec": ["SR2HK"] },
+          "notes": "常見於散片批次（SR2HK）。"
+        },
+        {
+          "variant_id": "skl-s-4p2",
+          "label": "四核屏蔽版 (R0 步進 / 盒裝)",
+          "status": "mixed",
+          "dies": [{ "die_id": "intel-skl-s-4p2", "count": 1, "active_note": "122.4 mm² 四核裸晶屏蔽為雙核" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["R0"], "s_spec": ["SR2DC"] },
+          "notes": "常見於早期盒裝批次（SR2DC），底層與 i7-6700K 共用同一顆 4+2 裸晶。"
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i7-7700k",
+      "name": "Intel Core i7-7700K / i5-7600K",
+      "aliases": ["7700K", "i7-7700K", "7700", "7600K", "7500", "7400"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "7th Gen Core (Kaby Lake-S)",
+      "release_year": 2017,
+      "package_id": "intel-lga1151",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "kbl-s-4p2",
+          "label": "標準版 (Kaby Lake-S 4+2 B0)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-kbl-s-4p2", "count": 1, "active_note": "4 核心 (~126 mm²)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["B0"], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i7-8700k",
+      "name": "Intel Core i7-8700K / 8700 / 8086K",
+      "aliases": ["8700K", "i7-8700K", "8700", "8086K"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "8th Gen Core (Coffee Lake-S)",
+      "release_year": 2017,
+      "package_id": "intel-lga1151",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "cfl-s-6p2",
+          "label": "標準版 (Coffee Lake-S 6+2 U0)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-cfl-s-6p2-u0", "count": 1, "active_note": "6C/12T (16.3 × 9.2 mm, 矽脂 pTIM)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["U0"], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i5-8600k",
+      "name": "Intel Core i5-8600K / i5-8400",
+      "aliases": ["8600K", "i5-8600K", "8400", "i5-8400", "8500"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "8th Gen Core (Coffee Lake-S)",
+      "release_year": 2017,
+      "package_id": "intel-lga1151",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "cfl-s-6p2",
+          "label": "標準版 (Coffee Lake-S 6+2 U0)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-cfl-s-6p2-u0", "count": 1, "active_note": "6C/6T" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["U0"], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i3-8100",
+      "name": "Intel Core i3-8100",
+      "aliases": ["8100", "i3-8100"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "8th Gen Core (Coffee Lake-S)",
+      "release_year": 2017,
+      "package_id": "intel-lga1151",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "cfl-s-4p2-b0",
+          "label": "主力原生四核版 (B0 步進)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-kbl-s-4p2", "count": 1, "active_note": "126 mm² 原生 4+2 裸晶" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["B0"], "s_spec": ["SR3N5"] },
+          "notes": "市售絕大多數盒裝為 B0 步進（SR3N5）。"
+        },
+        {
+          "variant_id": "cfl-s-6p2-u0",
+          "label": "六核屏蔽批次 (U0 步進)",
+          "status": "secondary",
+          "dies": [{ "die_id": "intel-cfl-s-6p2-u0", "count": 1, "active_note": "149.6 mm² 六核裸晶屏蔽為四核" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["U0"], "s_spec": [] },
+          "notes": "見於特定 OEM / 主機板 QVL 支援清單批次，兩者皆採矽脂導熱但針腳定義與裸晶長度不同。"
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i9-9900k",
+      "name": "Intel Core i9-9900K / 9900KS",
+      "aliases": ["9900K", "i9-9900K", "9900KF", "9900KS"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "9th Gen Core (Coffee Lake Refresh)",
+      "release_year": 2018,
+      "package_id": "intel-lga1151",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "cfl-s-8p2",
+          "label": "標準版 (Coffee Lake 8+2 P0 / R0 釬焊)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-cfl-s-8p2-p0r0", "count": 1, "active_note": "8C/16T (19.6 × 9.2 mm, 銦釬焊 STIM)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["P0", "R0"], "s_spec": ["SRELS", "SRG19"] },
+          "notes": "P0（SRELS）與 R0（SRG19）實體裸晶尺寸完全相同，R0 僅加入硬體安全修補。"
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i7-9700k",
+      "name": "Intel Core i7-9700K / 9700",
+      "aliases": ["9700K", "i7-9700K", "9700KF", "9700"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "9th Gen Core (Coffee Lake Refresh)",
+      "release_year": 2018,
+      "package_id": "intel-lga1151",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "cfl-s-8p2",
+          "label": "標準版 (Coffee Lake 8+2 P0 / R0 釬焊)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-cfl-s-8p2-p0r0", "count": 1, "active_note": "8C/8T (全數 8+2 釬焊裸晶)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["P0", "R0"], "s_spec": ["SRELT", "SRG15"] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i5-9600k",
+      "name": "Intel Core i5-9600K / 9600KF",
+      "aliases": ["9600K", "i5-9600K", "9600KF"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "9th Gen Core (Coffee Lake Refresh)",
+      "release_year": 2018,
+      "package_id": "intel-lga1151",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "cfl-s-8p2",
+          "label": "標準版 (Coffee Lake 8+2 P0 / R0 釬焊)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-cfl-s-8p2-p0r0", "count": 1, "active_note": "6C/6T (由 8+2 釬焊核心屏蔽；非 K 的 9600 才用 U0)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["P0", "R0"], "s_spec": ["SRELU", "SRG11", "SRFAD", "SRG12"] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i5-9500f",
+      "name": "Intel Core i5-9500F",
+      "aliases": ["9500F", "i5-9500F"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "9th Gen Core (Coffee Lake Refresh)",
+      "release_year": 2019,
+      "package_id": "intel-lga1151",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "cfl-s-6p2-u0",
+          "label": "原生六核矽脂版 (U0 步進)",
+          "status": "mixed",
+          "dies": [{ "die_id": "intel-cfl-s-6p2-u0", "count": 1, "active_note": "16.3 × 9.2 mm，頂蓋內為矽脂" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["U0"], "s_spec": ["SRF6Q"] },
+          "notes": "頂蓋 S-Spec 為 SRF6Q。"
+        },
+        {
+          "variant_id": "cfl-s-8p2-r0",
+          "label": "八核屏蔽釬焊版 (R0 步進)",
+          "status": "mixed",
+          "dies": [{ "die_id": "intel-cfl-s-8p2-p0r0", "count": 1, "active_note": "19.6 × 9.2 mm，頂蓋內為銦釬焊" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["R0"], "s_spec": ["SRG10"] },
+          "notes": "頂蓋 S-Spec 為 SRG10，底層與 9900K 共用較長之 8+2 釬焊裸晶。"
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i5-9400",
+      "name": "Intel Core i5-9400 / 9400F",
+      "aliases": ["9400F", "i5-9400F", "9400", "i5-9400"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "9th Gen Core (Coffee Lake Refresh)",
+      "release_year": 2019,
+      "package_id": "intel-lga1151",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "cfl-s-6p2-u0",
+          "label": "原生六核矽脂版 (U0 步進)",
+          "status": "mixed",
+          "dies": [{ "die_id": "intel-cfl-s-6p2-u0", "count": 1, "active_note": "16.3 × 9.2 mm (149.6 mm²)，矽脂導熱" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["U0"], "s_spec": ["SR3X5", "SRF6M"] },
+          "notes": "SR3X5 (9400) / SRF6M (9400F) 採第 8 代同款 U0 六核矽脂裸晶。"
+        },
+        {
+          "variant_id": "cfl-s-8p2-p0r0",
+          "label": "八核屏蔽釬焊版 (P0 / R0 步進)",
+          "status": "mixed",
+          "dies": [{ "die_id": "intel-cfl-s-8p2-p0r0", "count": 1, "active_note": "19.6 × 9.2 mm (174–180 mm²)，銦釬焊 STIM" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["P0", "R0"], "s_spec": ["SRELV", "SRFAH", "SRG0Y", "SRG0Z"] },
+          "notes": "SRELV/SRG0Y (9400) 與 SRFAH/SRG0Z (9400F) 採 9900K 同源之 8+2 較長裸晶與釬焊導熱，開蓋風險與裸晶長度顯著不同。"
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i3-9100f",
+      "name": "Intel Core i3-9100F",
+      "aliases": ["9100F", "i3-9100F", "9100"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "9th Gen Core (Coffee Lake Refresh)",
+      "release_year": 2019,
+      "package_id": "intel-lga1151",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "cfl-s-4p2-b0",
+          "label": "原生四核版 (B0 步進)",
+          "status": "mixed",
+          "dies": [{ "die_id": "intel-kbl-s-4p2", "count": 1, "active_note": "126 mm² 原生 4+2" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["B0"], "s_spec": ["SRF7W"] },
+          "notes": "SRF7W 採較小之原生四核裸晶。"
+        },
+        {
+          "variant_id": "cfl-s-6p2-u0",
+          "label": "六核屏蔽版 (U0 步進)",
+          "status": "mixed",
+          "dies": [{ "die_id": "intel-cfl-s-6p2-u0", "count": 1, "active_note": "149.6 mm² 六核裸晶屏蔽為四核" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["U0"], "s_spec": ["SRF6N"] },
+          "notes": "SRF6N 採 U0 六核裸晶屏蔽出貨，背面電容佈局與 CPUID 亦不同。"
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i9-10900k",
+      "name": "Intel Core i9-10900K / 10850K",
+      "aliases": ["10900K", "i9-10900K", "10900KF", "10850K"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "10th Gen Core (Comet Lake-S)",
+      "release_year": 2020,
+      "package_id": "intel-lga1200",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "cml-s-10p2",
+          "label": "標準版 (Comet Lake-S 10+2 Q0 釬焊)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-cml-s-10p2-q0", "count": 1, "active_note": "10C/20T (22.4 × 9.2 mm, 減薄釬焊)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["Q0"], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i7-10700k",
+      "name": "Intel Core i7-10700K / 10700",
+      "aliases": ["10700K", "i7-10700K", "10700KF", "10700", "10700F"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "10th Gen Core (Comet Lake-S)",
+      "release_year": 2020,
+      "package_id": "intel-lga1200",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "cml-s-10p2",
+          "label": "標準版 (Comet Lake-S 10+2 Q0 釬焊)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-cml-s-10p2-q0", "count": 1, "active_note": "8C/16T" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["Q0"], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i5-10600k",
+      "name": "Intel Core i5-10600K / 10600KF",
+      "aliases": ["10600K", "i5-10600K", "10600KF"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "10th Gen Core (Comet Lake-S)",
+      "release_year": 2020,
+      "package_id": "intel-lga1200",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "cml-s-10p2",
+          "label": "標準版 (Comet Lake-S 10+2 Q0 釬焊)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-cml-s-10p2-q0", "count": 1, "active_note": "6C/12T (全數採用 Q0 10核釬焊裸晶屏蔽)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["Q0"], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i5-10500",
+      "name": "Intel Core i5-10500 / i5-10600 (Non-K)",
+      "aliases": ["10500", "i5-10500", "10600"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "10th Gen Core (Comet Lake-S)",
+      "release_year": 2020,
+      "package_id": "intel-lga1200",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "cml-s-6p2",
+          "label": "標準版 (Comet Lake-S 6+2 G1 矽脂)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-cml-s-6p2-g1", "count": 1, "active_note": "6C/12T (G1 原生 6+2)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["G1"], "s_spec": ["SRH3A", "SRH37"] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i5-10400",
+      "name": "Intel Core i5-10400 / 10400F",
+      "aliases": ["10400", "10400F", "i5-10400", "i5-10400F"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "10th Gen Core (Comet Lake-S)",
+      "release_year": 2020,
+      "package_id": "intel-lga1200",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "cml-s-6p2-g1",
+          "label": "原生六核矽脂版 (G1 步進)",
+          "status": "mixed",
+          "dies": [{ "die_id": "intel-cml-s-6p2-g1", "count": 1, "active_note": "~150 mm² 原生 6+2，矽脂導熱 (pTIM)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["G1"], "s_spec": ["SRH3C", "SRH3D"] },
+          "notes": "頂蓋 S-Spec 為 SRH3C (10400) / SRH3D (10400F)，溫度略高於 Q0 釬焊版。"
+        },
+        {
+          "variant_id": "cml-s-10p2-q0",
+          "label": "十核屏蔽釬焊版 (Q0 步進)",
+          "status": "mixed",
+          "dies": [{ "die_id": "intel-cml-s-10p2-q0", "count": 1, "active_note": "22.4 × 9.2 mm (206.1 mm²) 十核裸晶屏蔽，銦釬焊 (STIM)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["Q0"], "s_spec": ["SRH78", "SRH79"] },
+          "notes": "頂蓋 S-Spec 為 SRH78 (10400) / SRH79 (10400F)，與 10900K 共用大型減薄釬焊裸晶，俗稱「抽大獎釬焊版」。"
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i3-10100",
+      "name": "Intel Core i3-10100 / 10105 / 10100F",
+      "aliases": ["10100", "10100F", "10105", "10105F"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "10th Gen Core (Comet Lake-S)",
+      "release_year": 2020,
+      "package_id": "intel-lga1200",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "cml-s-6p2",
+          "label": "標準版 (Comet Lake-S 6+2 G1)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-cml-s-6p2-g1", "count": 1, "active_note": "4C/8T" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["G1"], "s_spec": ["SRH3N", "SRH8U", "SRH3P", "SRH3Z"] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i9-11900k",
+      "name": "Intel Core i9-11900K / i7-11700K",
+      "aliases": ["11900K", "i9-11900K", "11700K", "i7-11700K", "11700"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "11th Gen Core (Rocket Lake-S)",
+      "release_year": 2021,
+      "package_id": "intel-lga1200",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "rkl-s-b0",
+          "label": "標準版 (Rocket Lake-S 8+1 B0)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-rkl-s-8p1-b0", "count": 1, "active_note": "8C/16T (23.99 × 11.62 mm)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["B0"], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i5-11400",
+      "name": "Intel Core i5-11400 / 11400F / 11600K",
+      "aliases": ["11400", "11400F", "i5-11400F", "11600K", "11500"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "11th Gen Core (Rocket Lake-S)",
+      "release_year": 2021,
+      "package_id": "intel-lga1200",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "rkl-s-b0",
+          "label": "標準版 (Rocket Lake-S 8+1 B0)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-rkl-s-8p1-b0", "count": 1, "active_note": "6C/12T (全線共用 276 mm² B0 單一裸晶)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["B0"], "s_spec": ["SRKP0", "SRKP1"] },
+          "notes": "第 11 代沒有原生六核裸晶，11400 到 11900K 全數共用 23.99 × 11.62 mm 的大型 B0 核心。"
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i7-1065g7",
+      "name": "Intel Core i7-1065G7 / i5-1035G7",
+      "aliases": ["1065G7", "1035G7", "1035G1", "1005G1"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "mobile",
+      "series": "10th Gen Core Mobile (Ice Lake-U)",
+      "release_year": 2019,
+      "package_id": "intel-bga-mobile-monolithic",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "icl-u",
+          "label": "單體裸晶 (Ice Lake-U 4+2 D1)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-icl-u-4p2", "count": 1, "active_note": "11.4 × 10.7 mm (122.5 mm²)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["D1"], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i7-1165g7",
+      "name": "Intel Core i7-1165G7 / 1185G7 / i5-1135G7",
+      "aliases": ["1165G7", "1185G7", "1135G7", "11370H", "11300H"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "mobile",
+      "series": "11th Gen Core Mobile (Tiger Lake-UP3 / H35)",
+      "release_year": 2020,
+      "package_id": "intel-bga-mobile-monolithic",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "tgl-up3",
+          "label": "單體裸晶 (Tiger Lake-UP3 4C)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-tgl-up3-4c", "count": 1, "active_note": "13.6 × 10.7 mm (146.1 mm²)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["B1"], "s_spec": [] },
+          "notes": "同時涵蓋輕薄本 G7/G4 系列與 35W 的 H35 系列。"
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i7-11800h",
+      "name": "Intel Core i7-11800H / i9-11980HK / i5-11400H",
+      "aliases": ["11800H", "11900H", "11980HK", "11400H"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "mobile",
+      "series": "11th Gen Core Mobile H (Tiger Lake-H45)",
+      "release_year": 2021,
+      "package_id": "intel-bga-mobile-monolithic",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "tgl-h45",
+          "label": "單體裸晶 (Tiger Lake-H45 8C)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-tgl-h45-8c", "count": 1, "active_note": "~190 mm² (PCH 獨立位於主機板)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["R0"], "s_spec": ["SRKT3", "SRKSZ"] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i9-12900k",
+      "name": "Intel Core i9-12900K / 12900KS",
+      "aliases": ["i9-12900K", "12900K", "12900KF", "12900KS"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "12th Gen Core (Alder Lake-S)",
+      "release_year": 2021,
+      "package_id": "intel-lga1700",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "adl-s-c0",
+          "label": "標準版 (Alder Lake-S C0)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-adl-s-c0", "count": 1, "active_note": "8P+8E 滿血版" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["C0"], "s_spec": [] },
+          "notes": "桌上型頂蓋尺寸依 LGA 1700 規範（38.3 × 28.3 mm），開蓋後裸晶為 20.5 × 10.5 mm。"
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i7-12700k",
+      "name": "Intel Core i7-12700K / 12700",
+      "aliases": ["i7-12700K", "12700K", "12700KF", "12700", "12700F"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "12th Gen Core (Alder Lake-S)",
+      "release_year": 2021,
+      "package_id": "intel-lga1700",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "adl-s-c0",
+          "label": "標準版 (Alder Lake-S C0)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-adl-s-c0", "count": 1, "active_note": "8P+4E" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["C0"], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i5-12600k",
+      "name": "Intel Core i5-12600K / 12600KF",
+      "aliases": ["i5-12600K", "12600K", "12600KF"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "12th Gen Core (Alder Lake-S)",
+      "release_year": 2021,
+      "package_id": "intel-lga1700",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "adl-s-c0",
+          "label": "標準版 (Alder Lake-S C0)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-adl-s-c0", "count": 1, "active_note": "6P+4E" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["C0"], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i5-12400",
+      "name": "Intel Core i5-12400 / 12400F",
+      "aliases": ["i5-12400", "12400", "12400F", "i5-12400F"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "12th Gen Core (Alder Lake-S)",
+      "release_year": 2022,
+      "package_id": "intel-lga1700",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "adl-s-h0",
+          "label": "原生 6P 版 (H0 步進)",
+          "status": "mixed",
+          "dies": [{ "die_id": "intel-adl-s-h0", "count": 1, "active_note": "原生 6P+0E 精簡裸晶" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["H0"], "s_spec": ["SRL5Y"] },
+          "notes": "原生 6 大核小裸晶（15.5 × 10.5 mm，162.75 mm²），頂蓋表面 S-Spec 為 SRL5Y（無內顯 F 版有對應 H0 S-Spec），可透過 CPU-Z Revision 欄位辨識。"
+        },
+        {
+          "variant_id": "adl-s-c0",
+          "label": "屏蔽大核心版 (C0 步進)",
+          "status": "mixed",
+          "dies": [{ "die_id": "intel-adl-s-c0", "count": 1, "active_note": "8P+8E 大裸晶屏蔽為 6P+0E" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["C0"], "s_spec": ["SRL4V"] },
+          "notes": "使用與 12900K 相同的較大裸晶（20.5 × 10.5 mm，215.25 mm²），頂蓋表面 S-Spec 為 SRL4V，未開蓋前外部頂蓋尺寸完全相同，開蓋直觸散熱需注意裸晶長度差了 5 mm。"
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i3-12100",
+      "name": "Intel Core i3-12100 / 12100F",
+      "aliases": ["i3-12100", "12100", "12100F"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "12th Gen Core (Alder Lake-S)",
+      "release_year": 2022,
+      "package_id": "intel-lga1700",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "adl-s-h0",
+          "label": "標準版 (Alder Lake-S H0)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-adl-s-h0", "count": 1, "active_note": "4P+0E" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["H0"], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i9-13900k",
+      "name": "Intel Core i9-13900K / 13900KS",
+      "aliases": ["i9-13900K", "13900K", "13900KF", "13900KS"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "13th Gen Core (Raptor Lake-S)",
+      "release_year": 2022,
+      "package_id": "intel-lga1700",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "rpl-s-b0",
+          "label": "標準版 (Raptor Lake-S B0)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-rpl-s-b0", "count": 1, "active_note": "8P+16E 滿血版" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["B0"], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i7-13700k",
+      "name": "Intel Core i7-13700K / 13700",
+      "aliases": ["i7-13700K", "13700K", "13700KF", "13700"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "13th Gen Core (Raptor Lake-S)",
+      "release_year": 2022,
+      "package_id": "intel-lga1700",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "rpl-s-b0",
+          "label": "標準版 (Raptor Lake-S B0)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-rpl-s-b0", "count": 1, "active_note": "8P+8E" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["B0"], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i5-13600k",
+      "name": "Intel Core i5-13600K / 13600KF",
+      "aliases": ["i5-13600K", "13600K", "13600KF"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "13th Gen Core (Raptor Lake-S)",
+      "release_year": 2022,
+      "package_id": "intel-lga1700",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "rpl-s-b0",
+          "label": "標準版 (Raptor Lake-S B0)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-rpl-s-b0", "count": 1, "active_note": "6P+8E" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["B0"], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i5-13500",
+      "name": "Intel Core i5-13500",
+      "aliases": ["i5-13500", "13500"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "13th Gen Core (Raptor Lake-S)",
+      "release_year": 2023,
+      "package_id": "intel-lga1700",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "adl-s-c0",
+          "label": "標準版 (沿用 Alder Lake-S C0)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-adl-s-c0", "count": 1, "active_note": "6P+8E" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["C0"], "s_spec": [] },
+          "notes": "雖為第 13 代型號，實際底層沿用第 12 代 Alder Lake C0 裸晶（20.5 × 10.5 mm）。"
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i5-13400",
+      "name": "Intel Core i5-13400 / 13400F",
+      "aliases": ["i5-13400", "13400", "13400F", "i5-13400F"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "13th Gen Core (Raptor Lake-S)",
+      "release_year": 2023,
+      "package_id": "intel-lga1700",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "adl-s-c0",
+          "label": "Alder Lake 沿用版 (C0 步進)",
+          "status": "mixed",
+          "dies": [{ "die_id": "intel-adl-s-c0", "count": 1, "active_note": "6P+4E (每 P-core 1.25MB L2)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["C0"], "s_spec": ["SRMBP"] },
+          "notes": "沿用第 12 代 C0 裸晶（20.5 × 10.5 mm），頂蓋印有 S-Spec SRMBP（13400），市售盒裝比例偏高。"
+        },
+        {
+          "variant_id": "rpl-s-b0",
+          "label": "原生 Raptor Lake 版 (B0 步進)",
+          "status": "mixed",
+          "dies": [{ "die_id": "intel-rpl-s-b0", "count": 1, "active_note": "6P+4E (原生 2MB L2 架構)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["B0"], "s_spec": ["SRMBF"] },
+          "notes": "採用原生較長的 Raptor Lake B0 裸晶（23.8 × 10.8 mm，257 mm²），頂蓋印有 S-Spec SRMBF（13400），可從 CPU-Z Revision 判斷。"
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i3-13100",
+      "name": "Intel Core i3-13100 / 13100F",
+      "aliases": ["i3-13100", "13100", "13100F"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "13th Gen Core (Raptor Lake-S)",
+      "release_year": 2023,
+      "package_id": "intel-lga1700",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "adl-s-h0",
+          "label": "標準版 (沿用 Alder Lake-S H0)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-adl-s-h0", "count": 1, "active_note": "4P+0E" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["H0"], "s_spec": [] },
+          "notes": "沿用第 12 代 Alder Lake H0 精簡裸晶。"
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i9-14900k",
+      "name": "Intel Core i9-14900K / 14900KS",
+      "aliases": ["i9-14900K", "14900K", "14900KF", "14900KS"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "14th Gen Core (Raptor Lake Refresh)",
+      "release_year": 2023,
+      "package_id": "intel-lga1700",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "rpl-s-b0",
+          "label": "標準版 (Raptor Lake-S B0)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-rpl-s-b0", "count": 1, "active_note": "8P+16E" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["B0"], "s_spec": [] },
+          "notes": "與 13900K 共用完全相同的 B0 裸晶（23.8 × 10.8 mm）。"
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i7-14700k",
+      "name": "Intel Core i7-14700K / 14700KF",
+      "aliases": ["i7-14700K", "14700K", "14700KF", "14700"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "14th Gen Core (Raptor Lake Refresh)",
+      "release_year": 2023,
+      "package_id": "intel-lga1700",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "rpl-s-b0",
+          "label": "標準版 (Raptor Lake-S B0)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-rpl-s-b0", "count": 1, "active_note": "8P+12E" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["B0"], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i5-14600k",
+      "name": "Intel Core i5-14600K / 14600KF",
+      "aliases": ["i5-14600K", "14600K", "14600KF"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "14th Gen Core (Raptor Lake Refresh)",
+      "release_year": 2023,
+      "package_id": "intel-lga1700",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "rpl-s-b0",
+          "label": "標準版 (Raptor Lake-S B0)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-rpl-s-b0", "count": 1, "active_note": "6P+8E" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["B0"], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i5-14500",
+      "name": "Intel Core i5-14500",
+      "aliases": ["i5-14500", "14500"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "14th Gen Core (Raptor Lake Refresh)",
+      "release_year": 2024,
+      "package_id": "intel-lga1700",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "adl-s-c0",
+          "label": "標準版 (沿用 Alder Lake-S C0)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-adl-s-c0", "count": 1, "active_note": "6P+8E" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["C0"], "s_spec": [] },
+          "notes": "持續沿用第 12 代 Alder Lake C0 裸晶。"
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i5-14400",
+      "name": "Intel Core i5-14400 / 14400F",
+      "aliases": ["i5-14400", "14400", "14400F", "i5-14400F"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "14th Gen Core (Raptor Lake Refresh)",
+      "release_year": 2024,
+      "package_id": "intel-lga1700",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "adl-s-c0",
+          "label": "Alder Lake 沿用版 (C0 步進)",
+          "status": "mixed",
+          "dies": [{ "die_id": "intel-adl-s-c0", "count": 1, "active_note": "6P+4E (Alder Lake 裸晶)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["C0"], "s_spec": ["SRN3R"] },
+          "notes": "沿用第 12 代 C0 裸晶（20.5 × 10.5 mm），SRN3R 為常見 14400F C0 批號。"
+        },
+        {
+          "variant_id": "rpl-s-b0",
+          "label": "原生 Raptor Lake 版 (B0 步進)",
+          "status": "mixed",
+          "dies": [{ "die_id": "intel-rpl-s-b0", "count": 1, "active_note": "6P+4E (Raptor Lake 裸晶)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["B0"], "s_spec": [] },
+          "notes": "採用較長的 Raptor Lake B0 裸晶（23.8 × 10.8 mm），可透過 CPU-Z Revision 欄位辨識。"
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i3-14100",
+      "name": "Intel Core i3-14100 / 14100F",
+      "aliases": ["i3-14100", "14100", "14100F"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "14th Gen Core (Raptor Lake Refresh)",
+      "release_year": 2024,
+      "package_id": "intel-lga1700",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "adl-s-h0",
+          "label": "標準版 (沿用 Alder Lake-S H0)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-adl-s-h0", "count": 1, "active_note": "4P+0E" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["H0"], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-core-ultra-9-285k",
+      "name": "Intel Core Ultra 9 285K",
+      "aliases": ["285K", "Ultra 9 285K"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "Core Ultra 200S (Arrow Lake-S)",
+      "release_year": 2024,
+      "package_id": "intel-lga1851",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "arl-s-tiles",
+          "label": "多 Tile Foveros 封裝 (8P+16E Compute Tile)",
+          "status": "primary",
+          "dies": [
+            { "die_id": "intel-arl-s-compute-8p16e", "count": 1, "active_note": "8P+16E 滿血版" },
+            { "die_id": "intel-arl-s-soc", "count": 1, "active_note": null },
+            { "die_id": "intel-arl-s-gpu", "count": 1, "active_note": "4 Xe-Core" },
+            { "die_id": "intel-arl-s-ioe", "count": 1, "active_note": null }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 300.0,
+            "precision": "estimated",
+            "note": "四大功能 Tile 搭配結構填充矽共同固定於 Foveros 基底中介層上（整體封裝約 300 mm²），日常安裝散熱器接觸 LGA 1851 頂蓋（38.3 × 28.3 mm）。"
+          },
+          "identifiers": { "chip_marking": [], "stepping": ["B0"], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-core-ultra-7-265k",
+      "name": "Intel Core Ultra 7 265K / 265KF",
+      "aliases": ["265K", "265KF", "Ultra 7 265K"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "Core Ultra 200S (Arrow Lake-S)",
+      "release_year": 2024,
+      "package_id": "intel-lga1851",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "arl-s-tiles",
+          "label": "多 Tile Foveros 封裝 (8P+16E Compute Tile)",
+          "status": "primary",
+          "dies": [
+            { "die_id": "intel-arl-s-compute-8p16e", "count": 1, "active_note": "8P+12E" },
+            { "die_id": "intel-arl-s-soc", "count": 1, "active_note": null },
+            { "die_id": "intel-arl-s-gpu", "count": 1, "active_note": "4 Xe-Core" },
+            { "die_id": "intel-arl-s-ioe", "count": 1, "active_note": null }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 300.0,
+            "precision": "estimated",
+            "note": null
+          },
+          "identifiers": { "chip_marking": [], "stepping": ["B0"], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-core-ultra-5-245k",
+      "name": "Intel Core Ultra 5 245K / 245KF",
+      "aliases": ["245K", "245KF", "Ultra 5 245K"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "Core Ultra 200S (Arrow Lake-S)",
+      "release_year": 2024,
+      "package_id": "intel-lga1851",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "arl-s-tiles",
+          "label": "多 Tile Foveros 封裝 (共用 8P+16E Compute Tile 屏蔽版)",
+          "status": "primary",
+          "dies": [
+            { "die_id": "intel-arl-s-compute-8p16e", "count": 1, "active_note": "6P+8E（同款 Compute Tile 屏蔽）" },
+            { "die_id": "intel-arl-s-soc", "count": 1, "active_note": null },
+            { "die_id": "intel-arl-s-gpu", "count": 1, "active_note": "4 Xe-Core" },
+            { "die_id": "intel-arl-s-ioe", "count": 1, "active_note": null }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 300.0,
+            "precision": "estimated",
+            "note": "與 285K / 265K 共用同一顆 Compute Tile 與整套 Tile 封裝尺寸。"
+          },
+          "identifiers": { "chip_marking": [], "stepping": ["B0"], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i9-12900hx",
+      "name": "Intel Core i9-12900HX",
+      "aliases": ["12900HX", "i9-12900HX", "12800HX"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "mobile",
+      "series": "12th Gen Core Mobile HX",
+      "release_year": 2022,
+      "package_id": "intel-bga1964-hx",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "adl-s-c0",
+          "label": "桌機裸晶移植版 (Alder Lake-S C0)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-adl-s-c0", "count": 1, "active_note": "8P+8E，無頂蓋裸晶" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["C0"], "s_spec": [] },
+          "notes": "與桌機 12900K 共用完全相同裸晶（20.5 × 10.5 mm），無金屬頂蓋，PCH 位於主機板他處。"
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i9-13980hx",
+      "name": "Intel Core i9-13980HX / 13900HX",
+      "aliases": ["13980HX", "13950HX", "13900HX", "13700HX"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "mobile",
+      "series": "13th Gen Core Mobile HX",
+      "release_year": 2023,
+      "package_id": "intel-bga1964-hx",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "rpl-s-b0",
+          "label": "桌機裸晶移植版 (Raptor Lake-S B0)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-rpl-s-b0", "count": 1, "active_note": "8P+16E，無頂蓋裸晶" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["B0"], "s_spec": [] },
+          "notes": "與桌機 13900K / 14900K 共用相同 B0 裸晶（23.8 × 10.8 mm）。"
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i9-14900hx",
+      "name": "Intel Core i9-14900HX / i7-14700HX",
+      "aliases": ["14900HX", "14700HX", "14650HX"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "mobile",
+      "series": "14th Gen Core Mobile HX",
+      "release_year": 2024,
+      "package_id": "intel-bga1964-hx",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "rpl-s-b0",
+          "label": "桌機裸晶移植版 (Raptor Lake-S B0)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-rpl-s-b0", "count": 1, "active_note": "8P+16E / 8P+12E，無頂蓋裸晶" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": ["B0"], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i7-12700h",
+      "name": "Intel Core i7-12700H / i9-12900H",
+      "aliases": ["12700H", "12900H", "12500H", "12800H"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "mobile",
+      "series": "12th Gen Core Mobile H (Alder Lake-P)",
+      "release_year": 2022,
+      "package_id": "intel-bga1744-mobile",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "adl-p-mcp",
+          "label": "雙裸晶同基板 (CPU 6P+8E + PCH-P)",
+          "status": "primary",
+          "dies": [
+            { "die_id": "intel-adl-p-6p8e", "count": 1, "active_note": "主 CPU 裸晶 (20.45 × 10.62 mm)" },
+            { "die_id": "intel-adl-pch-p", "count": 1, "active_note": "同基板側邊 PCH-P 南橋裸晶 (~54 mm²)" }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 271.2,
+            "precision": "sum_of_dies",
+            "note": "兩顆裸晶分開並排於 50 × 25 mm 基板上，更換散熱材料時主 CPU 裸晶務必完整覆蓋，側邊 PCH 依各筆電散熱模組設計決定是否接觸導熱墊。"
+          },
+          "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i7-13700h",
+      "name": "Intel Core i7-13700H / i9-13900H",
+      "aliases": ["13700H", "13900H", "13500H", "13620H"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "mobile",
+      "series": "13th Gen Core Mobile H (Raptor Lake-H)",
+      "release_year": 2023,
+      "package_id": "intel-bga1744-mobile",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "rpl-h-mcp",
+          "label": "雙裸晶同基板 (CPU 6P+8E + PCH-P)",
+          "status": "primary",
+          "dies": [
+            { "die_id": "intel-adl-p-6p8e", "count": 1, "active_note": "與 12 代 6P+8E 同物理設計 (20.45 × 10.62 mm)" },
+            { "die_id": "intel-adl-pch-p", "count": 1, "active_note": "同基板 PCH-P 南橋裸晶" }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 271.2,
+            "precision": "sum_of_dies",
+            "note": "沿用與 12 代 H 系列相同的雙裸晶並排封裝。"
+          },
+          "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-core-ultra-7-155h",
+      "name": "Intel Core Ultra 7 155H / Ultra 9 185H",
+      "aliases": ["155H", "165H", "185H", "125H"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "mobile",
+      "series": "Core Ultra 100H (Meteor Lake)",
+      "release_year": 2023,
+      "package_id": "intel-foveros-mobile",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "mtl-h-tiles",
+          "label": "4-Tile Foveros 3D 裸晶模組",
+          "status": "primary",
+          "dies": [
+            { "die_id": "intel-mtl-compute", "count": 1, "active_note": "6P+8E (Intel 4)" },
+            { "die_id": "intel-mtl-soc", "count": 1, "active_note": "2 LP-E + NPU + Media" },
+            { "die_id": "intel-mtl-gpu", "count": 1, "active_note": "8 Xe-Core Arc 內顯" },
+            { "die_id": "intel-mtl-ioe", "count": 1, "active_note": null }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 265.7,
+            "precision": "official",
+            "note": "四顆功能 Tile 緊密接合在 265.7 mm² Foveros 基底中介層上，整體形成單一平坦散熱接觸面。"
+          },
+          "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-core-ultra-7-258v",
+      "name": "Intel Core Ultra 7 258V / Ultra 9 288V",
+      "aliases": ["258V", "256V", "268V", "288V", "226V"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "mobile",
+      "series": "Core Ultra 200V (Lunar Lake)",
+      "release_year": 2024,
+      "package_id": "intel-bga2833-lunar-lake",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "lnl-tiles",
+          "label": "雙主要 Tile Foveros 裸晶模組",
+          "status": "primary",
+          "dies": [
+            { "die_id": "intel-lnl-compute", "count": 1, "active_note": "4P+4E + Xe2 內顯 + NPU (16.27 × 8.58 mm)" },
+            { "die_id": "intel-lnl-pct", "count": 1, "active_note": "Platform Controller Tile (46 mm²)" }
+          ],
+          "assembly_dimensions": {
+            "length_mm": 16.77,
+            "width_mm": 13.1,
+            "area_mm2": 219.7,
+            "precision": "measured",
+            "note": "實測整體多晶片模組頂部接觸區為 16.77 × 13.10 mm（219.7 mm²），所有 200V 型號（226V～288V）共用同一裸晶模組，差異僅在頻率、Xe2 核心啟用數與封裝側邊整合的 16GB/32GB LPDDR5X 記憶體。"
+          },
+          "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-core-ultra-7-270k-plus",
+      "name": "Intel Core Ultra 7 270K Plus / Ultra 5 250K Plus",
+      "aliases": ["270K Plus", "270KF Plus", "250K Plus", "250KF Plus"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "Core Ultra 200S Plus (Arrow Lake-S Refresh)",
+      "release_year": 2026,
+      "package_id": "intel-lga1851",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "arl-s-refresh-tiles",
+          "label": "多 Tile Foveros 封裝 (沿用 Arrow Lake-S Tile)",
+          "status": "primary",
+          "dies": [
+            { "die_id": "intel-arl-s-compute-8p16e", "count": 1, "active_note": "270K Plus 開放 8P+16E / 250K Plus 開放 6P+12E" },
+            { "die_id": "intel-arl-s-soc", "count": 1, "active_note": null },
+            { "die_id": "intel-arl-s-gpu", "count": 1, "active_note": "4 Xe-Core (10.15 × 2.28 mm)" },
+            { "die_id": "intel-arl-s-ioe", "count": 1, "active_note": null }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 300.9,
+            "precision": "official",
+            "note": "2026 年 3 月推出的 Arrow Lake-S Refresh，沿用與 285K/265K/245K 相同的整套物理 Tile 與 LGA 1851 頂蓋尺寸。"
+          },
+          "identifiers": { "chip_marking": [], "stepping": ["B0"], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-core-ultra-9-285hx",
+      "name": "Intel Core Ultra 9 285HX / 290HX Plus / Ultra 7 275HX",
+      "aliases": ["285HX", "290HX Plus", "275HX", "270HX Plus", "255HX"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "mobile",
+      "series": "Core Ultra 200HX / 200HX Plus (Arrow Lake-HX)",
+      "release_year": 2025,
+      "package_id": "intel-foveros-mobile",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "arl-hx-tiles",
+          "label": "桌機同源多 Tile 裸晶模組 (無頂蓋)",
+          "status": "primary",
+          "dies": [
+            { "die_id": "intel-arl-s-compute-8p16e", "count": 1, "active_note": "8P+16E / 8P+12E" },
+            { "die_id": "intel-arl-s-soc", "count": 1, "active_note": null },
+            { "die_id": "intel-arl-s-gpu", "count": 1, "active_note": "4 Xe-Core" },
+            { "die_id": "intel-arl-s-ioe", "count": 1, "active_note": null }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 300.9,
+            "precision": "official",
+            "note": "直接移植桌機 Arrow Lake-S 整套 Tile 封裝至筆電 BGA，含 2026 年 3 月推出之 290HX Plus / 270HX Plus。"
+          },
+          "identifiers": { "chip_marking": [], "stepping": ["B0"], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-core-ultra-x9-388h",
+      "name": "Intel Core Ultra X9 388H / X7 358H (12-Xe3)",
+      "aliases": ["X9 388H", "X9 378H", "X7 368H", "X7 358H"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "mobile",
+      "series": "Core Ultra 300 (Panther Lake)",
+      "release_year": 2026,
+      "package_id": "intel-foveros-mobile",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "ptl-16c-12xe3",
+          "label": "Panther Lake 高階內顯 3-Tile 模組 (16C + 12 Xe3 + I/O)",
+          "status": "primary",
+          "dies": [
+            { "die_id": "intel-ptl-compute-16c", "count": 1, "active_note": "4P+8E+4LPE (14.32 × 8.04 mm, Intel 18A)" },
+            { "die_id": "intel-ptl-gpu-12xe3", "count": 1, "active_note": "12 Xe3 Arc B390 (TSMC N3E, ~54.7 mm²)" },
+            { "die_id": "intel-ptl-io", "count": 1, "active_note": "12.44 × 4.00 mm (TSMC N6)" }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 219.6,
+            "precision": "sum_of_dies",
+            "note": "三大主動邏輯 Tile 總面積約 219 mm²，透過 Foveros-3D 與填充矽構成單一平坦裸晶頂面。"
+          },
+          "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
+          "notes": "2026 年 CES 發布之首款 Intel 18A 旗艦輕薄與高效能筆電平台。"
+        }
+      ]
+    },
+    {
+      "id": "intel-core-ultra-9-386h",
+      "name": "Intel Core Ultra 9 386H / Ultra 7 356H (4-Xe3)",
+      "aliases": ["386H", "366H", "356H"],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "mobile",
+      "series": "Core Ultra 300 (Panther Lake)",
+      "release_year": 2026,
+      "package_id": "intel-foveros-mobile",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "ptl-16c-4xe3",
+          "label": "Panther Lake 標準內顯 3-Tile 模組 (16C + 4 Xe3 + I/O)",
+          "status": "primary",
+          "dies": [
+            { "die_id": "intel-ptl-compute-16c", "count": 1, "active_note": "4P+8E+4LPE (14.32 × 8.04 mm, Intel 18A)" },
+            { "die_id": "intel-ptl-gpu-4xe3", "count": 1, "active_note": "4 Xe3 (8.14 × 6.78 mm, Intel 3)" },
+            { "die_id": "intel-ptl-io", "count": 1, "active_note": "12.44 × 4.00 mm (TSMC N6)" }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 220.1,
+            "precision": "sum_of_dies",
+            "note": "與 X 系列共用同一顆 Intel 18A 16 核 Compute Tile 與 I/O Tile，但內顯 Tile 改採 Intel 3 製程 4 Xe3 版本。"
+          },
+          "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    }
+  ]
+}

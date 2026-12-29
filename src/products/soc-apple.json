@@ -1,0 +1,488 @@
+{
+  "$schema": "../../schema/products.schema.json",
+  "schema_version": "1.0.0",
+  "products": [
+    {
+      "id": "apple-m1-devices",
+      "name": "Apple M1 (MacBook Air/Pro 13 / Mac mini / iMac 24 / iPad Pro & Air)",
+      "aliases": ["M1", "Apple M1", "MacBook Air M1", "Mac mini M1"],
+      "vendor": "Apple",
+      "category": "soc",
+      "platform": "mobile",
+      "series": "Apple M1",
+      "release_year": 2020,
+      "package_id": "apple-sip-bare-die",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "m1",
+          "label": "單體 SoC (Apple M1)",
+          "status": "primary",
+          "dies": [{ "die_id": "apple-m1", "count": 1, "active_note": "8C CPU / 7–8C GPU (11.34 × 10.85 mm)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["APL1102", "T8103"], "stepping": [], "s_spec": [] },
+          "notes": "跨 MacBook Air/Pro 13、Mac mini、iMac 24、iPad Pro (2021) 與 iPad Air 5 共用同一顆裸晶。"
+        }
+      ]
+    },
+    {
+      "id": "apple-m1-pro-devices",
+      "name": "Apple M1 Pro (MacBook Pro 14 / 16 2021)",
+      "aliases": ["M1 Pro", "Apple M1 Pro"],
+      "vendor": "Apple",
+      "category": "soc",
+      "platform": "mobile",
+      "series": "Apple M1",
+      "release_year": 2021,
+      "package_id": "apple-sip-bare-die",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "m1-pro",
+          "label": "單體 SoC (Apple M1 Pro)",
+          "status": "primary",
+          "dies": [{ "die_id": "apple-m1-pro", "count": 1, "active_note": "8–10C CPU / 14–16C GPU (18.95 × 13.36 mm)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["APL1103", "T6000"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "apple-m1-max-devices",
+      "name": "Apple M1 Max (MacBook Pro 14/16 / Mac Studio)",
+      "aliases": ["M1 Max", "Apple M1 Max"],
+      "vendor": "Apple",
+      "category": "soc",
+      "platform": "mobile",
+      "series": "Apple M1",
+      "release_year": 2021,
+      "package_id": "apple-sip-bare-die",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "m1-max",
+          "label": "單體 SoC (Apple M1 Max)",
+          "status": "primary",
+          "dies": [{ "die_id": "apple-m1-max", "count": 1, "active_note": "10C CPU / 24–32C GPU (22.06 × 19.05 mm)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["APL1105", "T6001"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "apple-m1-ultra-devices",
+      "name": "Apple M1 Ultra (Mac Studio 2022)",
+      "aliases": ["M1 Ultra", "Apple M1 Ultra"],
+      "vendor": "Apple",
+      "category": "soc",
+      "platform": "desktop",
+      "series": "Apple M1",
+      "release_year": 2022,
+      "package_id": "apple-ultrafusion-package",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "m1-ultra-2x-max",
+          "label": "雙裸晶 UltraFusion (2× M1 Max)",
+          "status": "primary",
+          "dies": [{ "die_id": "apple-m1-max", "count": 2, "active_note": "2× M1 Max 透過 UltraFusion 矽橋並聯 (20C CPU / 48–64C GPU)" }],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 840.5,
+            "precision": "sum_of_dies",
+            "note": "兩顆 22.06 × 19.05 mm M1 Max 裸晶並排封裝，外部覆蓋一體式鍍鎳銅質金屬均熱蓋。"
+          },
+          "identifiers": { "chip_marking": ["APL1W06", "T6002"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "apple-m2-devices",
+      "name": "Apple M2 (MacBook Air/Pro / Mac mini / iPad Pro & Air / Vision Pro)",
+      "aliases": ["M2", "Apple M2", "MacBook Air M2"],
+      "vendor": "Apple",
+      "category": "soc",
+      "platform": "mobile",
+      "series": "Apple M2",
+      "release_year": 2022,
+      "package_id": "apple-sip-bare-die",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "m2",
+          "label": "單體 SoC (Apple M2)",
+          "status": "primary",
+          "dies": [{ "die_id": "apple-m2", "count": 1, "active_note": "8C CPU / 8–10C GPU (12.93 × 11.85 mm)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["APL1109", "T8112"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "apple-m2-pro-devices",
+      "name": "Apple M2 Pro (MacBook Pro 14/16 / Mac mini 2023)",
+      "aliases": ["M2 Pro", "Apple M2 Pro"],
+      "vendor": "Apple",
+      "category": "soc",
+      "platform": "mobile",
+      "series": "Apple M2",
+      "release_year": 2023,
+      "package_id": "apple-sip-bare-die",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "m2-pro",
+          "label": "單體 SoC (Apple M2 Pro)",
+          "status": "primary",
+          "dies": [{ "die_id": "apple-m2-pro", "count": 1, "active_note": "10–12C CPU / 16–19C GPU (20.77 × 14.19 mm)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["APL1113", "T6020"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "apple-m2-max-devices",
+      "name": "Apple M2 Max (MacBook Pro 14/16 / Mac Studio 2023)",
+      "aliases": ["M2 Max", "Apple M2 Max"],
+      "vendor": "Apple",
+      "category": "soc",
+      "platform": "mobile",
+      "series": "Apple M2",
+      "release_year": 2023,
+      "package_id": "apple-sip-bare-die",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "m2-max",
+          "label": "單體 SoC (Apple M2 Max)",
+          "status": "primary",
+          "dies": [{ "die_id": "apple-m2-max", "count": 1, "active_note": "12C CPU / 30–38C GPU (~485.6 mm²)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["APL1111", "T6021"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "apple-m2-ultra-devices",
+      "name": "Apple M2 Ultra (Mac Studio / Mac Pro 2023)",
+      "aliases": ["M2 Ultra", "Apple M2 Ultra"],
+      "vendor": "Apple",
+      "category": "soc",
+      "platform": "desktop",
+      "series": "Apple M2",
+      "release_year": 2023,
+      "package_id": "apple-ultrafusion-package",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "m2-ultra-2x-max",
+          "label": "雙裸晶 UltraFusion (2× M2 Max)",
+          "status": "primary",
+          "dies": [{ "die_id": "apple-m2-max", "count": 2, "active_note": "24C CPU / 60–76C GPU" }],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 971.2,
+            "precision": "sum_of_dies",
+            "note": "兩顆 M2 Max 裸晶透過 UltraFusion 串接，外部覆蓋一體式金屬均熱蓋。"
+          },
+          "identifiers": { "chip_marking": ["APL1W12", "T6022"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "apple-m3-devices",
+      "name": "Apple M3 (MacBook Air/Pro 14 / iMac 24 / iPad Air 2025)",
+      "aliases": ["M3", "Apple M3"],
+      "vendor": "Apple",
+      "category": "soc",
+      "platform": "mobile",
+      "series": "Apple M3",
+      "release_year": 2023,
+      "package_id": "apple-sip-bare-die",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "m3",
+          "label": "單體 SoC (Apple M3)",
+          "status": "primary",
+          "dies": [{ "die_id": "apple-m3", "count": 1, "active_note": "8C CPU / 8–10C GPU (13.57 × 11.24 mm)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["APL1201", "T8122"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "apple-m3-pro-devices",
+      "name": "Apple M3 Pro (MacBook Pro 14 / 16 2023)",
+      "aliases": ["M3 Pro", "Apple M3 Pro"],
+      "vendor": "Apple",
+      "category": "soc",
+      "platform": "mobile",
+      "series": "Apple M3",
+      "release_year": 2023,
+      "package_id": "apple-sip-bare-die",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "m3-pro",
+          "label": "單體 SoC (Apple M3 Pro)",
+          "status": "primary",
+          "dies": [{ "die_id": "apple-m3-pro", "count": 1, "active_note": "11–12C CPU / 14–18C GPU (15.92 × 13.77 mm)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["APL1203", "T6030"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "apple-m3-max-devices",
+      "name": "Apple M3 Max (MacBook Pro 14 / 16 2023)",
+      "aliases": ["M3 Max", "Apple M3 Max"],
+      "vendor": "Apple",
+      "category": "soc",
+      "platform": "mobile",
+      "series": "Apple M3",
+      "release_year": 2023,
+      "package_id": "apple-sip-bare-die",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "m3-max",
+          "label": "單體 SoC (Apple M3 Max)",
+          "status": "primary",
+          "dies": [{ "die_id": "apple-m3-max", "count": 1, "active_note": "14–16C CPU / 30–40C GPU (~531 mm²)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["APL1204", "T6031"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "apple-m3-ultra-devices",
+      "name": "Apple M3 Ultra (Mac Studio 2025)",
+      "aliases": ["M3 Ultra", "Apple M3 Ultra"],
+      "vendor": "Apple",
+      "category": "soc",
+      "platform": "desktop",
+      "series": "Apple M3",
+      "release_year": 2025,
+      "package_id": "apple-ultrafusion-package",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "m3-ultra-2x-max",
+          "label": "雙裸晶 UltraFusion (2× M3 Max)",
+          "status": "primary",
+          "dies": [{ "die_id": "apple-m3-max", "count": 2, "active_note": "28–32C CPU / 60–80C GPU (184B 電晶體)" }],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 1062.0,
+            "precision": "sum_of_dies",
+            "note": "2025 年 3 月與 M4 Max 同場推出於 Mac Studio（跳過 M4 Ultra），兩顆 M3 Max 總矽面積破 1,060 mm²。"
+          },
+          "identifiers": { "chip_marking": ["T6032"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "apple-m4-devices",
+      "name": "Apple M4 (iPad Pro / MacBook Pro & Air / Mac mini / iMac 24)",
+      "aliases": ["M4", "Apple M4", "Mac mini M4"],
+      "vendor": "Apple",
+      "category": "soc",
+      "platform": "mobile",
+      "series": "Apple M4",
+      "release_year": 2024,
+      "package_id": "apple-sip-bare-die",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "m4",
+          "label": "單體 SoC (Apple M4)",
+          "status": "primary",
+          "dies": [{ "die_id": "apple-m4", "count": 1, "active_note": "9–10C CPU / 10C GPU (13.21 × 12.82 mm)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["APL1206", "T8132"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "apple-m4-pro-devices",
+      "name": "Apple M4 Pro (MacBook Pro 14/16 / Mac mini 2024)",
+      "aliases": ["M4 Pro", "Apple M4 Pro"],
+      "vendor": "Apple",
+      "category": "soc",
+      "platform": "mobile",
+      "series": "Apple M4",
+      "release_year": 2024,
+      "package_id": "apple-sip-bare-die",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "m4-pro",
+          "label": "單體 SoC (Apple M4 Pro)",
+          "status": "primary",
+          "dies": [{ "die_id": "apple-m4-pro", "count": 1, "active_note": "12–14C CPU / 16–20C GPU (~325 mm²)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["APL1209", "T6040"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "apple-m4-max-devices",
+      "name": "Apple M4 Max (MacBook Pro 14/16 / Mac Studio 2025)",
+      "aliases": ["M4 Max", "Apple M4 Max"],
+      "vendor": "Apple",
+      "category": "soc",
+      "platform": "mobile",
+      "series": "Apple M4",
+      "release_year": 2024,
+      "package_id": "apple-sip-bare-die",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "m4-max",
+          "label": "單體 SoC (Apple M4 Max)",
+          "status": "primary",
+          "dies": [{ "die_id": "apple-m4-max", "count": 1, "active_note": "14–16C CPU / 32–40C GPU (~454 mm²，無 UltraFusion)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["T6041", "TM5J94"], "stepping": [], "s_spec": [] },
+          "notes": "Apple 確認 M4 Max 未設計 UltraFusion 橋接介面，故未推出 M4 Ultra。"
+        }
+      ]
+    },
+    {
+      "id": "apple-m5-devices",
+      "name": "Apple M5 (iPad Pro / MacBook Pro 14 / Vision Pro / MacBook Air 2026)",
+      "aliases": ["M5", "Apple M5"],
+      "vendor": "Apple",
+      "category": "soc",
+      "platform": "mobile",
+      "series": "Apple M5",
+      "release_year": 2025,
+      "package_id": "apple-sip-bare-die",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "m5",
+          "label": "單體 SoC (Apple M5)",
+          "status": "primary",
+          "dies": [{ "die_id": "apple-m5", "count": 1, "active_note": "10C CPU / 10C GPU (~155.8 mm²)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["APL1211", "T8142"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "apple-m5-pro-devices",
+      "name": "Apple M5 Pro (MacBook Pro 14/16 / Mac mini 2026)",
+      "aliases": ["M5 Pro", "Apple M5 Pro"],
+      "vendor": "Apple",
+      "category": "soc",
+      "platform": "mobile",
+      "series": "Apple M5",
+      "release_year": 2026,
+      "package_id": "apple-sip-bare-die",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "m5-pro-fusion",
+          "label": "雙裸晶 Fusion 架構 (CPU Tile + Pro GPU Tile)",
+          "status": "primary",
+          "dies": [
+            { "die_id": "apple-m5-fusion-cpu-tile", "count": 1, "active_note": "18C CPU (17.98 × 9.28 mm)" },
+            { "die_id": "apple-m5-pro-gpu-tile", "count": 1, "active_note": "20C GPU (19.57 × 8.20 mm)" }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 327.3,
+            "precision": "sum_of_dies",
+            "note": "Apple 首代分離式 SoIC-mH 雙裸晶 Pro 晶片，與 M5 Max 共用同一顆 18 核 CPU Tile。"
+          },
+          "identifiers": { "chip_marking": ["T6050"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "apple-m5-max-devices",
+      "name": "Apple M5 Max (MacBook Pro 14/16 / Mac Studio 2026)",
+      "aliases": ["M5 Max", "Apple M5 Max"],
+      "vendor": "Apple",
+      "category": "soc",
+      "platform": "mobile",
+      "series": "Apple M5",
+      "release_year": 2026,
+      "package_id": "apple-sip-bare-die",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "m5-max-fusion",
+          "label": "雙裸晶 Fusion 架構 (CPU Tile + Max GPU Tile)",
+          "status": "primary",
+          "dies": [
+            { "die_id": "apple-m5-fusion-cpu-tile", "count": 1, "active_note": "18C CPU (與 M5 Pro 共用)" },
+            { "die_id": "apple-m5-max-gpu-tile", "count": 1, "active_note": "40C GPU (~300 mm²)" }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 466.9,
+            "precision": "sum_of_dies",
+            "note": "總矽面積約 467–488 mm²。"
+          },
+          "identifiers": { "chip_marking": ["APL1X16", "T6051"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "apple-m5-ultra-devices",
+      "name": "Apple M5 Ultra (Mac Studio 2026)",
+      "aliases": ["M5 Ultra", "Apple M5 Ultra"],
+      "vendor": "Apple",
+      "category": "soc",
+      "platform": "desktop",
+      "series": "Apple M5",
+      "release_year": 2026,
+      "package_id": "apple-ultrafusion-package",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "m5-ultra-4die",
+          "label": "四裸晶組合 (2× M5 CPU Tile + 2× M5 Max GPU Tile)",
+          "status": "primary",
+          "dies": [
+            { "die_id": "apple-m5-fusion-cpu-tile", "count": 2, "active_note": "36C CPU" },
+            { "die_id": "apple-m5-max-gpu-tile", "count": 2, "active_note": "80C GPU" }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 933.7,
+            "precision": "sum_of_dies",
+            "note": "2026 年 9 月出貨，以 UltraFusion 連接兩組雙裸晶 M5 Max（共 4 顆主動裸晶），外部覆蓋一體式金屬均熱蓋。"
+          },
+          "identifiers": { "chip_marking": ["T6052"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    }
+  ]
+}

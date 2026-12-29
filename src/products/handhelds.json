@@ -1,0 +1,417 @@
+{
+  "$schema": "../../schema/products.schema.json",
+  "schema_version": "1.0.0",
+  "products": [
+    {
+      "id": "nintendo-switch",
+      "name": "Nintendo Switch (V1 HAC-001 / 電力加強版 V2)",
+      "aliases": ["Switch", "Switch V1", "Switch V2", "HAC-001"],
+      "vendor": "Nintendo",
+      "category": "soc",
+      "platform": "handheld",
+      "series": "Nintendo Switch",
+      "release_year": 2017,
+      "package_id": "handheld-soc-bga",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "erista-v1",
+          "label": "初代 V1 版 (20nm Tegra X1 Erista)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-tegra-x1-erista", "count": 1, "active_note": "118 mm² (HAC-001，2017–2019)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["ODNX02-A2", "T210"], "stepping": [], "s_spec": [] },
+          "notes": "初代機型使用較大的 20nm Erista 核心。"
+        },
+        {
+          "variant_id": "mariko-v2",
+          "label": "電力加強改版 V2 (16nm Tegra X1+ Mariko)",
+          "status": "revision",
+          "dies": [{ "die_id": "nvidia-tegra-x1-mariko", "count": 1, "active_note": "~100 mm² (HAC-001(-01)，2019 起)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["ODNX10-A1", "T210B01"], "stepping": [], "s_spec": [] },
+          "notes": "2019 年 8 月改版為 16nm Mariko，裸晶縮小約 15% 且與 Switch Lite / OLED 共用。"
+        }
+      ]
+    },
+    {
+      "id": "nintendo-switch-oled-lite",
+      "name": "Nintendo Switch OLED / Switch Lite",
+      "aliases": ["Switch OLED", "Switch Lite", "HEG-001", "HDH-001"],
+      "vendor": "Nintendo",
+      "category": "soc",
+      "platform": "handheld",
+      "series": "Nintendo Switch",
+      "release_year": 2019,
+      "package_id": "handheld-soc-bga",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "mariko",
+          "label": "標準版 (16nm Tegra X1+ Mariko)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-tegra-x1-mariko", "count": 1, "active_note": "~100 mm²" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["ODNX10-A1"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nintendo-switch-2",
+      "name": "Nintendo Switch 2",
+      "aliases": ["Switch 2", "NS2"],
+      "vendor": "Nintendo",
+      "category": "soc",
+      "platform": "handheld",
+      "series": "Nintendo Switch 2",
+      "release_year": 2025,
+      "package_id": "handheld-soc-bga",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "t239",
+          "label": "標準版 (NVIDIA Tegra T239)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-tegra-t239", "count": 1, "active_note": "16.25 × 12.76 mm (207.35 mm²)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GMLX30-R-A1", "GMLX30-A1"], "stepping": [], "s_spec": [] },
+          "notes": "2025 年 6 月上市，三星 8N 製程、面積逾初代 Switch 兩倍。"
+        }
+      ]
+    },
+    {
+      "id": "valve-steam-deck-lcd",
+      "name": "Valve Steam Deck LCD",
+      "aliases": ["Steam Deck", "Steam Deck LCD"],
+      "vendor": "Valve",
+      "category": "apu",
+      "platform": "handheld",
+      "series": "Steam Deck",
+      "release_year": 2022,
+      "package_id": "handheld-soc-bga",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "aerith",
+          "label": "7nm 客製化 APU (Aerith / Van Gogh)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-aerith", "count": 1, "active_note": "13.30 × 12.10 mm (~163 mm²)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Aerith"], "stepping": [], "s_spec": [] },
+          "notes": "與 2025 年 ASUS ROG Xbox Ally 標準版（Ryzen Z2 A）共用同一顆 7nm Van Gogh 裸晶！"
+        }
+      ]
+    },
+    {
+      "id": "valve-steam-deck-oled",
+      "name": "Valve Steam Deck OLED",
+      "aliases": ["Steam Deck OLED"],
+      "vendor": "Valve",
+      "category": "apu",
+      "platform": "handheld",
+      "series": "Steam Deck",
+      "release_year": 2023,
+      "package_id": "handheld-soc-bga",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "sephiroth",
+          "label": "6nm 微縮客製化 APU (Sephiroth)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-sephiroth", "count": 1, "active_note": "~131 mm²（較 LCD 版縮小約 20%）" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Sephiroth"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "asus-rog-ally",
+      "name": "ASUS ROG Ally (RC71L — Z1 Extreme / Z1)",
+      "aliases": ["ROG Ally", "RC71L", "ROG Ally X"],
+      "vendor": "ASUS",
+      "category": "apu",
+      "platform": "handheld",
+      "series": "ROG Ally",
+      "release_year": 2023,
+      "package_id": "amd-fp7-fp8-mobile",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "z1-extreme-phoenix1",
+          "label": "Z1 Extreme 版 (Phoenix 1 — 含 ROG Ally X)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-phoenix", "count": 1, "active_note": "15.91 × 11.11 mm (178 mm²)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Ryzen Z1 Extreme"], "stepping": [], "s_spec": [] },
+          "notes": "主流高配版與 2024 ROG Ally X 皆採 Phoenix 1 裸晶。"
+        },
+        {
+          "variant_id": "z1-phoenix2",
+          "label": "Z1 標準版 (Phoenix 2)",
+          "status": "secondary",
+          "dies": [{ "die_id": "amd-phoenix2", "count": 1, "active_note": "15.01 × 9.06 mm (137 mm²，面積小 23%)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Ryzen Z1"], "stepping": [], "s_spec": [] },
+          "notes": "同款 RC71L 機身下，Z1 非 Extreme 版本使用更小顆的 Phoenix 2 裸晶。"
+        }
+      ]
+    },
+    {
+      "id": "asus-rog-xbox-ally",
+      "name": "ASUS ROG Xbox Ally (Ryzen Z2 A)",
+      "aliases": ["ROG Xbox Ally", "Ryzen Z2 A", "Z2 A"],
+      "vendor": "ASUS",
+      "category": "apu",
+      "platform": "handheld",
+      "series": "ROG Ally (2025)",
+      "release_year": 2025,
+      "package_id": "handheld-soc-bga",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "z2a-aerith",
+          "label": "Ryzen Z2 A (沿用 7nm Aerith / Van Gogh)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-aerith", "count": 1, "active_note": "4C/8T Zen 2 + 8 CU RDNA 2 (13.30 × 12.10 mm)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Ryzen Z2 A"], "stepping": [], "s_spec": [] },
+          "notes": "雖冠上 Ryzen Z2 家族名號，底層實為 Steam Deck LCD 同款 7nm Van Gogh / Aerith 裸晶！"
+        }
+      ]
+    },
+    {
+      "id": "asus-rog-xbox-ally-x",
+      "name": "ASUS ROG Xbox Ally X (Ryzen AI Z2 Extreme)",
+      "aliases": ["ROG Xbox Ally X", "Ryzen AI Z2 Extreme", "Z2 Extreme"],
+      "vendor": "ASUS",
+      "category": "apu",
+      "platform": "handheld",
+      "series": "ROG Ally (2025)",
+      "release_year": 2025,
+      "package_id": "amd-fp7-fp8-mobile",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "z2e-strix-point",
+          "label": "Ryzen AI Z2 Extreme (Strix Point)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-strix-point", "count": 1, "active_note": "3× Zen 5 + 5× Zen 5c + 16 CU RDNA 3.5 (18.71 × 12.06 mm)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Ryzen AI Z2 Extreme"], "stepping": [], "s_spec": [] },
+          "notes": "與 Ryzen AI 9 HX 370、Lenovo Legion Go 2 (Z2E) 及 MSI Claw A8 共用同一顆 Strix Point 裸晶。"
+        }
+      ]
+    },
+    {
+      "id": "lenovo-legion-go",
+      "name": "Lenovo Legion Go (1st Gen)",
+      "aliases": ["Legion Go"],
+      "vendor": "Lenovo",
+      "category": "apu",
+      "platform": "handheld",
+      "series": "Legion Go",
+      "release_year": 2023,
+      "package_id": "amd-fp7-fp8-mobile",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "z1-extreme",
+          "label": "Ryzen Z1 Extreme (Phoenix 1)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-phoenix", "count": 1, "active_note": "15.91 × 11.11 mm" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Ryzen Z1 Extreme"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "lenovo-legion-go-s",
+      "name": "Lenovo Legion Go S (Z2 Go / Z1 Extreme)",
+      "aliases": ["Legion Go S", "Ryzen Z2 Go", "Z2 Go"],
+      "vendor": "Lenovo",
+      "category": "apu",
+      "platform": "handheld",
+      "series": "Legion Go (2025)",
+      "release_year": 2025,
+      "package_id": "amd-fp7-fp8-mobile",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "z2-go-rembrandt",
+          "label": "Ryzen Z2 Go 版 (6nm Rembrandt)",
+          "status": "mixed",
+          "dies": [{ "die_id": "amd-rembrandt", "count": 1, "active_note": "4C/8T Zen 3+ / 12 CU RDNA 2 (16.25 × 12.84 mm, 208.7 mm²)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Ryzen Z2 Go"], "stepping": [], "s_spec": [] },
+          "notes": "入門與 SteamOS 版多採 Ryzen Z2 Go，底層其實是與 Ryzen 6800H 同款的 6nm Rembrandt 較大裸晶。"
+        },
+        {
+          "variant_id": "z1e-phoenix1",
+          "label": "Ryzen Z1 Extreme 版 (4nm Phoenix 1)",
+          "status": "mixed",
+          "dies": [{ "die_id": "amd-phoenix", "count": 1, "active_note": "8C/16T Zen 4 / 12 CU RDNA 3 (15.91 × 11.11 mm, 176.8 mm²)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Ryzen Z1 Extreme"], "stepping": [], "s_spec": [] },
+          "notes": "同款 Legion Go S 高階配置使用較小的 4nm Phoenix 1 裸晶。"
+        }
+      ]
+    },
+    {
+      "id": "lenovo-legion-go-2",
+      "name": "Lenovo Legion Go 2 (Z2 Extreme / Z2)",
+      "aliases": ["Legion Go 2", "Ryzen Z2"],
+      "vendor": "Lenovo",
+      "category": "apu",
+      "platform": "handheld",
+      "series": "Legion Go (2025)",
+      "release_year": 2025,
+      "package_id": "amd-fp7-fp8-mobile",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "z2-extreme-strix",
+          "label": "Ryzen Z2 Extreme 版 (Strix Point)",
+          "status": "mixed",
+          "dies": [{ "die_id": "amd-strix-point", "count": 1, "active_note": "18.71 × 12.06 mm (225.6–232.5 mm²)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Ryzen Z2 Extreme"], "stepping": [], "s_spec": [] },
+          "notes": "旗艦配置使用 Strix Point 裸晶。"
+        },
+        {
+          "variant_id": "z2-hawk-point",
+          "label": "Ryzen Z2 標準版 (Hawk Point / Phoenix 1)",
+          "status": "mixed",
+          "dies": [{ "die_id": "amd-phoenix", "count": 1, "active_note": "15.91 × 11.11 mm (176.8–178 mm²)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Ryzen Z2"], "stepping": [], "s_spec": [] },
+          "notes": "標準版 Ryzen Z2 實為 Hawk Point（與 Z1 Extreme 共用 Phoenix 1 裸晶），面積比 Z2 Extreme 小約 23%。"
+        }
+      ]
+    },
+    {
+      "id": "msi-claw-a1m",
+      "name": "MSI Claw A1M (Core Ultra 135H / 155H)",
+      "aliases": ["Claw A1M", "MSI Claw"],
+      "vendor": "MSI",
+      "category": "cpu",
+      "platform": "handheld",
+      "series": "MSI Claw",
+      "release_year": 2024,
+      "package_id": "intel-foveros-mobile",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "mtl-h",
+          "label": "Meteor Lake-H 4-Tile 模組",
+          "status": "primary",
+          "dies": [
+            { "die_id": "intel-mtl-compute", "count": 1, "active_note": "8.59 × 7.93 mm" },
+            { "die_id": "intel-mtl-soc", "count": 1, "active_note": "10.67 × 9.07 mm" },
+            { "die_id": "intel-mtl-gpu", "count": 1, "active_note": "9.97 × 4.20 mm" },
+            { "die_id": "intel-mtl-ioe", "count": 1, "active_note": "9.20 × 2.98 mm" }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 265.7,
+            "precision": "official",
+            "note": "與 Core Ultra 155H 筆電版共用完全相同 4-Tile Foveros 模組。"
+          },
+          "identifiers": { "chip_marking": ["Core Ultra 7 155H", "Core Ultra 5 135H"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "msi-claw-8-ai-plus",
+      "name": "MSI Claw 8 AI+ / Claw 7 AI+ (Lunar Lake)",
+      "aliases": ["Claw 8 AI+", "Claw 7 AI+"],
+      "vendor": "MSI",
+      "category": "cpu",
+      "platform": "handheld",
+      "series": "MSI Claw",
+      "release_year": 2024,
+      "package_id": "intel-bga2833-lunar-lake",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "lunar-lake",
+          "label": "Lunar Lake Foveros + MoP 模組",
+          "status": "primary",
+          "dies": [
+            { "die_id": "intel-lnl-compute", "count": 1, "active_note": "16.27 × 8.58 mm" },
+            { "die_id": "intel-lnl-pct", "count": 1, "active_note": "11.51 × 3.97 mm" }
+          ],
+          "assembly_dimensions": {
+            "length_mm": 16.77,
+            "width_mm": 13.1,
+            "area_mm2": 219.7,
+            "precision": "measured",
+            "note": "與筆電 Core Ultra 7 258V 共用同一裸晶模組（16.77 × 13.10 mm）與同基板 LPDDR5X。"
+          },
+          "identifiers": { "chip_marking": ["Core Ultra 7 258V"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "msi-claw-a8",
+      "name": "MSI Claw A8 (Ryzen Z2 Extreme)",
+      "aliases": ["Claw A8", "MSI Claw A8"],
+      "vendor": "MSI",
+      "category": "apu",
+      "platform": "handheld",
+      "series": "MSI Claw",
+      "release_year": 2025,
+      "package_id": "amd-fp7-fp8-mobile",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "z2e-strix-point",
+          "label": "Ryzen Z2 Extreme (Strix Point)",
+          "status": "primary",
+          "dies": [{ "die_id": "amd-strix-point", "count": 1, "active_note": "18.71 × 12.06 mm" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["Ryzen Z2 Extreme"], "stepping": [], "s_spec": [] },
+          "notes": "MSI 首款改採 AMD 平台之 Claw 掌機，共用 Strix Point 單體裸晶。"
+        }
+      ]
+    },
+    {
+      "id": "msi-claw-8-ex-ai-plus",
+      "name": "MSI Claw 8 EX AI+ (Panther Lake / Arc G3 Extreme)",
+      "aliases": ["Claw 8 EX AI+", "OneXPlayer 3"],
+      "vendor": "MSI",
+      "category": "cpu",
+      "platform": "handheld",
+      "series": "MSI Claw (2026)",
+      "release_year": 2026,
+      "package_id": "intel-foveros-mobile",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "ptl-12xe3",
+          "label": "Panther Lake 3-Tile 模組 (18A Compute + 12 Xe3 + I/O)",
+          "status": "primary",
+          "dies": [
+            { "die_id": "intel-ptl-compute-16c", "count": 1, "active_note": "14.32 × 8.04 mm (Intel 18A)" },
+            { "die_id": "intel-ptl-gpu-12xe3", "count": 1, "active_note": "12 Xe3 Celestial (TSMC N3E)" },
+            { "die_id": "intel-ptl-io", "count": 1, "active_note": "12.44 × 4.00 mm (TSMC N6)" }
+          ],
+          "assembly_dimensions": {
+            "length_mm": null,
+            "width_mm": null,
+            "area_mm2": 219.6,
+            "precision": "sum_of_dies",
+            "note": "2026 年 Panther Lake 世代掌機，改回獨立記憶體設計（非 Lunar Lake MoP）。"
+          },
+          "identifiers": { "chip_marking": ["Core G3 Extreme"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    }
+  ]
+}

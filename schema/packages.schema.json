@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://silicon-die-db.local/schema/packages.schema.json",
+  "title": "Packages & Desktop IHS Schema",
+  "description": "Defines CPU/GPU package types, substrate dimensions, and Integrated Heat Spreader (IHS) dimensions for desktop CPUs.",
+  "type": "object",
+  "required": ["schema_version", "packages"],
+  "additionalProperties": true,
+  "properties": {
+    "$schema": { "type": "string" },
+    "schema_version": { "type": "string" },
+    "packages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "vendor", "platform", "category", "has_ihs"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$",
+            "description": "Unique slug identifier (e.g., intel-lga1700, amd-am5)."
+          },
+          "name": { "type": "string" },
+          "vendor": { "type": "string" },
+          "platform": {
+            "type": "string",
+            "enum": ["desktop", "mobile", "handheld", "workstation", "universal"]
+          },
+          "category": {
+            "type": "string",
+            "enum": ["cpu", "gpu", "apu", "soc"]
+          },
+          "socket": { "type": ["string", "null"] },
+          "has_ihs": {
+            "type": "boolean",
+            "description": "True for desktop/workstation CPUs with an Integrated Heat Spreader; false for bare-die mobile CPUs and GPUs."
+          },
+          "substrate_mm": {
+            "type": ["object", "null"],
+            "additionalProperties": false,
+            "required": ["length", "width"],
+            "properties": {
+              "length": { "type": "number", "exclusiveMinimum": 0 },
+              "width": { "type": "number", "exclusiveMinimum": 0 }
+            }
+          },
+          "ihs": {
+            "type": ["object", "null"],
+            "additionalProperties": false,
+            "required": ["shape", "outer_length_mm", "outer_width_mm"],
+            "properties": {
+              "shape": {
+                "type": "string",
+                "enum": ["square", "rectangular", "notched_square"]
+              },
+              "outer_length_mm": {
+                "type": "number",
+                "exclusiveMinimum": 0,
+                "description": "Outer bounding length of the metal IHS cap (mm)."
+              },
+              "outer_width_mm": {
+                "type": "number",
+                "exclusiveMinimum": 0,
+                "description": "Outer bounding width of the metal IHS cap (mm)."
+              },
+              "contact_length_mm": {
+                "type": ["number", "null"],
+                "exclusiveMinimum": 0,
+                "description": "Continuous flat top contact surface length (mm), useful for notched IHS like AM5."
+              },
+              "contact_width_mm": {
+                "type": ["number", "null"],
+                "exclusiveMinimum": 0,
+                "description": "Continuous flat top contact surface width (mm)."
+              },
+              "thickness_mm": {
+                "type": ["number", "null"],
+                "exclusiveMinimum": 0
+              },
+              "z_height_from_pcb_mm": { "type": ["string", "null"] },
+              "mounting_pattern_mm": { "type": ["string", "null"] },
+              "notes": { "type": ["string", "null"] }
+            }
+          },
+          "notes": { "type": ["string", "null"] },
+          "sources": {
+            "type": "array",
+            "items": { "type": "string" }
+          }
+        }
+      }
+    }
+  }
+}

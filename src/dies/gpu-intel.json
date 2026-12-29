@@ -1,0 +1,89 @@
+{
+  "$schema": "../../schema/dies.schema.json",
+  "schema_version": "1.0.0",
+  "dies": [
+    {
+      "id": "intel-acm-g10",
+      "vendor": "Intel",
+      "category": "gpu",
+      "codename": "ACM-G10",
+      "stepping": null,
+      "architecture": "Alchemist (Xe-HPG)",
+      "role": "monolithic_gpu",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N6"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 406.0,
+        "measured_area_mm2": null,
+        "length_mm": null,
+        "width_mm": null,
+        "precision": "area_only",
+        "note": "官方標稱面積 406 mm²。"
+      },
+      "release_year": 2022,
+      "notes": "Intel 第一代獨立顯卡旗艦核心，涵蓋 Arc A770、A750、A580 與高階筆電 A770M / A730M。",
+      "sources": [
+        "Intel Arc Alchemist Architecture Specs",
+        "Tom's Hardware (ACM-G10)"
+      ]
+    },
+    {
+      "id": "intel-acm-g11",
+      "vendor": "Intel",
+      "category": "gpu",
+      "codename": "ACM-G11",
+      "stepping": null,
+      "architecture": "Alchemist (Xe-HPG)",
+      "role": "monolithic_gpu",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N6"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 157.0,
+        "measured_area_mm2": null,
+        "length_mm": null,
+        "width_mm": null,
+        "precision": "area_only",
+        "note": "官方標稱面積 157 mm²。"
+      },
+      "release_year": 2022,
+      "notes": "入門 Alchemist 核心，用於桌機 Arc A380 / A310 及筆電 A370M / A350M。",
+      "sources": [
+        "Intel Arc Alchemist Specs (ACM-G11)"
+      ]
+    },
+    {
+      "id": "intel-bmg-g21",
+      "vendor": "Intel",
+      "category": "gpu",
+      "codename": "BMG-G21",
+      "stepping": null,
+      "architecture": "Battlemage (Xe2-HPG)",
+      "role": "monolithic_gpu",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N5"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 272.0,
+        "measured_area_mm2": null,
+        "length_mm": null,
+        "width_mm": null,
+        "precision": "area_only",
+        "note": "官方標稱面積 272 mm²。"
+      },
+      "release_year": 2024,
+      "notes": "Intel 第二代獨立顯卡主力核心，Arc B580 與 B570 共用。",
+      "sources": [
+        "Intel Arc B-Series Architecture Briefing",
+        "Tom's Hardware / VideoCardz (BMG-G21)"
+      ]
+    }
+  ]
+}

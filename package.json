@@ -1,0 +1,13 @@
+{
+  "name": "silicon-die-database",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Structured CPU/GPU bare die & desktop IHS size database with bidirectional die-to-product and multi-die SKU indexing for static web deployment.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "validate": "node scripts/build.mjs --validate-only",
+    "stats": "node scripts/build.mjs --stats",
+    "dev": "node scripts/serve.mjs"
+  }
+}

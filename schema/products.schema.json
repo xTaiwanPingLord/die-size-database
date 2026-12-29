@@ -1,0 +1,138 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://silicon-die-db.local/schema/products.schema.json",
+  "title": "Retail Products & Die Mapping Schema",
+  "description": "Defines retail CPU/GPU SKUs, package/IHS links, and one or more physical die configurations (supporting both multi-chiplet layouts and mixed-die SKUs).",
+  "type": "object",
+  "required": ["schema_version", "products"],
+  "additionalProperties": true,
+  "properties": {
+    "$schema": { "type": "string" },
+    "schema_version": { "type": "string" },
+    "products": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "vendor",
+          "category",
+          "platform",
+          "series",
+          "release_year",
+          "package_id",
+          "die_configs"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$"
+          },
+          "name": { "type": "string" },
+          "aliases": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "vendor": {
+            "type": "string",
+            "enum": ["NVIDIA", "AMD", "Intel", "Apple", "Valve", "Nintendo", "ASUS", "Lenovo", "MSI"]
+          },
+          "category": {
+            "type": "string",
+            "enum": ["gpu", "cpu", "apu", "soc"]
+          },
+          "platform": {
+            "type": "string",
+            "enum": ["desktop", "mobile", "handheld", "tablet", "workstation"]
+          },
+          "series": { "type": "string" },
+          "release_year": {
+            "type": "integer",
+            "minimum": 2015,
+            "maximum": 2030
+          },
+          "package_id": {
+            "type": "string",
+            "description": "Foreign key referencing packages.json (links desktop IHS or mobile/GPU package metadata)."
+          },
+          "package_override": {
+            "type": ["object", "null"],
+            "additionalProperties": false,
+            "properties": {
+              "substrate_length_mm": { "type": ["number", "null"] },
+              "substrate_width_mm": { "type": ["number", "null"] },
+              "notes": { "type": ["string", "null"] }
+            }
+          },
+          "die_configs": {
+            "type": "array",
+            "minItems": 1,
+            "description": "List of possible physical die configurations for this SKU. More than 1 item indicates a mixed-die SKU (同一型號使用不同 Die).",
+            "items": {
+              "type": "object",
+              "required": ["variant_id", "label", "status", "dies"],
+              "additionalProperties": false,
+              "properties": {
+                "variant_id": { "type": "string" },
+                "label": { "type": "string" },
+                "status": {
+                  "type": "string",
+                  "enum": ["primary", "secondary", "mixed", "revision", "regional"]
+                },
+                "dies": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "object",
+                    "required": ["die_id", "count"],
+                    "additionalProperties": false,
+                    "properties": {
+                      "die_id": { "type": "string" },
+                      "count": { "type": "integer", "minimum": 1 },
+                      "active_note": { "type": ["string", "null"] }
+                    }
+                  }
+                },
+                "assembly_dimensions": {
+                  "type": ["object", "null"],
+                  "additionalProperties": false,
+                  "properties": {
+                    "length_mm": { "type": ["number", "null"], "exclusiveMinimum": 0 },
+                    "width_mm": { "type": ["number", "null"], "exclusiveMinimum": 0 },
+                    "area_mm2": { "type": ["number", "null"], "exclusiveMinimum": 0 },
+                    "precision": {
+                      "type": ["string", "null"],
+                      "enum": ["measured", "die_shot", "official", "estimated", "sum_of_dies", null]
+                    },
+                    "note": { "type": ["string", "null"] }
+                  }
+                },
+                "identifiers": {
+                  "type": ["object", "null"],
+                  "additionalProperties": false,
+                  "properties": {
+                    "chip_marking": {
+                      "type": "array",
+                      "items": { "type": "string" }
+                    },
+                    "stepping": {
+                      "type": "array",
+                      "items": { "type": "string" }
+                    },
+                    "s_spec": {
+                      "type": "array",
+                      "items": { "type": "string" }
+                    }
+                  }
+                },
+                "notes": { "type": ["string", "null"] }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

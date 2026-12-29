@@ -1,0 +1,126 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://silicon-die-db.local/schema/dies.schema.json",
+  "title": "Silicon Dies Schema",
+  "description": "Defines individual physical silicon dies, chiplets, or disaggregated tiles with verified dimensions and area metadata.",
+  "type": "object",
+  "required": ["schema_version", "dies"],
+  "additionalProperties": true,
+  "properties": {
+    "$schema": { "type": "string" },
+    "schema_version": { "type": "string" },
+    "dies": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "vendor",
+          "category",
+          "codename",
+          "architecture",
+          "role",
+          "process",
+          "dimensions",
+          "release_year",
+          "sources"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$",
+            "description": "Unique slug identifier (e.g., nvidia-ad102, intel-adl-s-c0, amd-zen5-ccd)."
+          },
+          "vendor": {
+            "type": "string",
+            "enum": ["NVIDIA", "AMD", "Intel", "Apple"]
+          },
+          "category": {
+            "type": "string",
+            "enum": ["gpu", "cpu", "apu", "soc", "chipset"]
+          },
+          "codename": { "type": "string" },
+          "stepping": { "type": ["string", "null"] },
+          "architecture": { "type": "string" },
+          "role": {
+            "type": "string",
+            "enum": [
+              "monolithic_gpu",
+              "gpu_gcd",
+              "gpu_mcd",
+              "gpu_hbm_package",
+              "monolithic_cpu",
+              "monolithic_apu",
+              "monolithic_soc",
+              "cpu_ccd",
+              "cpu_iod",
+              "cpu_compute_tile",
+              "cpu_soc_tile",
+              "cpu_gpu_tile",
+              "cpu_io_tile",
+              "pch_die"
+            ]
+          },
+          "process": {
+            "type": "object",
+            "required": ["foundry", "node"],
+            "additionalProperties": false,
+            "properties": {
+              "foundry": { "type": "string" },
+              "node": { "type": "string" }
+            }
+          },
+          "transistors_billion": {
+            "type": ["number", "null"],
+            "exclusiveMinimum": 0
+          },
+          "dimensions": {
+            "type": "object",
+            "required": ["area_mm2", "length_mm", "width_mm", "precision"],
+            "additionalProperties": false,
+            "properties": {
+              "area_mm2": {
+                "type": ["number", "null"],
+                "exclusiveMinimum": 0,
+                "description": "Official or widely published nominal die area in mm²."
+              },
+              "measured_area_mm2": {
+                "type": ["number", "null"],
+                "exclusiveMinimum": 0,
+                "description": "Measured physical die area (often slightly larger than nominal due to dicing scribe lines)."
+              },
+              "length_mm": {
+                "type": ["number", "null"],
+                "exclusiveMinimum": 0,
+                "description": "Longer side length in mm (length_mm >= width_mm). Null if not physically verified."
+              },
+              "width_mm": {
+                "type": ["number", "null"],
+                "exclusiveMinimum": 0,
+                "description": "Shorter side width in mm. Null if not physically verified."
+              },
+              "precision": {
+                "type": "string",
+                "enum": ["measured", "die_shot", "official", "estimated", "area_only"],
+                "description": "Measurement provenance: measured (physical/microscopy LxW), die_shot (scaled die photo), official (vendor spec LxW), estimated, or area_only (only mm² published)."
+              },
+              "note": { "type": ["string", "null"] }
+            }
+          },
+          "release_year": {
+            "type": "integer",
+            "minimum": 2015,
+            "maximum": 2030
+          },
+          "notes": { "type": ["string", "null"] },
+          "sources": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "string" }
+          }
+        }
+      }
+    }
+  }
+}

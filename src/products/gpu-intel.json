@@ -1,0 +1,167 @@
+{
+  "$schema": "../../schema/products.schema.json",
+  "schema_version": "1.0.0",
+  "products": [
+    {
+      "id": "intel-arc-a770",
+      "name": "Intel Arc A770 (8GB / 16GB)",
+      "aliases": ["Arc A770", "A770"],
+      "vendor": "Intel",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Intel Arc A-Series",
+      "release_year": 2022,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "acm-g10",
+          "label": "標準版 (ACM-G10)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-acm-g10", "count": 1, "active_note": "32 Xe-Core 滿血版" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["DG2-512"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-arc-a750",
+      "name": "Intel Arc A750",
+      "aliases": ["Arc A750", "A750"],
+      "vendor": "Intel",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Intel Arc A-Series",
+      "release_year": 2022,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "acm-g10",
+          "label": "標準版 (ACM-G10)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-acm-g10", "count": 1, "active_note": "28 Xe-Core" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["DG2-512"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-arc-a580",
+      "name": "Intel Arc A580",
+      "aliases": ["Arc A580", "A580"],
+      "vendor": "Intel",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Intel Arc A-Series",
+      "release_year": 2023,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "acm-g10",
+          "label": "標準版 (ACM-G10)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-acm-g10", "count": 1, "active_note": "24 Xe-Core 屏蔽版" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["DG2-512"], "stepping": [], "s_spec": [] },
+          "notes": "雖然定位中入門，但使用與旗艦 A770 相同的 406 mm² 大核心。"
+        }
+      ]
+    },
+    {
+      "id": "intel-arc-a380",
+      "name": "Intel Arc A380",
+      "aliases": ["Arc A380", "A380"],
+      "vendor": "Intel",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Intel Arc A-Series",
+      "release_year": 2022,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "acm-g11",
+          "label": "標準版 (ACM-G11)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-acm-g11", "count": 1, "active_note": "8 Xe-Core" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["DG2-128"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-arc-a310",
+      "name": "Intel Arc A310",
+      "aliases": ["Arc A310", "A310"],
+      "vendor": "Intel",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Intel Arc A-Series",
+      "release_year": 2022,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "acm-g11",
+          "label": "標準版 (ACM-G11)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-acm-g11", "count": 1, "active_note": "6 Xe-Core" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["DG2-128"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-arc-b580",
+      "name": "Intel Arc B580",
+      "aliases": ["Arc B580", "B580"],
+      "vendor": "Intel",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Intel Arc B-Series",
+      "release_year": 2024,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "bmg-g21",
+          "label": "標準版 (BMG-G21)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-bmg-g21", "count": 1, "active_note": "20 Xe2-Core 滿血版" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["BMG-G21"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "intel-arc-b570",
+      "name": "Intel Arc B570",
+      "aliases": ["Arc B570", "B570"],
+      "vendor": "Intel",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Intel Arc B-Series",
+      "release_year": 2025,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "bmg-g21",
+          "label": "標準版 (BMG-G21)",
+          "status": "primary",
+          "dies": [{ "die_id": "intel-bmg-g21", "count": 1, "active_note": "18 Xe2-Core" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["BMG-G21"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    }
+  ]
+}

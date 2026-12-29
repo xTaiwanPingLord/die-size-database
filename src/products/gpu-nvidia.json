@@ -1,0 +1,1919 @@
+{
+  "$schema": "../../schema/products.schema.json",
+  "schema_version": "1.0.0",
+  "products": [
+    {
+      "id": "nvidia-gtx-1080-ti",
+      "name": "GeForce GTX 1080 Ti",
+      "aliases": ["GTX 1080 Ti", "1080Ti"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce GTX 10",
+      "release_year": 2017,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "gp102",
+          "label": "標準版 (GP102)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-gp102", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GP102-350-K1-A1"], "stepping": [], "s_spec": [] },
+          "notes": "與 TITAN X (Pascal) / TITAN Xp 共用 GP102 旗艦核心（24.45 × 19.65 mm）。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-titan-xp",
+      "name": "NVIDIA TITAN Xp / TITAN X (Pascal)",
+      "aliases": ["TITAN Xp", "TITAN X Pascal"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce GTX 10 / TITAN",
+      "release_year": 2016,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "gp102",
+          "label": "標準版 (GP102)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-gp102", "count": 1, "active_note": "TITAN Xp 為滿血 30 SM" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GP102-450-A1", "GP102-400-A1"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-gtx-1080",
+      "name": "GeForce GTX 1080",
+      "aliases": ["GTX 1080", "1080"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce GTX 10",
+      "release_year": 2016,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "gp104",
+          "label": "標準版 (GP104)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-gp104", "count": 1, "active_note": "滿血版 GP104 (20 SM)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GP104-400-A1", "GP104-410-A1"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-gtx-1070-ti",
+      "name": "GeForce GTX 1070 Ti",
+      "aliases": ["GTX 1070 Ti", "1070Ti"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce GTX 10",
+      "release_year": 2017,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "gp104",
+          "label": "標準版 (GP104)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-gp104", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GP104-300-A1"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-gtx-1070",
+      "name": "GeForce GTX 1070",
+      "aliases": ["GTX 1070", "1070"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce GTX 10",
+      "release_year": 2016,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "gp104",
+          "label": "標準版 (GP104)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-gp104", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GP104-200-A1"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-gtx-1060-6gb",
+      "name": "GeForce GTX 1060 6GB",
+      "aliases": ["GTX 1060", "GTX 1060 6GB", "1060 6G", "GTX 1060 GDDR5X"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce GTX 10",
+      "release_year": 2016,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "gp106",
+          "label": "標準版 (GP106)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-gp106", "count": 1, "active_note": "GDDR5 標準版" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GP106-400-A1", "GP106-410-A1"], "stepping": [], "s_spec": [] },
+          "notes": "標準主力出貨版本，細長矩形裸晶 17.70 × 11.54 mm（200 mm²）。"
+        },
+        {
+          "variant_id": "gp104",
+          "label": "降規混用版 (GP104 / GDDR5X)",
+          "status": "secondary",
+          "dies": [{ "die_id": "nvidia-gp104", "count": 1, "active_note": "GP104 屏蔽版，多搭配 GDDR5X 與 1070/1080 PCB" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GP104-150-KA-A1"], "stepping": [], "s_spec": [] },
+          "notes": "2018 年後期部分品牌（Zotac / ASUS / Gigabyte / EVGA 等）以較大的 GP104 核心（19.49 × 16.56 mm，面積大 57%）屏蔽出貨，務必以 GPU-Z 確認。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-gtx-1060-3gb",
+      "name": "GeForce GTX 1060 3GB",
+      "aliases": ["GTX 1060 3GB", "1060 3G"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce GTX 10",
+      "release_year": 2016,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "gp106",
+          "label": "標準版 (GP106)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-gp106", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GP106-300-A1"], "stepping": [], "s_spec": [] },
+          "notes": null
+        },
+        {
+          "variant_id": "gp104",
+          "label": "降規混用版 (GP104)",
+          "status": "secondary",
+          "dies": [{ "die_id": "nvidia-gp104", "count": 1, "active_note": "GP104 大幅屏蔽版" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GP104-140-KA-A1"], "stepping": [], "s_spec": [] },
+          "notes": "亞洲與部分 OEM 批次曾出貨 GP104-140 版本（314 vs 200 mm²）。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-gtx-1050-ti",
+      "name": "GeForce GTX 1050 Ti",
+      "aliases": ["GTX 1050 Ti", "1050Ti"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce GTX 10",
+      "release_year": 2016,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "gp107",
+          "label": "標準版 (GP107)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-gp107", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GP107-400-A1"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-gtx-1050",
+      "name": "GeForce GTX 1050 (2GB / 3GB)",
+      "aliases": ["GTX 1050", "1050"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce GTX 10",
+      "release_year": 2016,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "gp107",
+          "label": "標準版 (GP107)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-gp107", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GP107-300-A1", "GP107-301-A1"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-gt-1030",
+      "name": "GeForce GT 1030 (GDDR5 / DDR4)",
+      "aliases": ["GT 1030", "1030"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce GT 10",
+      "release_year": 2017,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "gp108",
+          "label": "標準版 (GP108)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-gp108", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GP108-300-A1", "GP108-310-A1"], "stepping": [], "s_spec": [] },
+          "notes": "GDDR5 與 DDR4 版本皆使用相同 74 mm² GP108 核心。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-gtx-1080-mobile",
+      "name": "GeForce GTX 1080 / 1070 Mobile",
+      "aliases": ["GTX 1080 Laptop", "GTX 1070 Laptop"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce GTX 10 Mobile",
+      "release_year": 2016,
+      "package_id": "gpu-bga-mobile",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "gp104",
+          "label": "標準版 (GP104)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-gp104", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["N17E-G3", "N17E-G2"], "stepping": [], "s_spec": [] },
+          "notes": "Pascal 世代筆電版與桌機版 1080/1070 使用完全相同 GP104 核心。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-gtx-1060-mobile",
+      "name": "GeForce GTX 1060 Mobile",
+      "aliases": ["GTX 1060 Laptop"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce GTX 10 Mobile",
+      "release_year": 2016,
+      "package_id": "gpu-bga-mobile",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "gp106",
+          "label": "標準版 (GP106)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-gp106", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["N17E-G1"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-mx150-mx250",
+      "name": "GeForce MX150 / MX250 / MX330",
+      "aliases": ["MX150", "MX230", "MX250", "MX330"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce MX",
+      "release_year": 2017,
+      "package_id": "gpu-bga-mobile",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "gp108",
+          "label": "標準版 (GP108)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-gp108", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["N17S-G1", "N17S-G2", "N17S-G3"], "stepping": [], "s_spec": [] },
+          "notes": "與桌機 GT 1030 共用同一顆 74 mm² GP108 核心。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-2080-ti",
+      "name": "GeForce RTX 2080 Ti",
+      "aliases": ["RTX 2080 Ti", "2080Ti", "TITAN RTX"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 20",
+      "release_year": 2018,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "tu102",
+          "label": "標準版 (TU102)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-tu102", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["TU102-300-K1-A1", "TU102-300A-K1-A1"], "stepping": [], "s_spec": [] },
+          "notes": "Turing 巨型核心（30.92 × 24.72 mm），與 TITAN RTX 共用。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-2080-super",
+      "name": "GeForce RTX 2080 SUPER",
+      "aliases": ["RTX 2080 Super", "2080S"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 20",
+      "release_year": 2019,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "tu104",
+          "label": "標準版 (TU104)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-tu104", "count": 1, "active_note": "滿血版 TU104 (48 SM)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["TU104-450-A1"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-2080",
+      "name": "GeForce RTX 2080",
+      "aliases": ["RTX 2080", "2080"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 20",
+      "release_year": 2018,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "tu104",
+          "label": "標準版 (TU104)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-tu104", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["TU104-400-A1", "TU104-400A-A1"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-2070-super",
+      "name": "GeForce RTX 2070 SUPER",
+      "aliases": ["RTX 2070 Super", "2070S"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 20",
+      "release_year": 2019,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "tu104",
+          "label": "標準版 (TU104)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-tu104", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["TU104-410-A1"], "stepping": [], "s_spec": [] },
+          "notes": "相較標準 RTX 2070（TU106），2070 SUPER 改用高一階的 TU104 核心（24.50 × 22.69 mm）。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-2070",
+      "name": "GeForce RTX 2070",
+      "aliases": ["RTX 2070", "2070"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 20",
+      "release_year": 2018,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "tu106",
+          "label": "標準版 (TU106)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-tu106", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["TU106-400-A1", "TU106-400A-A1"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-2060-super",
+      "name": "GeForce RTX 2060 SUPER",
+      "aliases": ["RTX 2060 Super", "2060S"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 20",
+      "release_year": 2019,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "tu106",
+          "label": "標準版 (TU106)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-tu106", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["TU106-410-A1"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-2060-12gb",
+      "name": "GeForce RTX 2060 12GB",
+      "aliases": ["RTX 2060 12GB", "2060 12G"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 20",
+      "release_year": 2021,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "tu106",
+          "label": "標準版 (TU106)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-tu106", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["TU106-300-KA-A1"], "stepping": [], "s_spec": [] },
+          "notes": "2021 年底復刻版，全數使用 TU106（不混用 TU104）。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-2060-6gb",
+      "name": "GeForce RTX 2060 6GB",
+      "aliases": ["RTX 2060", "2060", "RTX 2060 KO"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 20",
+      "release_year": 2019,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "tu106",
+          "label": "標準版 (TU106)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-tu106", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["TU106-200-KA-A1", "TU106-200A-KA-A1"], "stepping": [], "s_spec": [] },
+          "notes": "標準主力出貨版本，實測 24.38 × 18.59 mm（445 mm²）。"
+        },
+        {
+          "variant_id": "tu104",
+          "label": "降規混用版 (TU104 / EVGA KO)",
+          "status": "secondary",
+          "dies": [{ "die_id": "nvidia-tu104", "count": 1, "active_note": "TU104 屏蔽版，Blender 渲染算力高出標準版" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["TU104-150-KC-A1"], "stepping": [], "s_spec": [] },
+          "notes": "知名於 EVGA RTX 2060 KO / KO Ultra 及部分 Gainward / Galax / Palit 批次，裸晶改為較大的 24.50 × 22.69 mm（545 mm²）。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-gtx-1660-ti",
+      "name": "GeForce GTX 1660 Ti",
+      "aliases": ["GTX 1660 Ti", "1660Ti"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce GTX 16",
+      "release_year": 2019,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "tu116",
+          "label": "標準版 (TU116)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-tu116", "count": 1, "active_note": "滿血版 TU116 (24 SM)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["TU116-400-A1"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-gtx-1660-super",
+      "name": "GeForce GTX 1660 SUPER / GTX 1660",
+      "aliases": ["GTX 1660 Super", "1660S", "GTX 1660", "1660"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce GTX 16",
+      "release_year": 2019,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "tu116",
+          "label": "標準版 (TU116)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-tu116", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["TU116-300-A1"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-gtx-1650-super",
+      "name": "GeForce GTX 1650 SUPER",
+      "aliases": ["GTX 1650 Super", "1650S"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce GTX 16",
+      "release_year": 2019,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "tu116",
+          "label": "標準版 (TU116)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-tu116", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["TU116-250-KA-A1"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-gtx-1650",
+      "name": "GeForce GTX 1650",
+      "aliases": ["GTX 1650", "1650", "GTX 1650 GDDR6", "GTX 1650 Ultra"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce GTX 16",
+      "release_year": 2019,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "tu117",
+          "label": "原生版 (TU117 — GDDR5 / GDDR6)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-tu117", "count": 1, "active_note": "原生核心 (200 mm²)，Volta NVENC" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["TU117-300-A1"], "stepping": [], "s_spec": [] },
+          "notes": "標準主力版本，面積 200 mm²。"
+        },
+        {
+          "variant_id": "tu116",
+          "label": "混用降規版 (TU116 — GDDR6)",
+          "status": "secondary",
+          "dies": [{ "die_id": "nvidia-tu116", "count": 1, "active_note": "284 mm² (+42%)，升級為 Turing NVENC" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["TU116-150-KA-A1"], "stepping": [], "s_spec": [] },
+          "notes": "2020 年起部分 GDDR6 版本改以細長型 TU116（22.46 × 12.85 mm）屏蔽出貨。"
+        },
+        {
+          "variant_id": "tu106",
+          "label": "三核心大混用版 (TU106 — GDDR6)",
+          "status": "secondary",
+          "dies": [{ "die_id": "nvidia-tu106", "count": 1, "active_note": "445 mm² (+122.5%)，RTX 2070 同源巨芯大幅屏蔽" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["TU106-125-A1"], "stepping": [], "s_spec": [] },
+          "notes": "極為罕見的「單一型號三種核心」案例！如 GALAX GTX 1650 Ultra / Zotac / Inno3D 等批次使用高達 24.38 × 18.59 mm 的 TU106 裸晶（面積為 TU117 的 2.2 倍），務必先以 GPU-Z 檢查。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-gtx-1630",
+      "name": "GeForce GTX 1630",
+      "aliases": ["GTX 1630", "1630"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce GTX 16",
+      "release_year": 2022,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "tu117",
+          "label": "標準版 (TU117)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-tu117", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["TU117-150-KA-A1"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-2080-mobile",
+      "name": "GeForce RTX 2080 / 2070 SUPER Mobile",
+      "aliases": ["RTX 2080 Laptop", "RTX 2080 Super Laptop", "RTX 2070 Super Laptop"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce RTX 20 Mobile",
+      "release_year": 2019,
+      "package_id": "gpu-bga-mobile",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "tu104",
+          "label": "標準版 (TU104)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-tu104", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["N18E-G3", "N18E-G3R", "N18E-G2R"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-2060-mobile",
+      "name": "GeForce RTX 2070 / 2060 Mobile",
+      "aliases": ["RTX 2070 Laptop", "RTX 2060 Laptop"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce RTX 20 Mobile",
+      "release_year": 2019,
+      "package_id": "gpu-bga-mobile",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "tu106",
+          "label": "標準版 (TU106)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-tu106", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["N18E-G2", "N18E-G1"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-gtx-1650-mobile",
+      "name": "GeForce GTX 1650 / 1650 Ti Mobile & MX450 / MX550",
+      "aliases": ["GTX 1650 Laptop", "GTX 1650 Ti Laptop", "MX450", "MX550"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce GTX 16 Mobile / MX",
+      "release_year": 2019,
+      "package_id": "gpu-bga-mobile",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "tu117",
+          "label": "標準版 (TU117)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-tu117", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["N18P-G61", "N18P-G62", "N18S-G5"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-3090-ti",
+      "name": "GeForce RTX 3090 Ti",
+      "aliases": ["RTX 3090 Ti", "3090Ti"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 30",
+      "release_year": 2022,
+      "package_id": "gpu-bga-desktop",
+      "package_override": {
+        "substrate_length_mm": 51.0,
+        "substrate_width_mm": 51.0,
+        "notes": "GA102 採用 51 × 51 mm BGA 封裝基板。"
+      },
+      "die_configs": [
+        {
+          "variant_id": "ga102",
+          "label": "標準版 (GA102)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-ga102", "count": 1, "active_note": "完整版 84 SM" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GA102-350"], "stepping": [], "s_spec": [] },
+          "notes": "GA102 滿血核心版本。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-3090",
+      "name": "GeForce RTX 3090",
+      "aliases": ["RTX 3090", "3090"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 30",
+      "release_year": 2020,
+      "package_id": "gpu-bga-desktop",
+      "package_override": {
+        "substrate_length_mm": 51.0,
+        "substrate_width_mm": 51.0,
+        "notes": "GA102 採用 51 × 51 mm BGA 封裝基板。"
+      },
+      "die_configs": [
+        {
+          "variant_id": "ga102",
+          "label": "標準版 (GA102)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-ga102", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GA102-300"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-3080-ti",
+      "name": "GeForce RTX 3080 Ti",
+      "aliases": ["RTX 3080 Ti", "3080Ti"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 30",
+      "release_year": 2021,
+      "package_id": "gpu-bga-desktop",
+      "package_override": {
+        "substrate_length_mm": 51.0,
+        "substrate_width_mm": 51.0,
+        "notes": null
+      },
+      "die_configs": [
+        {
+          "variant_id": "ga102",
+          "label": "標準版 (GA102)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-ga102", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GA102-225"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-3080",
+      "name": "GeForce RTX 3080 (10GB / 12GB)",
+      "aliases": ["RTX 3080", "RTX 3080 10GB", "RTX 3080 12GB", "3080"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 30",
+      "release_year": 2020,
+      "package_id": "gpu-bga-desktop",
+      "package_override": {
+        "substrate_length_mm": 51.0,
+        "substrate_width_mm": 51.0,
+        "notes": null
+      },
+      "die_configs": [
+        {
+          "variant_id": "ga102",
+          "label": "標準版 (GA102)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-ga102", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GA102-200", "GA102-202", "GA102-220"], "stepping": [], "s_spec": [] },
+          "notes": "10GB 與 2022 年推出的 12GB 版皆採用 GA102 核心。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-3070-ti",
+      "name": "GeForce RTX 3070 Ti",
+      "aliases": ["RTX 3070 Ti", "3070Ti"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 30",
+      "release_year": 2021,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "ga104",
+          "label": "標準版 (GA104)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-ga104", "count": 1, "active_note": "滿血版 GA104 (48 SM)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GA104-400"], "stepping": [], "s_spec": [] },
+          "notes": "首發主力版本，裸晶約 20.20 × 20.11 mm（392.5 mm²）。"
+        },
+        {
+          "variant_id": "ga102",
+          "label": "降規混用版 (GA102)",
+          "status": "secondary",
+          "dies": [{ "die_id": "nvidia-ga102", "count": 1, "active_note": "GA102 大幅屏蔽版" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GA102-150"], "stepping": [], "s_spec": [] },
+          "notes": "後期部分品牌卡（如部分改版批次）採用旗艦 GA102 庫存核心屏蔽出貨，裸晶面積達 628.4 mm²，遠大於標準 GA104 版本，拆裝散熱器或裁切導熱材料前務必先以 GPU-Z 確認。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-3070",
+      "name": "GeForce RTX 3070",
+      "aliases": ["RTX 3070", "3070"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 30",
+      "release_year": 2020,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "ga104",
+          "label": "標準版 (GA104)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-ga104", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GA104-300", "GA104-302"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-3060-ti",
+      "name": "GeForce RTX 3060 Ti",
+      "aliases": ["RTX 3060 Ti", "3060Ti", "RTX 3060 Ti GDDR6X"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 30",
+      "release_year": 2020,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "ga104",
+          "label": "標準版 (GA104)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-ga104", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GA104-200", "GA104-202"], "stepping": [], "s_spec": [] },
+          "notes": "標準 GDDR6 與多數 GDDR6X 版本皆採用 GA104 核心。"
+        },
+        {
+          "variant_id": "ga103",
+          "label": "降規混用版 (GA103)",
+          "status": "secondary",
+          "dies": [{ "die_id": "nvidia-ga103", "count": 1, "active_note": "GA103 屏蔽版" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GA103-200"], "stepping": [], "s_spec": [] },
+          "notes": "後期少數批次混用較大的 GA103 核心（496 mm² vs 392.5 mm²），可透過 GPU-Z 檢視 GPU 代號辨識。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-3060-12gb",
+      "name": "GeForce RTX 3060 12GB",
+      "aliases": ["RTX 3060", "RTX 3060 12GB", "3060"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 30",
+      "release_year": 2021,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "ga106",
+          "label": "標準版 (GA106)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-ga106", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GA106-300", "GA106-302"], "stepping": [], "s_spec": [] },
+          "notes": "標準主力出貨版本，實測約 19.82 × 14.48 mm（276 mm²）。"
+        },
+        {
+          "variant_id": "ga104",
+          "label": "降規混用版 (GA104)",
+          "status": "secondary",
+          "dies": [{ "die_id": "nvidia-ga104", "count": 1, "active_note": "GA104 屏蔽版" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GA104-150"], "stepping": [], "s_spec": [] },
+          "notes": "中後期部分區域及品牌卡以較大的 GA104 核心降規出貨（20.20 × 20.11 mm，面積比 GA106 大約 42%），效能維持與標準版一致。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-3060-8gb",
+      "name": "GeForce RTX 3060 8GB",
+      "aliases": ["RTX 3060 8GB"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 30",
+      "release_year": 2022,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "ga106",
+          "label": "標準版 (GA106)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-ga106", "count": 1, "active_note": "128-bit 精簡介面" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GA106-302"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-3050-8gb",
+      "name": "GeForce RTX 3050 8GB",
+      "aliases": ["RTX 3050", "RTX 3050 8GB", "3050"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 30",
+      "release_year": 2022,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "ga106",
+          "label": "初期標準版 (GA106)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-ga106", "count": 1, "active_note": "GA106 屏蔽版，TDP 130W" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GA106-150"], "stepping": [], "s_spec": [] },
+          "notes": "2022 年初首發採用較大的 GA106 屏蔽核心（19.82 × 14.48 mm），TDP 130W。"
+        },
+        {
+          "variant_id": "ga107",
+          "label": "後期改版 (GA107)",
+          "status": "revision",
+          "dies": [{ "die_id": "nvidia-ga107", "count": 1, "active_note": "原生 GA107，TDP 降至 115W" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GA107-150"], "stepping": [], "s_spec": [] },
+          "notes": "後期全面轉用原生較小的 GA107 核心（14.67 × 13.97 mm），規格與效能相同但 TDP 下降至 115W。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-3050-6gb",
+      "name": "GeForce RTX 3050 6GB",
+      "aliases": ["RTX 3050 6GB"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 30",
+      "release_year": 2024,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "ga107",
+          "label": "標準版 (GA107)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-ga107", "count": 1, "active_note": "96-bit 70W 免插電規格" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GA107-325"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-3080-ti-laptop",
+      "name": "GeForce RTX 3080 Ti Laptop GPU",
+      "aliases": ["RTX 3080 Ti Laptop", "3080 Ti Mobile"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce RTX 30 Laptop",
+      "release_year": 2022,
+      "package_id": "gpu-bga-mobile",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "ga103",
+          "label": "標準版 (GA103)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-ga103", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GA103M"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-3080-laptop",
+      "name": "GeForce RTX 3080 Laptop GPU",
+      "aliases": ["RTX 3080 Laptop", "3080 Mobile"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce RTX 30 Laptop",
+      "release_year": 2021,
+      "package_id": "gpu-bga-mobile",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "ga104",
+          "label": "標準版 (GA104)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-ga104", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GA104M"], "stepping": [], "s_spec": [] },
+          "notes": "注意：筆電版 RTX 3080 使用的是 GA104，並非桌機版的 GA102。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-3070-ti-laptop",
+      "name": "GeForce RTX 3070 Ti Laptop GPU",
+      "aliases": ["RTX 3070 Ti Laptop", "3070 Ti Mobile"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce RTX 30 Laptop",
+      "release_year": 2022,
+      "package_id": "gpu-bga-mobile",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "ga104",
+          "label": "標準版 (GA104)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-ga104", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GA104M"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-3070-laptop",
+      "name": "GeForce RTX 3070 Laptop GPU",
+      "aliases": ["RTX 3070 Laptop", "3070 Mobile"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce RTX 30 Laptop",
+      "release_year": 2021,
+      "package_id": "gpu-bga-mobile",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "ga104",
+          "label": "標準版 (GA104)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-ga104", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GA104M"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-3060-laptop",
+      "name": "GeForce RTX 3060 Laptop GPU",
+      "aliases": ["RTX 3060 Laptop", "3060 Mobile"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce RTX 30 Laptop",
+      "release_year": 2021,
+      "package_id": "gpu-bga-mobile",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "ga106",
+          "label": "標準版 (GA106)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-ga106", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GA106M"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-3050-ti-laptop",
+      "name": "GeForce RTX 3050 Ti Laptop GPU",
+      "aliases": ["RTX 3050 Ti Laptop"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce RTX 30 Laptop",
+      "release_year": 2021,
+      "package_id": "gpu-bga-mobile",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "ga107",
+          "label": "標準版 (GA107)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-ga107", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GA107M"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-3050-laptop",
+      "name": "GeForce RTX 3050 Laptop GPU",
+      "aliases": ["RTX 3050 Laptop"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce RTX 30 Laptop",
+      "release_year": 2021,
+      "package_id": "gpu-bga-mobile",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "ga107",
+          "label": "標準版 (GA107)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-ga107", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GA107M"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-4090",
+      "name": "GeForce RTX 4090",
+      "aliases": ["RTX 4090", "4090"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 40",
+      "release_year": 2022,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "ad102",
+          "label": "標準版 (AD102)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-ad102", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["AD102-300", "AD102-301"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-4090d",
+      "name": "GeForce RTX 4090D",
+      "aliases": ["RTX 4090D", "4090D"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 40",
+      "release_year": 2023,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "ad102",
+          "label": "區域合規版 (AD102)",
+          "status": "regional",
+          "dies": [{ "die_id": "nvidia-ad102", "count": 1, "active_note": "區域算力合規屏蔽版" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["AD102-250"], "stepping": [], "s_spec": [] },
+          "notes": "實體裸晶尺寸與標準 RTX 4090 完全一致。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-4080-super",
+      "name": "GeForce RTX 4080 SUPER",
+      "aliases": ["RTX 4080 Super", "4080S"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 40",
+      "release_year": 2024,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "ad103",
+          "label": "標準版 (AD103)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-ad103", "count": 1, "active_note": "滿血版 AD103 (80 SM)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["AD103-400"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-4080",
+      "name": "GeForce RTX 4080",
+      "aliases": ["RTX 4080", "4080"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 40",
+      "release_year": 2022,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "ad103",
+          "label": "標準版 (AD103)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-ad103", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["AD103-300", "AD103-301"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-4070-ti-super",
+      "name": "GeForce RTX 4070 Ti SUPER",
+      "aliases": ["RTX 4070 Ti Super", "4070TiS"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 40",
+      "release_year": 2024,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "ad103",
+          "label": "標準版 (AD103)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-ad103", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["AD103-275"], "stepping": [], "s_spec": [] },
+          "notes": "標準主力出貨版本，面積 378.6 mm²。"
+        },
+        {
+          "variant_id": "ad102",
+          "label": "降規混用版 (AD102)",
+          "status": "secondary",
+          "dies": [{ "die_id": "nvidia-ad102", "count": 1, "active_note": "AD102 旗艦核心屏蔽版" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["AD102-225"], "stepping": [], "s_spec": [] },
+          "notes": "部分品牌型號採用 RTX 4090 同源之旗艦 AD102 屏蔽核心出貨，裸晶尺寸暴增至 26.36 × 23.37 mm（608.5 mm²，比 AD103 大 60%），務必以 GPU-Z 確認核心代號。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-4070-ti",
+      "name": "GeForce RTX 4070 Ti",
+      "aliases": ["RTX 4070 Ti", "4070Ti"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 40",
+      "release_year": 2023,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "ad104",
+          "label": "標準版 (AD104)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-ad104", "count": 1, "active_note": "滿血版 AD104 (60 SM)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["AD104-400"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-4070-super",
+      "name": "GeForce RTX 4070 SUPER",
+      "aliases": ["RTX 4070 Super", "4070S"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 40",
+      "release_year": 2024,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "ad104",
+          "label": "標準版 (AD104)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-ad104", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["AD104-350"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-4070",
+      "name": "GeForce RTX 4070",
+      "aliases": ["RTX 4070", "4070", "RTX 4070 GDDR6"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 40",
+      "release_year": 2023,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "ad104",
+          "label": "標準版 (AD104)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-ad104", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["AD104-250", "AD104-251"], "stepping": [], "s_spec": [] },
+          "notes": "標準主力版本，面積 294.5 mm²。"
+        },
+        {
+          "variant_id": "ad103",
+          "label": "降規混用版 (AD103)",
+          "status": "secondary",
+          "dies": [{ "die_id": "nvidia-ad103", "count": 1, "active_note": "AD103 屏蔽版" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["AD103-175"], "stepping": [], "s_spec": [] },
+          "notes": "後期特定批次使用 AD103 核心降規（378.6 mm² vs 294.5 mm²），可透過 GPU-Z 辨識。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-4060-ti-16gb",
+      "name": "GeForce RTX 4060 Ti 16GB",
+      "aliases": ["RTX 4060 Ti 16GB", "4060Ti 16G"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 40",
+      "release_year": 2023,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "ad106",
+          "label": "標準版 (AD106)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-ad106", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["AD106-351"], "stepping": [], "s_spec": [] },
+          "notes": "標準主力出貨版本，面積約 188 mm²。"
+        },
+        {
+          "variant_id": "ad104",
+          "label": "降規混用版 (AD104)",
+          "status": "secondary",
+          "dies": [{ "die_id": "nvidia-ad104", "count": 1, "active_note": "AD104 屏蔽版" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["AD104-150"], "stepping": [], "s_spec": [] },
+          "notes": "少數生產批次混用 AD104 核心屏蔽出貨（294.5 mm² vs 188 mm²）。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-4060-ti-8gb",
+      "name": "GeForce RTX 4060 Ti 8GB",
+      "aliases": ["RTX 4060 Ti 8GB", "RTX 4060 Ti", "4060Ti"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 40",
+      "release_year": 2023,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "ad106",
+          "label": "標準版 (AD106)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-ad106", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["AD106-350"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-4060",
+      "name": "GeForce RTX 4060",
+      "aliases": ["RTX 4060", "4060"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 40",
+      "release_year": 2023,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "ad107",
+          "label": "標準版 (AD107)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-ad107", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["AD107-400"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-4090-laptop",
+      "name": "GeForce RTX 4090 Laptop GPU",
+      "aliases": ["RTX 4090 Laptop", "4090 Mobile"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce RTX 40 Laptop",
+      "release_year": 2023,
+      "package_id": "gpu-bga-mobile",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "ad103",
+          "label": "標準版 (AD103)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-ad103", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["AD103M"], "stepping": [], "s_spec": [] },
+          "notes": "筆電旗艦 RTX 4090 Laptop 採用的是與桌機 RTX 4080 同級的 AD103 核心。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-4080-laptop",
+      "name": "GeForce RTX 4080 Laptop GPU",
+      "aliases": ["RTX 4080 Laptop", "4080 Mobile"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce RTX 40 Laptop",
+      "release_year": 2023,
+      "package_id": "gpu-bga-mobile",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "ad104",
+          "label": "標準版 (AD104)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-ad104", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["AD104M"], "stepping": [], "s_spec": [] },
+          "notes": "與桌機 RTX 4070 系列共用 AD104 核心。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-4070-laptop",
+      "name": "GeForce RTX 4070 Laptop GPU",
+      "aliases": ["RTX 4070 Laptop", "4070 Mobile"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce RTX 40 Laptop",
+      "release_year": 2023,
+      "package_id": "gpu-bga-mobile",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "ad106",
+          "label": "標準版 (AD106)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-ad106", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["AD106M"], "stepping": [], "s_spec": [] },
+          "notes": "與桌機 RTX 4060 Ti 共用 AD106 核心。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-4060-laptop",
+      "name": "GeForce RTX 4060 Laptop GPU",
+      "aliases": ["RTX 4060 Laptop", "4060 Mobile"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce RTX 40 Laptop",
+      "release_year": 2023,
+      "package_id": "gpu-bga-mobile",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "ad107",
+          "label": "標準版 (AD107)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-ad107", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["AD107M"], "stepping": [], "s_spec": [] },
+          "notes": "與桌機 RTX 4060 共用相同 AD107 核心。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-4050-laptop",
+      "name": "GeForce RTX 4050 Laptop GPU",
+      "aliases": ["RTX 4050 Laptop", "4050 Mobile"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce RTX 40 Laptop",
+      "release_year": 2023,
+      "package_id": "gpu-bga-mobile",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "ad107",
+          "label": "標準版 (AD107)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-ad107", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["AD107M"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-5090",
+      "name": "GeForce RTX 5090",
+      "aliases": ["RTX 5090", "5090"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 50",
+      "release_year": 2025,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "gb202",
+          "label": "標準版 (GB202)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-gb202", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GB202-300"], "stepping": [], "s_spec": [] },
+          "notes": "單體巨型核心（31.60 × 24.10 mm），面積達 750 mm²。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-5090d",
+      "name": "GeForce RTX 5090D / 5090D v2",
+      "aliases": ["RTX 5090D", "5090D", "RTX 5090D v2"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 50",
+      "release_year": 2025,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "gb202",
+          "label": "區域合規版 (GB202)",
+          "status": "regional",
+          "dies": [{ "die_id": "nvidia-gb202", "count": 1, "active_note": "5090D (GB202-250) 與 24GB 5090D v2 (GB202-240) 皆用同顆裸晶" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GB202-250", "GB202-240"], "stepping": [], "s_spec": [] },
+          "notes": "實體裸晶尺寸與標準 RTX 5090 完全一致（31.60 × 24.10 mm）。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-5080",
+      "name": "GeForce RTX 5080",
+      "aliases": ["RTX 5080", "5080"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 50",
+      "release_year": 2025,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "gb203",
+          "label": "標準版 (GB203)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-gb203", "count": 1, "active_note": "滿血版 GB203 (84 SM)" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GB203-400"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-5070-ti",
+      "name": "GeForce RTX 5070 Ti",
+      "aliases": ["RTX 5070 Ti", "5070Ti"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 50",
+      "release_year": 2025,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "gb203",
+          "label": "標準版 (GB203)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-gb203", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GB203-300"], "stepping": [], "s_spec": [] },
+          "notes": "與 RTX 5080 共用相同 GB203 核心。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-5070",
+      "name": "GeForce RTX 5070",
+      "aliases": ["RTX 5070", "5070"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 50",
+      "release_year": 2025,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "gb205",
+          "label": "標準版 (GB205)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-gb205", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GB205-300"], "stepping": [], "s_spec": [] },
+          "notes": "標準主力版本，面積 263 mm²。"
+        },
+        {
+          "variant_id": "gb203",
+          "label": "降規混用版 (GB203)",
+          "status": "secondary",
+          "dies": [{ "die_id": "nvidia-gb203", "count": 1, "active_note": "2026 年傳出以 GB203 屏蔽版備援出貨" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
+          "notes": "2026 年 9 月起傳出部分批次以高一階 GB203 核心屏蔽至 6,144 CUDA / 192-bit 規格（面積 378 vs 263 mm²），建議拆裝前先以 GPU-Z 檢查。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-5060-ti",
+      "name": "GeForce RTX 5060 Ti (8GB / 16GB)",
+      "aliases": ["RTX 5060 Ti", "5060Ti"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 50",
+      "release_year": 2025,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "gb206",
+          "label": "標準版 (GB206)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-gb206", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GB206-300"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-5060",
+      "name": "GeForce RTX 5060",
+      "aliases": ["RTX 5060", "5060"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 50",
+      "release_year": 2025,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "gb206",
+          "label": "標準版 (GB206)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-gb206", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GB206-250-A1"], "stepping": [], "s_spec": [] },
+          "notes": "標準主力版本，面積 181 mm²。"
+        },
+        {
+          "variant_id": "gb205",
+          "label": "降規混用版 (GB205)",
+          "status": "secondary",
+          "dies": [{ "die_id": "nvidia-gb205", "count": 1, "active_note": "GB205 屏蔽版（面積大 45%）" }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GB205-200-KB-A1"], "stepping": [], "s_spec": [] },
+          "notes": "2026 年確認出貨於 MSI V1 系列（VENTUS 2X V1 / GAMING V1）、ASUS DUAL、Yeston 與 Maxsun 等型號，使用較大的 GB205 核心（263 vs 181 mm²），部分並沿用 5070 PCB 與 16-pin 供電。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-5050",
+      "name": "GeForce RTX 5050",
+      "aliases": ["RTX 5050", "5050"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 50",
+      "release_year": 2025,
+      "package_id": "gpu-bga-desktop",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "gb207",
+          "label": "標準版 (GB207)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-gb207", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GB207-300"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-5090-laptop",
+      "name": "GeForce RTX 5090 Laptop GPU",
+      "aliases": ["RTX 5090 Laptop", "5090 Mobile"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce RTX 50 Laptop",
+      "release_year": 2025,
+      "package_id": "gpu-bga-mobile",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "gb203",
+          "label": "標準版 (GB203)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-gb203", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GB203-400"], "stepping": [], "s_spec": [] },
+          "notes": "與桌機 RTX 5080 / 5070 Ti 共用 GB203 核心（非桌機版 GB202）。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-5080-laptop",
+      "name": "GeForce RTX 5080 Laptop GPU",
+      "aliases": ["RTX 5080 Laptop", "5080 Mobile"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce RTX 50 Laptop",
+      "release_year": 2025,
+      "package_id": "gpu-bga-mobile",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "gb203",
+          "label": "標準版 (GB203)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-gb203", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GB203-250"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-5070-ti-laptop",
+      "name": "GeForce RTX 5070 Ti Laptop GPU",
+      "aliases": ["RTX 5070 Ti Laptop", "5070 Ti Mobile"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce RTX 50 Laptop",
+      "release_year": 2025,
+      "package_id": "gpu-bga-mobile",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "gb205",
+          "label": "標準版 (GB205)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-gb205", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GB205-200"], "stepping": [], "s_spec": [] },
+          "notes": "與桌機 RTX 5070 共用 GB205 核心。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-5070-laptop",
+      "name": "GeForce RTX 5070 Laptop GPU",
+      "aliases": ["RTX 5070 Laptop", "5070 Mobile"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce RTX 50 Laptop",
+      "release_year": 2025,
+      "package_id": "gpu-bga-mobile",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "gb206",
+          "label": "標準版 (GB206)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-gb206", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GB206-300"], "stepping": [], "s_spec": [] },
+          "notes": "與桌機 RTX 5060 Ti / 5060 共用 GB206 核心。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-5060-laptop",
+      "name": "GeForce RTX 5060 Laptop GPU",
+      "aliases": ["RTX 5060 Laptop", "5060 Mobile"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce RTX 50 Laptop",
+      "release_year": 2025,
+      "package_id": "gpu-bga-mobile",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "gb206",
+          "label": "標準版 (GB206)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-gb206", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GB206-200"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-5050-laptop",
+      "name": "GeForce RTX 5050 Laptop GPU",
+      "aliases": ["RTX 5050 Laptop", "5050 Mobile"],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce RTX 50 Laptop",
+      "release_year": 2025,
+      "package_id": "gpu-bga-mobile",
+      "package_override": null,
+      "die_configs": [
+        {
+          "variant_id": "gb207",
+          "label": "標準版 (GB207)",
+          "status": "primary",
+          "dies": [{ "die_id": "nvidia-gb207", "count": 1, "active_note": null }],
+          "assembly_dimensions": null,
+          "identifiers": { "chip_marking": ["GB207-300"], "stepping": [], "s_spec": [] },
+          "notes": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,560 @@
+{
+  "$schema": "../../schema/dies.schema.json",
+  "schema_version": "1.0.0",
+  "dies": [
+    {
+      "id": "amd-polaris10",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "Polaris 10 (Ellesmere)",
+      "stepping": null,
+      "architecture": "GCN 4.0 (Polaris)",
+      "role": "monolithic_gpu",
+      "process": {
+        "foundry": "GlobalFoundries",
+        "node": "14nm LPP"
+      },
+      "transistors_billion": 5.7,
+      "dimensions": {
+        "area_mm2": 232.0,
+        "measured_area_mm2": 243.78,
+        "length_mm": 17.64,
+        "width_mm": 13.82,
+        "precision": "measured",
+        "note": "Fritzchens Fritz 實測實體外緣 17.64 × 13.82 mm（243.78 mm²，含切割邊緣約多 5%），AMD 官方標稱淨面積 232 mm²。"
+      },
+      "release_year": 2016,
+      "notes": "用於 RX 480、RX 470、RX 470D 及區域版 RX 560 XT。",
+      "sources": [
+        "AMD / TechPowerUp (Polaris 10)",
+        "Fritzchens Fritz (Wikimedia Commons RX 470 die shot)"
+      ]
+    },
+    {
+      "id": "amd-polaris20",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "Polaris 20 (Ellesmere Refresh)",
+      "stepping": null,
+      "architecture": "GCN 4.0 (Polaris)",
+      "role": "monolithic_gpu",
+      "process": {
+        "foundry": "GlobalFoundries",
+        "node": "14nm LPP (Refined)"
+      },
+      "transistors_billion": 5.7,
+      "dimensions": {
+        "area_mm2": 232.0,
+        "measured_area_mm2": 243.78,
+        "length_mm": 17.64,
+        "width_mm": 13.82,
+        "precision": "measured",
+        "note": "與 Polaris 10 共用完全相同光罩佈局與 232 mm² 尺寸（實測外緣 17.64 × 13.82 mm）。"
+      },
+      "release_year": 2017,
+      "notes": "一代長青礦卡核心，涵蓋 RX 580、RX 580 2048SP、RX 570 與 RX 590 GME。",
+      "sources": [
+        "TechPowerUp / Igor's LAB (Polaris 20)"
+      ]
+    },
+    {
+      "id": "amd-polaris30",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "Polaris 30 (Ellesmere 12nm)",
+      "stepping": null,
+      "architecture": "GCN 4.0 (Polaris)",
+      "role": "monolithic_gpu",
+      "process": {
+        "foundry": "GlobalFoundries",
+        "node": "12nm LP"
+      },
+      "transistors_billion": 5.7,
+      "dimensions": {
+        "area_mm2": 232.0,
+        "measured_area_mm2": null,
+        "length_mm": null,
+        "width_mm": null,
+        "precision": "area_only",
+        "note": "GF 12LP 沿用與 14LPP 相容的光罩面積（232 mm²），無獨立顯微邊長實測故標註 area_only。"
+      },
+      "release_year": 2018,
+      "notes": "專用於 Radeon RX 590（注意中國版 RX 590 GME 實為 14nm Polaris 20）。",
+      "sources": [
+        "TechPowerUp / HotHardware (Polaris 30)"
+      ]
+    },
+    {
+      "id": "amd-polaris11",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "Polaris 11 (Baffin)",
+      "stepping": null,
+      "architecture": "GCN 4.0 (Polaris)",
+      "role": "monolithic_gpu",
+      "process": {
+        "foundry": "GlobalFoundries",
+        "node": "14nm LPP"
+      },
+      "transistors_billion": 3.0,
+      "dimensions": {
+        "area_mm2": 123.0,
+        "measured_area_mm2": 129.4,
+        "length_mm": 12.15,
+        "width_mm": 10.65,
+        "precision": "measured",
+        "note": "Fritzchens Fritz 實測 12.15 × 10.65 mm（129.40 mm²），官方標稱淨面積 123 mm²。"
+      },
+      "release_year": 2016,
+      "notes": "用於 RX 460 與 2016 MacBook Pro 15 吋 Radeon Pro 450/455/460。",
+      "sources": [
+        "TechPowerUp (Polaris 11)",
+        "Fritzchens Fritz (RX 460 die shot)"
+      ]
+    },
+    {
+      "id": "amd-polaris21",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "Polaris 21 (Baffin Refresh)",
+      "stepping": null,
+      "architecture": "GCN 4.0 (Polaris)",
+      "role": "monolithic_gpu",
+      "process": {
+        "foundry": "GlobalFoundries",
+        "node": "14nm LPP (Refined)"
+      },
+      "transistors_billion": 3.0,
+      "dimensions": {
+        "area_mm2": 123.0,
+        "measured_area_mm2": 129.4,
+        "length_mm": 12.15,
+        "width_mm": 10.65,
+        "precision": "measured",
+        "note": "沿用與 Polaris 11 相同的實體光罩與尺寸（12.15 × 10.65 mm，淨面積 123 mm²）。"
+      },
+      "release_year": 2017,
+      "notes": "涵蓋 RX 560（1024SP 與 896SP 版）、RX 560D，並混用於 640SP 版 RX 550。",
+      "sources": [
+        "TechPowerUp GPU Database (Polaris 21)"
+      ]
+    },
+    {
+      "id": "amd-polaris12",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "Polaris 12 / 23 (Lexa)",
+      "stepping": null,
+      "architecture": "GCN 4.0 (Polaris)",
+      "role": "monolithic_gpu",
+      "process": {
+        "foundry": "GlobalFoundries",
+        "node": "14nm LPP"
+      },
+      "transistors_billion": 2.2,
+      "dimensions": {
+        "area_mm2": 101.0,
+        "measured_area_mm2": 104.32,
+        "length_mm": 12.06,
+        "width_mm": 8.65,
+        "precision": "measured",
+        "note": "Kurnal Insights 實測 12.06 × 8.65 mm（104.32 mm²），官方標稱 101–103 mm²。"
+      },
+      "release_year": 2017,
+      "notes": "入門 Polaris 核心，為 RX 550 標準主力版本（與較大的 Polaris 21 版 RX 550 混賣）。",
+      "sources": [
+        "TechPowerUp (Polaris 12)",
+        "Kurnal Insights (Polaris 23 / Lexa measurement)"
+      ]
+    },
+    {
+      "id": "amd-vega10",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "Vega 10 (Greenland)",
+      "stepping": null,
+      "architecture": "GCN 5.0 (Vega)",
+      "role": "gpu_hbm_package",
+      "process": {
+        "foundry": "GlobalFoundries",
+        "node": "14nm LPP"
+      },
+      "transistors_billion": 12.5,
+      "dimensions": {
+        "area_mm2": 486.0,
+        "measured_area_mm2": 509.73,
+        "length_mm": 26.1,
+        "width_mm": 19.53,
+        "precision": "measured",
+        "note": "純 GPU 核心實測 26.10 × 19.53 mm（509.73 mm²，Hot Chips 29 標稱淨面積 486 mm²）；中介層旁另緊鄰 2 顆 HBM2 堆疊（各約 11.87 × 7.75 mm ≈ 92 mm²），整組矽面積約 670–694 mm²。"
+      },
+      "release_year": 2017,
+      "notes": "用於 RX Vega 64 / Vega 56 / Vega FE。注意同型號存在 Molded（封膠齊平）與 Unmolded（HBM2 略低約 40 µm）兩種封裝工藝。",
+      "sources": [
+        "AMD Hot Chips 29",
+        "Fritzchens Fritz (RX Vega 64 die shot)",
+        "Igor's LAB Vega Packaging Analysis"
+      ]
+    },
+    {
+      "id": "amd-vega20",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "Vega 20",
+      "stepping": null,
+      "architecture": "GCN 5.1 (Vega 7nm)",
+      "role": "gpu_hbm_package",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N7"
+      },
+      "transistors_billion": 13.23,
+      "dimensions": {
+        "area_mm2": 331.0,
+        "measured_area_mm2": 330.93,
+        "length_mm": 22.87,
+        "width_mm": 14.47,
+        "precision": "measured",
+        "note": "純 GPU 核心 Fritzchens Fritz 實測 22.87 × 14.47 mm（330.93 mm²）；兩側於 CoWoS 矽中介層緊密排列 4 顆 HBM2 堆疊（總矽面積約 699 mm²），需均勻受壓散熱。"
+      },
+      "release_year": 2019,
+      "notes": "用於消費級 Radeon VII 與工作站 Radeon Pro VII / Mac Pro Vega II。",
+      "sources": [
+        "AMD / TechPowerUp (Vega 20)",
+        "Fritzchens Fritz (Radeon VII die shot)"
+      ]
+    },
+    {
+      "id": "amd-navi10",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "Navi 10",
+      "stepping": null,
+      "architecture": "RDNA 1",
+      "role": "monolithic_gpu",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N7"
+      },
+      "transistors_billion": 10.3,
+      "dimensions": {
+        "area_mm2": 251.0,
+        "measured_area_mm2": 249.61,
+        "length_mm": 17.64,
+        "width_mm": 14.15,
+        "precision": "measured",
+        "note": "Kurnal Insights 實測 17.64 × 14.15 mm（249.61 mm²，Fritzchens Fritz 實測 17.62 × 14.13 mm），官方標稱 251 mm²。"
+      },
+      "release_year": 2019,
+      "notes": "RDNA 1 主力核心，涵蓋 RX 5700 XT、RX 5700、RX 5600 XT 及筆電 RX 5700M / 5600M。",
+      "sources": [
+        "AMD / TechPowerUp (Navi 10)",
+        "Fritzchens Fritz / Kurnal Insights (Navi 10 measurement)"
+      ]
+    },
+    {
+      "id": "amd-navi14",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "Navi 14",
+      "stepping": null,
+      "architecture": "RDNA 1",
+      "role": "monolithic_gpu",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N7"
+      },
+      "transistors_billion": 6.4,
+      "dimensions": {
+        "area_mm2": 158.0,
+        "measured_area_mm2": 156.9,
+        "length_mm": 13.62,
+        "width_mm": 11.52,
+        "precision": "measured",
+        "note": "Fritzchens Fritz 實測 13.62 × 11.52 mm（156.90 mm²），官方標稱 158 mm²。"
+      },
+      "release_year": 2019,
+      "notes": "用於 RX 5500 XT、RX 5300 及 MacBook Pro 16 吋（2019）Radeon Pro 5300M / 5500M。",
+      "sources": [
+        "AMD / TechPowerUp (Navi 14)",
+        "Fritzchens Fritz (RX 5500 XT die shot)"
+      ]
+    },
+    {
+      "id": "amd-navi21",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "Navi 21",
+      "stepping": null,
+      "architecture": "RDNA 2",
+      "role": "monolithic_gpu",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N7"
+      },
+      "transistors_billion": 26.8,
+      "dimensions": {
+        "area_mm2": 520.0,
+        "measured_area_mm2": 519.2,
+        "length_mm": 28.45,
+        "width_mm": 18.25,
+        "precision": "measured",
+        "note": "明顯長方形裸晶，實測 28.45 × 18.25 mm（519.2 mm²），官方標稱 520 mm²。"
+      },
+      "release_year": 2020,
+      "notes": "RDNA 2 旗艦核心（Big Navi），涵蓋 RX 6800、6800 XT、6900 XT 與 6950 XT。",
+      "sources": [
+        "AMD RDNA 2 Architecture Specs",
+        "Kurnal Insights (Navi 21 die measurement)"
+      ]
+    },
+    {
+      "id": "amd-navi22",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "Navi 22",
+      "stepping": null,
+      "architecture": "RDNA 2",
+      "role": "monolithic_gpu",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N7"
+      },
+      "transistors_billion": 17.2,
+      "dimensions": {
+        "area_mm2": 335.0,
+        "measured_area_mm2": 335.1,
+        "length_mm": 18.33,
+        "width_mm": 18.28,
+        "precision": "measured",
+        "note": "極接近正方形的裸晶，實測 18.33 × 18.28 mm（335.1 mm²）。"
+      },
+      "release_year": 2021,
+      "notes": "涵蓋 RX 6700 XT、RX 6750 XT、RX 6700、RX 6750 GRE 與 RX 6800M Laptop。",
+      "sources": [
+        "Fritzchens Fritz / VLSI.kr (Navi 22 measurement)",
+        "TechPowerUp GPU Database (Navi 22)"
+      ]
+    },
+    {
+      "id": "amd-navi23",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "Navi 23",
+      "stepping": null,
+      "architecture": "RDNA 2",
+      "role": "monolithic_gpu",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N7"
+      },
+      "transistors_billion": 11.06,
+      "dimensions": {
+        "area_mm2": 237.0,
+        "measured_area_mm2": 235.8,
+        "length_mm": 16.51,
+        "width_mm": 14.28,
+        "precision": "measured",
+        "note": "實測 16.51 × 14.28 mm（235.8 mm²），官方標稱 237 mm²。"
+      },
+      "release_year": 2021,
+      "notes": "涵蓋 RX 6600、RX 6600 XT、RX 6650 XT 及筆電 RX 6600M / 6700S 系列。",
+      "sources": [
+        "Notebookcheck / Die Shot Analysis (Navi 23)"
+      ]
+    },
+    {
+      "id": "amd-navi24",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "Navi 24",
+      "stepping": null,
+      "architecture": "RDNA 2",
+      "role": "monolithic_gpu",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N6"
+      },
+      "transistors_billion": 5.4,
+      "dimensions": {
+        "area_mm2": 107.0,
+        "measured_area_mm2": null,
+        "length_mm": null,
+        "width_mm": null,
+        "precision": "area_only",
+        "note": "官方標稱面積 107 mm²。"
+      },
+      "release_year": 2022,
+      "notes": "RDNA 2 入門 6nm 核心，用於 RX 6500 XT 與 RX 6400。",
+      "sources": [
+        "AMD RDNA 2 Specs (Navi 24)"
+      ]
+    },
+    {
+      "id": "amd-navi31-gcd",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "Navi 31 GCD",
+      "stepping": null,
+      "architecture": "RDNA 3",
+      "role": "gpu_gcd",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N5"
+      },
+      "transistors_billion": 45.4,
+      "dimensions": {
+        "area_mm2": 300.0,
+        "measured_area_mm2": null,
+        "length_mm": null,
+        "width_mm": null,
+        "precision": "area_only",
+        "note": "官方公布 Navi 31 圖形運算晶粒（GCD）面積約 300 mm²，周圍緊密配置 6 個 MCD 晶粒位置。"
+      },
+      "release_year": 2022,
+      "notes": "與 RDNA 3 MCD 共同構成 RX 7900 XTX、RX 7900 XT、RX 7900 GRE 與 RX 7900M。",
+      "sources": [
+        "AMD RDNA 3 Architecture Presentation",
+        "TechPowerUp / Tom's Hardware (Navi 31)"
+      ]
+    },
+    {
+      "id": "amd-navi32-gcd",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "Navi 32 GCD",
+      "stepping": null,
+      "architecture": "RDNA 3",
+      "role": "gpu_gcd",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N5"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 200.0,
+        "measured_area_mm2": null,
+        "length_mm": null,
+        "width_mm": null,
+        "precision": "area_only",
+        "note": "官方公布 Navi 32 圖形運算晶粒（GCD）面積約 200 mm²，周圍配置 4 個 MCD 晶粒位置。"
+      },
+      "release_year": 2023,
+      "notes": "與 RDNA 3 MCD 共同構成 RX 7800 XT 與 RX 7700 XT。",
+      "sources": [
+        "AMD RDNA 3 Specs",
+        "Tom's Hardware (Navi 32)"
+      ]
+    },
+    {
+      "id": "amd-rdna3-mcd",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "RDNA 3 MCD",
+      "stepping": null,
+      "architecture": "RDNA 3",
+      "role": "gpu_mcd",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N6"
+      },
+      "transistors_billion": 2.05,
+      "dimensions": {
+        "area_mm2": 37.0,
+        "measured_area_mm2": null,
+        "length_mm": null,
+        "width_mm": null,
+        "precision": "area_only",
+        "note": "單顆記憶體快取晶粒（MCD）官方標稱約 37 mm²（技術分析區間約 36.6–37.5 mm²）。"
+      },
+      "release_year": 2022,
+      "notes": "跨等級共用小晶粒：同時使用於 Navi 31（6 顆槽位）與 Navi 32（4 顆槽位）所有 RDNA 3 高中階顯卡。",
+      "sources": [
+        "AMD RDNA 3 Architecture Presentation"
+      ]
+    },
+    {
+      "id": "amd-navi33",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "Navi 33",
+      "stepping": null,
+      "architecture": "RDNA 3",
+      "role": "monolithic_gpu",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N6"
+      },
+      "transistors_billion": 13.3,
+      "dimensions": {
+        "area_mm2": 204.0,
+        "measured_area_mm2": null,
+        "length_mm": null,
+        "width_mm": null,
+        "precision": "area_only",
+        "note": "官方標稱面積 204 mm²，RDNA 3 世代唯一的單體式（Monolithic）獨立 GPU。"
+      },
+      "release_year": 2023,
+      "notes": "用於桌機 RX 7600 / RX 7600 XT 及筆電 RX 7600M / 7700S 系列。",
+      "sources": [
+        "AMD RDNA 3 Specs (Navi 33)"
+      ]
+    },
+    {
+      "id": "amd-navi48",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "Navi 48",
+      "stepping": null,
+      "architecture": "RDNA 4",
+      "role": "monolithic_gpu",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N4P"
+      },
+      "transistors_billion": 53.9,
+      "dimensions": {
+        "area_mm2": 356.5,
+        "measured_area_mm2": null,
+        "length_mm": null,
+        "width_mm": null,
+        "precision": "area_only",
+        "note": "官方標稱面積約 356.5–357 mm²，53.9B 電晶體，RDNA 4 回歸單體式裸晶設計。"
+      },
+      "release_year": 2025,
+      "notes": "RDNA 4 主力中高階核心，用於 Radeon RX 9070 XT、RX 9070、RX 9070 GRE 與工作站 AI PRO R9700。",
+      "sources": [
+        "AMD RDNA 4 / Radeon RX 9000 Disclosures",
+        "TechPowerUp / Wikipedia (Navi 48)"
+      ]
+    },
+    {
+      "id": "amd-navi44",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "Navi 44",
+      "stepping": null,
+      "architecture": "RDNA 4",
+      "role": "monolithic_gpu",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N4P"
+      },
+      "transistors_billion": 29.7,
+      "dimensions": {
+        "area_mm2": 199.0,
+        "measured_area_mm2": null,
+        "length_mm": null,
+        "width_mm": null,
+        "precision": "area_only",
+        "note": "官方標稱面積 199 mm²，29.7B 電晶體，採 29.0 × 29.0 mm 精簡 BGA1137 封裝基板。"
+      },
+      "release_year": 2025,
+      "notes": "RDNA 4 主流與入門核心，用於 Radeon RX 9060 XT、RX 9060 與 2026 年推出的 RX 9050。",
+      "sources": [
+        "AMD Radeon RX 9060 XT Specs",
+        "Wikipedia RDNA 4"
+      ]
+    }
+  ]
+}

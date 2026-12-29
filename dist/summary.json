@@ -1,0 +1,7974 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "built_at": "2026-12-29T14:13:24.595Z",
+    "stats": {
+      "package_count": 20,
+      "desktop_ihs_package_count": 6,
+      "die_count": 120,
+      "dies_with_measured_lxw": 77,
+      "dies_area_only": 43,
+      "product_count": 270,
+      "desktop_cpu_with_ihs_count": 81,
+      "multi_die_product_count": 35,
+      "shared_die_count": 92,
+      "die_signature_count": 115,
+      "shared_signature_count": 75,
+      "by_vendor": {
+        "AMD": 97,
+        "Intel": 62,
+        "NVIDIA": 77,
+        "Nintendo": 3,
+        "Valve": 2,
+        "ASUS": 3,
+        "Lenovo": 3,
+        "MSI": 4,
+        "Apple": 19
+      },
+      "by_category": {
+        "cpu": 89,
+        "apu": 32,
+        "gpu": 127,
+        "soc": 22
+      },
+      "by_platform": {
+        "desktop": 186,
+        "mobile": 67,
+        "handheld": 17
+      }
+    }
+  },
+  "products_index": [
+    {
+      "id": "amd-ryzen-7-1800x",
+      "name": "AMD Ryzen 7 1800X / 1700X / 1700",
+      "aliases": [
+        "1800X",
+        "1700X",
+        "1700",
+        "R7 1700"
+      ],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "Ryzen 1000 (Summit Ridge)",
+      "release_year": 2017,
+      "package_id": "amd-am4",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-zeppelin-14nm"
+      ],
+      "die_signatures": [
+        "amd-zeppelin-14nmx1"
+      ]
+    },
+    {
+      "id": "amd-ryzen-5-1600",
+      "name": "AMD Ryzen 5 1600 (AE / AF)",
+      "aliases": [
+        "1600",
+        "R5 1600",
+        "1600 AF",
+        "1600AF"
+      ],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "Ryzen 1000",
+      "release_year": 2017,
+      "package_id": "amd-am4",
+      "has_ihs": true,
+      "is_mixed_die": true,
+      "die_ids": [
+        "amd-zeppelin-14nm",
+        "amd-zeppelin-12nm"
+      ],
+      "die_signatures": [
+        "amd-zeppelin-14nmx1",
+        "amd-zeppelin-12nmx1"
+      ]
+    },
+    {
+      "id": "amd-ryzen-3-1200",
+      "name": "AMD Ryzen 3 1200 (AE / AF)",
+      "aliases": [
+        "1200",
+        "R3 1200",
+        "1200 AF"
+      ],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "Ryzen 1000",
+      "release_year": 2017,
+      "package_id": "amd-am4",
+      "has_ihs": true,
+      "is_mixed_die": true,
+      "die_ids": [
+        "amd-zeppelin-14nm",
+        "amd-zeppelin-12nm"
+      ],
+      "die_signatures": [
+        "amd-zeppelin-14nmx1",
+        "amd-zeppelin-12nmx1"
+      ]
+    },
+    {
+      "id": "amd-ryzen-7-2700x",
+      "name": "AMD Ryzen 7 2700X / 2700",
+      "aliases": [
+        "2700X",
+        "2700",
+        "R7 2700X"
+      ],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "Ryzen 2000 (Pinnacle Ridge)",
+      "release_year": 2018,
+      "package_id": "amd-am4",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-zeppelin-12nm"
+      ],
+      "die_signatures": [
+        "amd-zeppelin-12nmx1"
+      ]
+    },
+    {
+      "id": "amd-ryzen-5-2600",
+      "name": "AMD Ryzen 5 2600 / 2600X",
+      "aliases": [
+        "2600",
+        "2600X",
+        "R5 2600"
+      ],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "Ryzen 2000 (Pinnacle Ridge)",
+      "release_year": 2018,
+      "package_id": "amd-am4",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-zeppelin-12nm"
+      ],
+      "die_signatures": [
+        "amd-zeppelin-12nmx1"
+      ]
+    },
+    {
+      "id": "amd-ryzen-5-2400g",
+      "name": "AMD Ryzen 5 2400G / Ryzen 3 2200G",
+      "aliases": [
+        "2400G",
+        "2200G",
+        "R5 2400G",
+        "R3 2200G"
+      ],
+      "vendor": "AMD",
+      "category": "apu",
+      "platform": "desktop",
+      "series": "Ryzen 2000G (Raven Ridge)",
+      "release_year": 2018,
+      "package_id": "amd-am4",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-raven-ridge"
+      ],
+      "die_signatures": [
+        "amd-raven-ridgex1"
+      ]
+    },
+    {
+      "id": "amd-ryzen-5-3400g",
+      "name": "AMD Ryzen 5 3400G / Ryzen 3 3200G",
+      "aliases": [
+        "3400G",
+        "3200G",
+        "R5 3400G",
+        "R3 3200G"
+      ],
+      "vendor": "AMD",
+      "category": "apu",
+      "platform": "desktop",
+      "series": "Ryzen 3000G (Picasso)",
+      "release_year": 2019,
+      "package_id": "amd-am4",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-picasso"
+      ],
+      "die_signatures": [
+        "amd-picassox1"
+      ]
+    },
+    {
+      "id": "amd-athlon-3000g",
+      "name": "AMD Athlon 3000G / 200GE",
+      "aliases": [
+        "3000G",
+        "Athlon 3000G",
+        "200GE"
+      ],
+      "vendor": "AMD",
+      "category": "apu",
+      "platform": "desktop",
+      "series": "Athlon AM4",
+      "release_year": 2019,
+      "package_id": "amd-am4",
+      "has_ihs": true,
+      "is_mixed_die": true,
+      "die_ids": [
+        "amd-raven-ridge",
+        "amd-dali"
+      ],
+      "die_signatures": [
+        "amd-raven-ridgex1",
+        "amd-dalix1"
+      ]
+    },
+    {
+      "id": "amd-ryzen-9-3950x",
+      "name": "AMD Ryzen 9 3950X / 3900X",
+      "aliases": [
+        "3950X",
+        "3900X",
+        "3900XT",
+        "R9 3900X"
+      ],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "Ryzen 3000 (Matisse)",
+      "release_year": 2019,
+      "package_id": "amd-am4",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-zen2-ccd",
+        "amd-am4-ciod"
+      ],
+      "die_signatures": [
+        "amd-am4-ciodx1+amd-zen2-ccdx2"
+      ]
+    },
+    {
+      "id": "amd-ryzen-7-3700x",
+      "name": "AMD Ryzen 7 3700X / 3800X",
+      "aliases": [
+        "3700X",
+        "3800X",
+        "3800XT",
+        "R7 3700X"
+      ],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "Ryzen 3000 (Matisse)",
+      "release_year": 2019,
+      "package_id": "amd-am4",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-zen2-ccd",
+        "amd-am4-ciod"
+      ],
+      "die_signatures": [
+        "amd-am4-ciodx1+amd-zen2-ccdx1"
+      ]
+    },
+    {
+      "id": "amd-ryzen-5-3600",
+      "name": "AMD Ryzen 5 3600 / 3600X / Ryzen 3 3300X / 3100",
+      "aliases": [
+        "3600",
+        "3600X",
+        "3500X",
+        "3300X",
+        "3100",
+        "R5 3600"
+      ],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "Ryzen 3000 (Matisse)",
+      "release_year": 2019,
+      "package_id": "amd-am4",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-zen2-ccd",
+        "amd-am4-ciod"
+      ],
+      "die_signatures": [
+        "amd-am4-ciodx1+amd-zen2-ccdx1"
+      ]
+    },
+    {
+      "id": "amd-ryzen-7-4750g",
+      "name": "AMD Ryzen 7 PRO 4750G / Ryzen 5 4600G / 4500",
+      "aliases": [
+        "4750G",
+        "4650G",
+        "4600G",
+        "4500",
+        "4300G",
+        "4100"
+      ],
+      "vendor": "AMD",
+      "category": "apu",
+      "platform": "desktop",
+      "series": "Ryzen 4000G (Renoir)",
+      "release_year": 2020,
+      "package_id": "amd-am4",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-renoir"
+      ],
+      "die_signatures": [
+        "amd-renoirx1"
+      ]
+    },
+    {
+      "id": "amd-ryzen-9-5950x",
+      "name": "AMD Ryzen 9 5950X",
+      "aliases": [
+        "5950X",
+        "R9 5950X"
+      ],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "Ryzen 5000",
+      "release_year": 2020,
+      "package_id": "amd-am4",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-zen3-ccd",
+        "amd-am4-ciod"
+      ],
+      "die_signatures": [
+        "amd-am4-ciodx1+amd-zen3-ccdx2"
+      ]
+    },
+    {
+      "id": "amd-ryzen-9-5900xt",
+      "name": "AMD Ryzen 9 5900XT",
+      "aliases": [
+        "5900XT",
+        "R9 5900XT"
+      ],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "Ryzen 5000",
+      "release_year": 2024,
+      "package_id": "amd-am4",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-zen3-ccd",
+        "amd-am4-ciod"
+      ],
+      "die_signatures": [
+        "amd-am4-ciodx1+amd-zen3-ccdx2"
+      ]
+    },
+    {
+      "id": "amd-ryzen-7-5800x3d",
+      "name": "AMD Ryzen 7 5800X3D",
+      "aliases": [
+        "5800X3D",
+        "R7 5800X3D"
+      ],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "Ryzen 5000",
+      "release_year": 2022,
+      "package_id": "amd-am4",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-zen3-ccd",
+        "amd-am4-ciod"
+      ],
+      "die_signatures": [
+        "amd-am4-ciodx1+amd-zen3-ccdx1"
+      ]
+    },
+    {
+      "id": "amd-ryzen-7-5700x3d",
+      "name": "AMD Ryzen 7 5700X3D",
+      "aliases": [
+        "5700X3D",
+        "R7 5700X3D"
+      ],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "Ryzen 5000",
+      "release_year": 2024,
+      "package_id": "amd-am4",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-zen3-ccd",
+        "amd-am4-ciod"
+      ],
+      "die_signatures": [
+        "amd-am4-ciodx1+amd-zen3-ccdx1"
+      ]
+    },
+    {
+      "id": "amd-ryzen-7-5700x",
+      "name": "AMD Ryzen 7 5700X",
+      "aliases": [
+        "5700X",
+        "R7 5700X"
+      ],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "Ryzen 5000",
+      "release_year": 2022,
+      "package_id": "amd-am4",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-zen3-ccd",
+        "amd-am4-ciod"
+      ],
+      "die_signatures": [
+        "amd-am4-ciodx1+amd-zen3-ccdx1"
+      ]
+    },
+    {
+      "id": "amd-ryzen-7-5800x",
+      "name": "AMD Ryzen 7 5800X",
+      "aliases": [
+        "5800X",
+        "R7 5800X"
+      ],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "Ryzen 5000",
+      "release_year": 2020,
+      "package_id": "amd-am4",
+      "has_ihs": true,
+      "is_mixed_die": true,
+      "die_ids": [
+        "amd-zen3-ccd",
+        "amd-am4-ciod"
+      ],
+      "die_signatures": [
+        "amd-am4-ciodx1+amd-zen3-ccdx1",
+        "amd-am4-ciodx1+amd-zen3-ccdx2"
+      ]
+    },
+    {
+      "id": "amd-ryzen-5-5600x",
+      "name": "AMD Ryzen 5 5600X",
+      "aliases": [
+        "5600X",
+        "R5 5600X"
+      ],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "Ryzen 5000",
+      "release_year": 2020,
+      "package_id": "amd-am4",
+      "has_ihs": true,
+      "is_mixed_die": true,
+      "die_ids": [
+        "amd-zen3-ccd",
+        "amd-am4-ciod"
+      ],
+      "die_signatures": [
+        "amd-am4-ciodx1+amd-zen3-ccdx1",
+        "amd-am4-ciodx1+amd-zen3-ccdx2"
+      ]
+    },
+    {
+      "id": "amd-ryzen-5-5600",
+      "name": "AMD Ryzen 5 5600",
+      "aliases": [
+        "5600",
+        "R5 5600"
+      ],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "Ryzen 5000",
+      "release_year": 2022,
+      "package_id": "amd-am4",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-zen3-ccd",
+        "amd-am4-ciod"
+      ],
+      "die_signatures": [
+        "amd-am4-ciodx1+amd-zen3-ccdx1"
+      ]
+    },
+    {
+      "id": "amd-ryzen-7-5700g",
+      "name": "AMD Ryzen 7 5700G",
+      "aliases": [
+        "5700G",
+        "R7 5700G"
+      ],
+      "vendor": "AMD",
+      "category": "apu",
+      "platform": "desktop",
+      "series": "Ryzen 5000G",
+      "release_year": 2021,
+      "package_id": "amd-am4",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-cezanne"
+      ],
+      "die_signatures": [
+        "amd-cezannex1"
+      ]
+    },
+    {
+      "id": "amd-ryzen-5-5600g",
+      "name": "AMD Ryzen 5 5600G",
+      "aliases": [
+        "5600G",
+        "R5 5600G",
+        "5600GT"
+      ],
+      "vendor": "AMD",
+      "category": "apu",
+      "platform": "desktop",
+      "series": "Ryzen 5000G",
+      "release_year": 2021,
+      "package_id": "amd-am4",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-cezanne"
+      ],
+      "die_signatures": [
+        "amd-cezannex1"
+      ]
+    },
+    {
+      "id": "amd-ryzen-5-5500",
+      "name": "AMD Ryzen 5 5500",
+      "aliases": [
+        "5500",
+        "R5 5500"
+      ],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "Ryzen 5000",
+      "release_year": 2022,
+      "package_id": "amd-am4",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-cezanne"
+      ],
+      "die_signatures": [
+        "amd-cezannex1"
+      ]
+    },
+    {
+      "id": "amd-ryzen-9-7950x3d",
+      "name": "AMD Ryzen 9 7950X3D",
+      "aliases": [
+        "7950X3D",
+        "R9 7950X3D"
+      ],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "Ryzen 7000",
+      "release_year": 2023,
+      "package_id": "amd-am5",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-zen4-ccd",
+        "amd-am5-ciod"
+      ],
+      "die_signatures": [
+        "amd-am5-ciodx1+amd-zen4-ccdx2"
+      ]
+    },
+    {
+      "id": "amd-ryzen-9-7950x",
+      "name": "AMD Ryzen 9 7950X",
+      "aliases": [
+        "7950X",
+        "R9 7950X"
+      ],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "Ryzen 7000",
+      "release_year": 2022,
+      "package_id": "amd-am5",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-zen4-ccd",
+        "amd-am5-ciod"
+      ],
+      "die_signatures": [
+        "amd-am5-ciodx1+amd-zen4-ccdx2"
+      ]
+    },
+    {
+      "id": "amd-ryzen-9-7900x",
+      "name": "AMD Ryzen 9 7900X",
+      "aliases": [
+        "7900X",
+        "R9 7900X",
+        "7900"
+      ],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "Ryzen 7000",
+      "release_year": 2022,
+      "package_id": "amd-am5",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-zen4-ccd",
+        "amd-am5-ciod"
+      ],
+      "die_signatures": [
+        "amd-am5-ciodx1+amd-zen4-ccdx2"
+      ]
+    },
+    {
+      "id": "amd-ryzen-7-7800x3d",
+      "name": "AMD Ryzen 7 7800X3D",
+      "aliases": [
+        "7800X3D",
+        "R7 7800X3D"
+      ],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "Ryzen 7000",
+      "release_year": 2023,
+      "package_id": "amd-am5",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-zen4-ccd",
+        "amd-am5-ciod"
+      ],
+      "die_signatures": [
+        "amd-am5-ciodx1+amd-zen4-ccdx1"
+      ]
+    },
+    {
+      "id": "amd-ryzen-7-7700x",
+      "name": "AMD Ryzen 7 7700X",
+      "aliases": [
+        "7700X",
+        "R7 7700X",
+        "7700"
+      ],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "Ryzen 7000",
+      "release_year": 2022,
+      "package_id": "amd-am5",
+      "has_ihs": true,
+      "is_mixed_die": true,
+      "die_ids": [
+        "amd-zen4-ccd",
+        "amd-am5-ciod"
+      ],
+      "die_signatures": [
+        "amd-am5-ciodx1+amd-zen4-ccdx1",
+        "amd-am5-ciodx1+amd-zen4-ccdx2"
+      ]
+    },
+    {
+      "id": "amd-ryzen-5-7600x",
+      "name": "AMD Ryzen 5 7600X",
+      "aliases": [
+        "7600X",
+        "R5 7600X",
+        "7600",
+        "7500F"
+      ],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "Ryzen 7000",
+      "release_year": 2022,
+      "package_id": "amd-am5",
+      "has_ihs": true,
+      "is_mixed_die": true,
+      "die_ids": [
+        "amd-zen4-ccd",
+        "amd-am5-ciod"
+      ],
+      "die_signatures": [
+        "amd-am5-ciodx1+amd-zen4-ccdx1",
+        "amd-am5-ciodx1+amd-zen4-ccdx2"
+      ]
+    },
+    {
+      "id": "amd-ryzen-7-8700g",
+      "name": "AMD Ryzen 7 8700G",
+      "aliases": [
+        "8700G",
+        "R7 8700G",
+        "8700F"
+      ],
+      "vendor": "AMD",
+      "category": "apu",
+      "platform": "desktop",
+      "series": "Ryzen 8000G",
+      "release_year": 2024,
+      "package_id": "amd-am5",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-phoenix"
+      ],
+      "die_signatures": [
+        "amd-phoenixx1"
+      ]
+    },
+    {
+      "id": "amd-ryzen-5-8600g",
+      "name": "AMD Ryzen 5 8600G",
+      "aliases": [
+        "8600G",
+        "R5 8600G"
+      ],
+      "vendor": "AMD",
+      "category": "apu",
+      "platform": "desktop",
+      "series": "Ryzen 8000G",
+      "release_year": 2024,
+      "package_id": "amd-am5",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-phoenix"
+      ],
+      "die_signatures": [
+        "amd-phoenixx1"
+      ]
+    },
+    {
+      "id": "amd-ryzen-5-8500g",
+      "name": "AMD Ryzen 5 8500G",
+      "aliases": [
+        "8500G",
+        "R5 8500G",
+        "8300G"
+      ],
+      "vendor": "AMD",
+      "category": "apu",
+      "platform": "desktop",
+      "series": "Ryzen 8000G",
+      "release_year": 2024,
+      "package_id": "amd-am5",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-phoenix2"
+      ],
+      "die_signatures": [
+        "amd-phoenix2x1"
+      ]
+    },
+    {
+      "id": "amd-ryzen-9-9950x3d",
+      "name": "AMD Ryzen 9 9950X3D",
+      "aliases": [
+        "9950X3D",
+        "R9 9950X3D"
+      ],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "Ryzen 9000",
+      "release_year": 2025,
+      "package_id": "amd-am5",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-zen5-ccd",
+        "amd-am5-ciod"
+      ],
+      "die_signatures": [
+        "amd-am5-ciodx1+amd-zen5-ccdx2"
+      ]
+    },
+    {
+      "id": "amd-ryzen-9-9950x",
+      "name": "AMD Ryzen 9 9950X",
+      "aliases": [
+        "9950X",
+        "R9 9950X"
+      ],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "Ryzen 9000",
+      "release_year": 2024,
+      "package_id": "amd-am5",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-zen5-ccd",
+        "amd-am5-ciod"
+      ],
+      "die_signatures": [
+        "amd-am5-ciodx1+amd-zen5-ccdx2"
+      ]
+    },
+    {
+      "id": "amd-ryzen-9-9900x",
+      "name": "AMD Ryzen 9 9900X",
+      "aliases": [
+        "9900X",
+        "R9 9900X",
+        "9900X3D"
+      ],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "Ryzen 9000",
+      "release_year": 2024,
+      "package_id": "amd-am5",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-zen5-ccd",
+        "amd-am5-ciod"
+      ],
+      "die_signatures": [
+        "amd-am5-ciodx1+amd-zen5-ccdx2"
+      ]
+    },
+    {
+      "id": "amd-ryzen-7-9800x3d",
+      "name": "AMD Ryzen 7 9800X3D",
+      "aliases": [
+        "9800X3D",
+        "R7 9800X3D"
+      ],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "Ryzen 9000",
+      "release_year": 2024,
+      "package_id": "amd-am5",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-zen5-ccd",
+        "amd-am5-ciod"
+      ],
+      "die_signatures": [
+        "amd-am5-ciodx1+amd-zen5-ccdx1"
+      ]
+    },
+    {
+      "id": "amd-ryzen-7-9700x",
+      "name": "AMD Ryzen 7 9700X",
+      "aliases": [
+        "9700X",
+        "R7 9700X"
+      ],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "Ryzen 9000",
+      "release_year": 2024,
+      "package_id": "amd-am5",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-zen5-ccd",
+        "amd-am5-ciod"
+      ],
+      "die_signatures": [
+        "amd-am5-ciodx1+amd-zen5-ccdx1"
+      ]
+    },
+    {
+      "id": "amd-ryzen-5-9600x",
+      "name": "AMD Ryzen 5 9600X",
+      "aliases": [
+        "9600X",
+        "R5 9600X"
+      ],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "Ryzen 9000",
+      "release_year": 2024,
+      "package_id": "amd-am5",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-zen5-ccd",
+        "amd-am5-ciod"
+      ],
+      "die_signatures": [
+        "amd-am5-ciodx1+amd-zen5-ccdx1"
+      ]
+    },
+    {
+      "id": "amd-ryzen-7-5800h",
+      "name": "AMD Ryzen 7 5800H / Ryzen 9 5900HX",
+      "aliases": [
+        "5800H",
+        "5900HX",
+        "5600H"
+      ],
+      "vendor": "AMD",
+      "category": "apu",
+      "platform": "mobile",
+      "series": "Ryzen 5000 Mobile",
+      "release_year": 2021,
+      "package_id": "amd-fp7-fp8-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-cezanne"
+      ],
+      "die_signatures": [
+        "amd-cezannex1"
+      ]
+    },
+    {
+      "id": "amd-ryzen-7-6800h",
+      "name": "AMD Ryzen 7 6800H / 7735HS",
+      "aliases": [
+        "6800H",
+        "6800U",
+        "6900HX",
+        "7735HS"
+      ],
+      "vendor": "AMD",
+      "category": "apu",
+      "platform": "mobile",
+      "series": "Ryzen 6000 / 7035 Mobile",
+      "release_year": 2022,
+      "package_id": "amd-fp7-fp8-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-rembrandt"
+      ],
+      "die_signatures": [
+        "amd-rembrandtx1"
+      ]
+    },
+    {
+      "id": "amd-ryzen-7-7840hs",
+      "name": "AMD Ryzen 7 7840HS / 8845HS",
+      "aliases": [
+        "7840HS",
+        "7940HS",
+        "7840U",
+        "8845HS",
+        "8945HS"
+      ],
+      "vendor": "AMD",
+      "category": "apu",
+      "platform": "mobile",
+      "series": "Ryzen 7040 / 8040 Mobile",
+      "release_year": 2023,
+      "package_id": "amd-fp7-fp8-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-phoenix"
+      ],
+      "die_signatures": [
+        "amd-phoenixx1"
+      ]
+    },
+    {
+      "id": "amd-ryzen-z1-extreme",
+      "name": "AMD Ryzen Z1 Extreme",
+      "aliases": [
+        "Z1 Extreme",
+        "Z1E"
+      ],
+      "vendor": "AMD",
+      "category": "apu",
+      "platform": "handheld",
+      "series": "Ryzen Z1",
+      "release_year": 2023,
+      "package_id": "amd-fp7-fp8-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-phoenix"
+      ],
+      "die_signatures": [
+        "amd-phoenixx1"
+      ]
+    },
+    {
+      "id": "amd-ryzen-z1",
+      "name": "AMD Ryzen Z1",
+      "aliases": [
+        "Z1"
+      ],
+      "vendor": "AMD",
+      "category": "apu",
+      "platform": "handheld",
+      "series": "Ryzen Z1",
+      "release_year": 2023,
+      "package_id": "amd-fp7-fp8-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-phoenix2"
+      ],
+      "die_signatures": [
+        "amd-phoenix2x1"
+      ]
+    },
+    {
+      "id": "amd-ryzen-9-7945hx",
+      "name": "AMD Ryzen 9 7945HX / 7945HX3D",
+      "aliases": [
+        "7945HX",
+        "7945HX3D"
+      ],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "mobile",
+      "series": "Ryzen 7045HX (Dragon Range)",
+      "release_year": 2023,
+      "package_id": "amd-fl1-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-zen4-ccd",
+        "amd-am5-ciod"
+      ],
+      "die_signatures": [
+        "amd-am5-ciodx1+amd-zen4-ccdx2"
+      ]
+    },
+    {
+      "id": "amd-ryzen-9-9955hx",
+      "name": "AMD Ryzen 9 9955HX / 9955HX3D",
+      "aliases": [
+        "9955HX",
+        "9955HX3D"
+      ],
+      "vendor": "AMD",
+      "category": "cpu",
+      "platform": "mobile",
+      "series": "Ryzen 9000HX (Fire Range)",
+      "release_year": 2025,
+      "package_id": "amd-fl1-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-zen5-ccd",
+        "amd-am5-ciod"
+      ],
+      "die_signatures": [
+        "amd-am5-ciodx1+amd-zen5-ccdx2"
+      ]
+    },
+    {
+      "id": "amd-ryzen-ai-9-hx-370",
+      "name": "AMD Ryzen AI 9 HX 370",
+      "aliases": [
+        "AI 9 HX 370",
+        "HX 370",
+        "AI 9 365"
+      ],
+      "vendor": "AMD",
+      "category": "apu",
+      "platform": "mobile",
+      "series": "Ryzen AI 300 (Strix Point)",
+      "release_year": 2024,
+      "package_id": "amd-fp7-fp8-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-strix-point"
+      ],
+      "die_signatures": [
+        "amd-strix-pointx1"
+      ]
+    },
+    {
+      "id": "amd-ryzen-ai-max-plus-395",
+      "name": "AMD Ryzen AI Max+ 395",
+      "aliases": [
+        "AI Max+ 395",
+        "Strix Halo 395",
+        "AI Max 390"
+      ],
+      "vendor": "AMD",
+      "category": "apu",
+      "platform": "mobile",
+      "series": "Ryzen AI Max (Strix Halo)",
+      "release_year": 2025,
+      "package_id": "amd-fp11-strix-halo",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-strix-halo-ccd",
+        "amd-strix-halo-iod"
+      ],
+      "die_signatures": [
+        "amd-strix-halo-ccdx2+amd-strix-halo-iodx1"
+      ]
+    },
+    {
+      "id": "amd-ryzen-ai-max-385",
+      "name": "AMD Ryzen AI Max 385",
+      "aliases": [
+        "AI Max 385",
+        "Strix Halo 385"
+      ],
+      "vendor": "AMD",
+      "category": "apu",
+      "platform": "mobile",
+      "series": "Ryzen AI Max (Strix Halo)",
+      "release_year": 2025,
+      "package_id": "amd-fp11-strix-halo",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-strix-halo-ccd",
+        "amd-strix-halo-iod"
+      ],
+      "die_signatures": [
+        "amd-strix-halo-ccdx1+amd-strix-halo-iodx1"
+      ]
+    },
+    {
+      "id": "amd-ryzen-7-4800h",
+      "name": "AMD Ryzen 7 4800H / 5700U / Ryzen 5 5500U",
+      "aliases": [
+        "4800H",
+        "4600H",
+        "4700U",
+        "5700U",
+        "5500U",
+        "5300U"
+      ],
+      "vendor": "AMD",
+      "category": "apu",
+      "platform": "mobile",
+      "series": "Ryzen 4000 / 5000U (Renoir / Lucienne)",
+      "release_year": 2020,
+      "package_id": "amd-fp7-fp8-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-renoir"
+      ],
+      "die_signatures": [
+        "amd-renoirx1"
+      ]
+    },
+    {
+      "id": "amd-ryzen-5-7520u",
+      "name": "AMD Ryzen 5 7520U / Ryzen 3 7320U",
+      "aliases": [
+        "7520U",
+        "7320U",
+        "7220U"
+      ],
+      "vendor": "AMD",
+      "category": "apu",
+      "platform": "mobile",
+      "series": "Ryzen 7020 (Mendocino)",
+      "release_year": 2022,
+      "package_id": "amd-fp7-fp8-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-mendocino"
+      ],
+      "die_signatures": [
+        "amd-mendocinox1"
+      ]
+    },
+    {
+      "id": "amd-ryzen-5-7540u",
+      "name": "AMD Ryzen 5 7540U",
+      "aliases": [
+        "7540U",
+        "R5 7540U"
+      ],
+      "vendor": "AMD",
+      "category": "apu",
+      "platform": "mobile",
+      "series": "Ryzen 7040 Mobile",
+      "release_year": 2023,
+      "package_id": "amd-fp7-fp8-mobile",
+      "has_ihs": false,
+      "is_mixed_die": true,
+      "die_ids": [
+        "amd-phoenix",
+        "amd-phoenix2"
+      ],
+      "die_signatures": [
+        "amd-phoenixx1",
+        "amd-phoenix2x1"
+      ]
+    },
+    {
+      "id": "amd-ryzen-ai-7-350",
+      "name": "AMD Ryzen AI 7 350 / AI 5 340",
+      "aliases": [
+        "AI 7 350",
+        "AI 5 340",
+        "AI 7 450"
+      ],
+      "vendor": "AMD",
+      "category": "apu",
+      "platform": "mobile",
+      "series": "Ryzen AI 300 / 400 (Krackan Point / Gorgon Point)",
+      "release_year": 2025,
+      "package_id": "amd-fp7-fp8-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-krackan-point"
+      ],
+      "die_signatures": [
+        "amd-krackan-pointx1"
+      ]
+    },
+    {
+      "id": "amd-ryzen-ai-9-hx-475",
+      "name": "AMD Ryzen AI 9 HX 475 / HX 470 / AI 9 465",
+      "aliases": [
+        "HX 475",
+        "HX 470",
+        "AI 9 465",
+        "Gorgon Point"
+      ],
+      "vendor": "AMD",
+      "category": "apu",
+      "platform": "mobile",
+      "series": "Ryzen AI 400 (Gorgon Point)",
+      "release_year": 2026,
+      "package_id": "amd-fp7-fp8-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-strix-point"
+      ],
+      "die_signatures": [
+        "amd-strix-pointx1"
+      ]
+    },
+    {
+      "id": "amd-ryzen-ai-7-450g",
+      "name": "AMD Ryzen AI 7 450G / AI 5 440G",
+      "aliases": [
+        "450G",
+        "440G",
+        "435G",
+        "AI 7 450G"
+      ],
+      "vendor": "AMD",
+      "category": "apu",
+      "platform": "desktop",
+      "series": "Ryzen AI 400G (Gorgon Point AM5)",
+      "release_year": 2026,
+      "package_id": "amd-am5",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-krackan-point"
+      ],
+      "die_signatures": [
+        "amd-krackan-pointx1"
+      ]
+    },
+    {
+      "id": "intel-core-i7-6700k",
+      "name": "Intel Core i7-6700K / i5-6600K",
+      "aliases": [
+        "6700K",
+        "i7-6700K",
+        "6600K",
+        "i5-6600K",
+        "6500",
+        "6400"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "6th Gen Core (Skylake-S)",
+      "release_year": 2015,
+      "package_id": "intel-lga1151",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-skl-s-4p2"
+      ],
+      "die_signatures": [
+        "intel-skl-s-4p2x1"
+      ]
+    },
+    {
+      "id": "intel-core-i3-6100",
+      "name": "Intel Core i3-6100 / i3-6300",
+      "aliases": [
+        "6100",
+        "i3-6100",
+        "6300"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "6th Gen Core (Skylake-S)",
+      "release_year": 2015,
+      "package_id": "intel-lga1151",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-skl-s-2p2"
+      ],
+      "die_signatures": [
+        "intel-skl-s-2p2x1"
+      ]
+    },
+    {
+      "id": "intel-pentium-g4400",
+      "name": "Intel Pentium G4400",
+      "aliases": [
+        "G4400",
+        "Pentium G4400"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "6th Gen Pentium (Skylake-S)",
+      "release_year": 2015,
+      "package_id": "intel-lga1151",
+      "has_ihs": true,
+      "is_mixed_die": true,
+      "die_ids": [
+        "intel-skl-s-2p2",
+        "intel-skl-s-4p2"
+      ],
+      "die_signatures": [
+        "intel-skl-s-2p2x1",
+        "intel-skl-s-4p2x1"
+      ]
+    },
+    {
+      "id": "intel-core-i7-7700k",
+      "name": "Intel Core i7-7700K / i5-7600K",
+      "aliases": [
+        "7700K",
+        "i7-7700K",
+        "7700",
+        "7600K",
+        "7500",
+        "7400"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "7th Gen Core (Kaby Lake-S)",
+      "release_year": 2017,
+      "package_id": "intel-lga1151",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-kbl-s-4p2"
+      ],
+      "die_signatures": [
+        "intel-kbl-s-4p2x1"
+      ]
+    },
+    {
+      "id": "intel-core-i7-8700k",
+      "name": "Intel Core i7-8700K / 8700 / 8086K",
+      "aliases": [
+        "8700K",
+        "i7-8700K",
+        "8700",
+        "8086K"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "8th Gen Core (Coffee Lake-S)",
+      "release_year": 2017,
+      "package_id": "intel-lga1151",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-cfl-s-6p2-u0"
+      ],
+      "die_signatures": [
+        "intel-cfl-s-6p2-u0x1"
+      ]
+    },
+    {
+      "id": "intel-core-i5-8600k",
+      "name": "Intel Core i5-8600K / i5-8400",
+      "aliases": [
+        "8600K",
+        "i5-8600K",
+        "8400",
+        "i5-8400",
+        "8500"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "8th Gen Core (Coffee Lake-S)",
+      "release_year": 2017,
+      "package_id": "intel-lga1151",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-cfl-s-6p2-u0"
+      ],
+      "die_signatures": [
+        "intel-cfl-s-6p2-u0x1"
+      ]
+    },
+    {
+      "id": "intel-core-i3-8100",
+      "name": "Intel Core i3-8100",
+      "aliases": [
+        "8100",
+        "i3-8100"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "8th Gen Core (Coffee Lake-S)",
+      "release_year": 2017,
+      "package_id": "intel-lga1151",
+      "has_ihs": true,
+      "is_mixed_die": true,
+      "die_ids": [
+        "intel-kbl-s-4p2",
+        "intel-cfl-s-6p2-u0"
+      ],
+      "die_signatures": [
+        "intel-kbl-s-4p2x1",
+        "intel-cfl-s-6p2-u0x1"
+      ]
+    },
+    {
+      "id": "intel-core-i9-9900k",
+      "name": "Intel Core i9-9900K / 9900KS",
+      "aliases": [
+        "9900K",
+        "i9-9900K",
+        "9900KF",
+        "9900KS"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "9th Gen Core (Coffee Lake Refresh)",
+      "release_year": 2018,
+      "package_id": "intel-lga1151",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-cfl-s-8p2-p0r0"
+      ],
+      "die_signatures": [
+        "intel-cfl-s-8p2-p0r0x1"
+      ]
+    },
+    {
+      "id": "intel-core-i7-9700k",
+      "name": "Intel Core i7-9700K / 9700",
+      "aliases": [
+        "9700K",
+        "i7-9700K",
+        "9700KF",
+        "9700"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "9th Gen Core (Coffee Lake Refresh)",
+      "release_year": 2018,
+      "package_id": "intel-lga1151",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-cfl-s-8p2-p0r0"
+      ],
+      "die_signatures": [
+        "intel-cfl-s-8p2-p0r0x1"
+      ]
+    },
+    {
+      "id": "intel-core-i5-9600k",
+      "name": "Intel Core i5-9600K / 9600KF",
+      "aliases": [
+        "9600K",
+        "i5-9600K",
+        "9600KF"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "9th Gen Core (Coffee Lake Refresh)",
+      "release_year": 2018,
+      "package_id": "intel-lga1151",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-cfl-s-8p2-p0r0"
+      ],
+      "die_signatures": [
+        "intel-cfl-s-8p2-p0r0x1"
+      ]
+    },
+    {
+      "id": "intel-core-i5-9500f",
+      "name": "Intel Core i5-9500F",
+      "aliases": [
+        "9500F",
+        "i5-9500F"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "9th Gen Core (Coffee Lake Refresh)",
+      "release_year": 2019,
+      "package_id": "intel-lga1151",
+      "has_ihs": true,
+      "is_mixed_die": true,
+      "die_ids": [
+        "intel-cfl-s-6p2-u0",
+        "intel-cfl-s-8p2-p0r0"
+      ],
+      "die_signatures": [
+        "intel-cfl-s-6p2-u0x1",
+        "intel-cfl-s-8p2-p0r0x1"
+      ]
+    },
+    {
+      "id": "intel-core-i5-9400",
+      "name": "Intel Core i5-9400 / 9400F",
+      "aliases": [
+        "9400F",
+        "i5-9400F",
+        "9400",
+        "i5-9400"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "9th Gen Core (Coffee Lake Refresh)",
+      "release_year": 2019,
+      "package_id": "intel-lga1151",
+      "has_ihs": true,
+      "is_mixed_die": true,
+      "die_ids": [
+        "intel-cfl-s-6p2-u0",
+        "intel-cfl-s-8p2-p0r0"
+      ],
+      "die_signatures": [
+        "intel-cfl-s-6p2-u0x1",
+        "intel-cfl-s-8p2-p0r0x1"
+      ]
+    },
+    {
+      "id": "intel-core-i3-9100f",
+      "name": "Intel Core i3-9100F",
+      "aliases": [
+        "9100F",
+        "i3-9100F",
+        "9100"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "9th Gen Core (Coffee Lake Refresh)",
+      "release_year": 2019,
+      "package_id": "intel-lga1151",
+      "has_ihs": true,
+      "is_mixed_die": true,
+      "die_ids": [
+        "intel-kbl-s-4p2",
+        "intel-cfl-s-6p2-u0"
+      ],
+      "die_signatures": [
+        "intel-kbl-s-4p2x1",
+        "intel-cfl-s-6p2-u0x1"
+      ]
+    },
+    {
+      "id": "intel-core-i9-10900k",
+      "name": "Intel Core i9-10900K / 10850K",
+      "aliases": [
+        "10900K",
+        "i9-10900K",
+        "10900KF",
+        "10850K"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "10th Gen Core (Comet Lake-S)",
+      "release_year": 2020,
+      "package_id": "intel-lga1200",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-cml-s-10p2-q0"
+      ],
+      "die_signatures": [
+        "intel-cml-s-10p2-q0x1"
+      ]
+    },
+    {
+      "id": "intel-core-i7-10700k",
+      "name": "Intel Core i7-10700K / 10700",
+      "aliases": [
+        "10700K",
+        "i7-10700K",
+        "10700KF",
+        "10700",
+        "10700F"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "10th Gen Core (Comet Lake-S)",
+      "release_year": 2020,
+      "package_id": "intel-lga1200",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-cml-s-10p2-q0"
+      ],
+      "die_signatures": [
+        "intel-cml-s-10p2-q0x1"
+      ]
+    },
+    {
+      "id": "intel-core-i5-10600k",
+      "name": "Intel Core i5-10600K / 10600KF",
+      "aliases": [
+        "10600K",
+        "i5-10600K",
+        "10600KF"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "10th Gen Core (Comet Lake-S)",
+      "release_year": 2020,
+      "package_id": "intel-lga1200",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-cml-s-10p2-q0"
+      ],
+      "die_signatures": [
+        "intel-cml-s-10p2-q0x1"
+      ]
+    },
+    {
+      "id": "intel-core-i5-10500",
+      "name": "Intel Core i5-10500 / i5-10600 (Non-K)",
+      "aliases": [
+        "10500",
+        "i5-10500",
+        "10600"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "10th Gen Core (Comet Lake-S)",
+      "release_year": 2020,
+      "package_id": "intel-lga1200",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-cml-s-6p2-g1"
+      ],
+      "die_signatures": [
+        "intel-cml-s-6p2-g1x1"
+      ]
+    },
+    {
+      "id": "intel-core-i5-10400",
+      "name": "Intel Core i5-10400 / 10400F",
+      "aliases": [
+        "10400",
+        "10400F",
+        "i5-10400",
+        "i5-10400F"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "10th Gen Core (Comet Lake-S)",
+      "release_year": 2020,
+      "package_id": "intel-lga1200",
+      "has_ihs": true,
+      "is_mixed_die": true,
+      "die_ids": [
+        "intel-cml-s-6p2-g1",
+        "intel-cml-s-10p2-q0"
+      ],
+      "die_signatures": [
+        "intel-cml-s-6p2-g1x1",
+        "intel-cml-s-10p2-q0x1"
+      ]
+    },
+    {
+      "id": "intel-core-i3-10100",
+      "name": "Intel Core i3-10100 / 10105 / 10100F",
+      "aliases": [
+        "10100",
+        "10100F",
+        "10105",
+        "10105F"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "10th Gen Core (Comet Lake-S)",
+      "release_year": 2020,
+      "package_id": "intel-lga1200",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-cml-s-6p2-g1"
+      ],
+      "die_signatures": [
+        "intel-cml-s-6p2-g1x1"
+      ]
+    },
+    {
+      "id": "intel-core-i9-11900k",
+      "name": "Intel Core i9-11900K / i7-11700K",
+      "aliases": [
+        "11900K",
+        "i9-11900K",
+        "11700K",
+        "i7-11700K",
+        "11700"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "11th Gen Core (Rocket Lake-S)",
+      "release_year": 2021,
+      "package_id": "intel-lga1200",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-rkl-s-8p1-b0"
+      ],
+      "die_signatures": [
+        "intel-rkl-s-8p1-b0x1"
+      ]
+    },
+    {
+      "id": "intel-core-i5-11400",
+      "name": "Intel Core i5-11400 / 11400F / 11600K",
+      "aliases": [
+        "11400",
+        "11400F",
+        "i5-11400F",
+        "11600K",
+        "11500"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "11th Gen Core (Rocket Lake-S)",
+      "release_year": 2021,
+      "package_id": "intel-lga1200",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-rkl-s-8p1-b0"
+      ],
+      "die_signatures": [
+        "intel-rkl-s-8p1-b0x1"
+      ]
+    },
+    {
+      "id": "intel-core-i7-1065g7",
+      "name": "Intel Core i7-1065G7 / i5-1035G7",
+      "aliases": [
+        "1065G7",
+        "1035G7",
+        "1035G1",
+        "1005G1"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "mobile",
+      "series": "10th Gen Core Mobile (Ice Lake-U)",
+      "release_year": 2019,
+      "package_id": "intel-bga-mobile-monolithic",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-icl-u-4p2"
+      ],
+      "die_signatures": [
+        "intel-icl-u-4p2x1"
+      ]
+    },
+    {
+      "id": "intel-core-i7-1165g7",
+      "name": "Intel Core i7-1165G7 / 1185G7 / i5-1135G7",
+      "aliases": [
+        "1165G7",
+        "1185G7",
+        "1135G7",
+        "11370H",
+        "11300H"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "mobile",
+      "series": "11th Gen Core Mobile (Tiger Lake-UP3 / H35)",
+      "release_year": 2020,
+      "package_id": "intel-bga-mobile-monolithic",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-tgl-up3-4c"
+      ],
+      "die_signatures": [
+        "intel-tgl-up3-4cx1"
+      ]
+    },
+    {
+      "id": "intel-core-i7-11800h",
+      "name": "Intel Core i7-11800H / i9-11980HK / i5-11400H",
+      "aliases": [
+        "11800H",
+        "11900H",
+        "11980HK",
+        "11400H"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "mobile",
+      "series": "11th Gen Core Mobile H (Tiger Lake-H45)",
+      "release_year": 2021,
+      "package_id": "intel-bga-mobile-monolithic",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-tgl-h45-8c"
+      ],
+      "die_signatures": [
+        "intel-tgl-h45-8cx1"
+      ]
+    },
+    {
+      "id": "intel-core-i9-12900k",
+      "name": "Intel Core i9-12900K / 12900KS",
+      "aliases": [
+        "i9-12900K",
+        "12900K",
+        "12900KF",
+        "12900KS"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "12th Gen Core (Alder Lake-S)",
+      "release_year": 2021,
+      "package_id": "intel-lga1700",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-adl-s-c0"
+      ],
+      "die_signatures": [
+        "intel-adl-s-c0x1"
+      ]
+    },
+    {
+      "id": "intel-core-i7-12700k",
+      "name": "Intel Core i7-12700K / 12700",
+      "aliases": [
+        "i7-12700K",
+        "12700K",
+        "12700KF",
+        "12700",
+        "12700F"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "12th Gen Core (Alder Lake-S)",
+      "release_year": 2021,
+      "package_id": "intel-lga1700",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-adl-s-c0"
+      ],
+      "die_signatures": [
+        "intel-adl-s-c0x1"
+      ]
+    },
+    {
+      "id": "intel-core-i5-12600k",
+      "name": "Intel Core i5-12600K / 12600KF",
+      "aliases": [
+        "i5-12600K",
+        "12600K",
+        "12600KF"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "12th Gen Core (Alder Lake-S)",
+      "release_year": 2021,
+      "package_id": "intel-lga1700",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-adl-s-c0"
+      ],
+      "die_signatures": [
+        "intel-adl-s-c0x1"
+      ]
+    },
+    {
+      "id": "intel-core-i5-12400",
+      "name": "Intel Core i5-12400 / 12400F",
+      "aliases": [
+        "i5-12400",
+        "12400",
+        "12400F",
+        "i5-12400F"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "12th Gen Core (Alder Lake-S)",
+      "release_year": 2022,
+      "package_id": "intel-lga1700",
+      "has_ihs": true,
+      "is_mixed_die": true,
+      "die_ids": [
+        "intel-adl-s-h0",
+        "intel-adl-s-c0"
+      ],
+      "die_signatures": [
+        "intel-adl-s-h0x1",
+        "intel-adl-s-c0x1"
+      ]
+    },
+    {
+      "id": "intel-core-i3-12100",
+      "name": "Intel Core i3-12100 / 12100F",
+      "aliases": [
+        "i3-12100",
+        "12100",
+        "12100F"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "12th Gen Core (Alder Lake-S)",
+      "release_year": 2022,
+      "package_id": "intel-lga1700",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-adl-s-h0"
+      ],
+      "die_signatures": [
+        "intel-adl-s-h0x1"
+      ]
+    },
+    {
+      "id": "intel-core-i9-13900k",
+      "name": "Intel Core i9-13900K / 13900KS",
+      "aliases": [
+        "i9-13900K",
+        "13900K",
+        "13900KF",
+        "13900KS"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "13th Gen Core (Raptor Lake-S)",
+      "release_year": 2022,
+      "package_id": "intel-lga1700",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-rpl-s-b0"
+      ],
+      "die_signatures": [
+        "intel-rpl-s-b0x1"
+      ]
+    },
+    {
+      "id": "intel-core-i7-13700k",
+      "name": "Intel Core i7-13700K / 13700",
+      "aliases": [
+        "i7-13700K",
+        "13700K",
+        "13700KF",
+        "13700"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "13th Gen Core (Raptor Lake-S)",
+      "release_year": 2022,
+      "package_id": "intel-lga1700",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-rpl-s-b0"
+      ],
+      "die_signatures": [
+        "intel-rpl-s-b0x1"
+      ]
+    },
+    {
+      "id": "intel-core-i5-13600k",
+      "name": "Intel Core i5-13600K / 13600KF",
+      "aliases": [
+        "i5-13600K",
+        "13600K",
+        "13600KF"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "13th Gen Core (Raptor Lake-S)",
+      "release_year": 2022,
+      "package_id": "intel-lga1700",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-rpl-s-b0"
+      ],
+      "die_signatures": [
+        "intel-rpl-s-b0x1"
+      ]
+    },
+    {
+      "id": "intel-core-i5-13500",
+      "name": "Intel Core i5-13500",
+      "aliases": [
+        "i5-13500",
+        "13500"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "13th Gen Core (Raptor Lake-S)",
+      "release_year": 2023,
+      "package_id": "intel-lga1700",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-adl-s-c0"
+      ],
+      "die_signatures": [
+        "intel-adl-s-c0x1"
+      ]
+    },
+    {
+      "id": "intel-core-i5-13400",
+      "name": "Intel Core i5-13400 / 13400F",
+      "aliases": [
+        "i5-13400",
+        "13400",
+        "13400F",
+        "i5-13400F"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "13th Gen Core (Raptor Lake-S)",
+      "release_year": 2023,
+      "package_id": "intel-lga1700",
+      "has_ihs": true,
+      "is_mixed_die": true,
+      "die_ids": [
+        "intel-adl-s-c0",
+        "intel-rpl-s-b0"
+      ],
+      "die_signatures": [
+        "intel-adl-s-c0x1",
+        "intel-rpl-s-b0x1"
+      ]
+    },
+    {
+      "id": "intel-core-i3-13100",
+      "name": "Intel Core i3-13100 / 13100F",
+      "aliases": [
+        "i3-13100",
+        "13100",
+        "13100F"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "13th Gen Core (Raptor Lake-S)",
+      "release_year": 2023,
+      "package_id": "intel-lga1700",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-adl-s-h0"
+      ],
+      "die_signatures": [
+        "intel-adl-s-h0x1"
+      ]
+    },
+    {
+      "id": "intel-core-i9-14900k",
+      "name": "Intel Core i9-14900K / 14900KS",
+      "aliases": [
+        "i9-14900K",
+        "14900K",
+        "14900KF",
+        "14900KS"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "14th Gen Core (Raptor Lake Refresh)",
+      "release_year": 2023,
+      "package_id": "intel-lga1700",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-rpl-s-b0"
+      ],
+      "die_signatures": [
+        "intel-rpl-s-b0x1"
+      ]
+    },
+    {
+      "id": "intel-core-i7-14700k",
+      "name": "Intel Core i7-14700K / 14700KF",
+      "aliases": [
+        "i7-14700K",
+        "14700K",
+        "14700KF",
+        "14700"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "14th Gen Core (Raptor Lake Refresh)",
+      "release_year": 2023,
+      "package_id": "intel-lga1700",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-rpl-s-b0"
+      ],
+      "die_signatures": [
+        "intel-rpl-s-b0x1"
+      ]
+    },
+    {
+      "id": "intel-core-i5-14600k",
+      "name": "Intel Core i5-14600K / 14600KF",
+      "aliases": [
+        "i5-14600K",
+        "14600K",
+        "14600KF"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "14th Gen Core (Raptor Lake Refresh)",
+      "release_year": 2023,
+      "package_id": "intel-lga1700",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-rpl-s-b0"
+      ],
+      "die_signatures": [
+        "intel-rpl-s-b0x1"
+      ]
+    },
+    {
+      "id": "intel-core-i5-14500",
+      "name": "Intel Core i5-14500",
+      "aliases": [
+        "i5-14500",
+        "14500"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "14th Gen Core (Raptor Lake Refresh)",
+      "release_year": 2024,
+      "package_id": "intel-lga1700",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-adl-s-c0"
+      ],
+      "die_signatures": [
+        "intel-adl-s-c0x1"
+      ]
+    },
+    {
+      "id": "intel-core-i5-14400",
+      "name": "Intel Core i5-14400 / 14400F",
+      "aliases": [
+        "i5-14400",
+        "14400",
+        "14400F",
+        "i5-14400F"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "14th Gen Core (Raptor Lake Refresh)",
+      "release_year": 2024,
+      "package_id": "intel-lga1700",
+      "has_ihs": true,
+      "is_mixed_die": true,
+      "die_ids": [
+        "intel-adl-s-c0",
+        "intel-rpl-s-b0"
+      ],
+      "die_signatures": [
+        "intel-adl-s-c0x1",
+        "intel-rpl-s-b0x1"
+      ]
+    },
+    {
+      "id": "intel-core-i3-14100",
+      "name": "Intel Core i3-14100 / 14100F",
+      "aliases": [
+        "i3-14100",
+        "14100",
+        "14100F"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "14th Gen Core (Raptor Lake Refresh)",
+      "release_year": 2024,
+      "package_id": "intel-lga1700",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-adl-s-h0"
+      ],
+      "die_signatures": [
+        "intel-adl-s-h0x1"
+      ]
+    },
+    {
+      "id": "intel-core-ultra-9-285k",
+      "name": "Intel Core Ultra 9 285K",
+      "aliases": [
+        "285K",
+        "Ultra 9 285K"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "Core Ultra 200S (Arrow Lake-S)",
+      "release_year": 2024,
+      "package_id": "intel-lga1851",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-arl-s-compute-8p16e",
+        "intel-arl-s-soc",
+        "intel-arl-s-gpu",
+        "intel-arl-s-ioe"
+      ],
+      "die_signatures": [
+        "intel-arl-s-compute-8p16ex1+intel-arl-s-gpux1+intel-arl-s-ioex1+intel-arl-s-socx1"
+      ]
+    },
+    {
+      "id": "intel-core-ultra-7-265k",
+      "name": "Intel Core Ultra 7 265K / 265KF",
+      "aliases": [
+        "265K",
+        "265KF",
+        "Ultra 7 265K"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "Core Ultra 200S (Arrow Lake-S)",
+      "release_year": 2024,
+      "package_id": "intel-lga1851",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-arl-s-compute-8p16e",
+        "intel-arl-s-soc",
+        "intel-arl-s-gpu",
+        "intel-arl-s-ioe"
+      ],
+      "die_signatures": [
+        "intel-arl-s-compute-8p16ex1+intel-arl-s-gpux1+intel-arl-s-ioex1+intel-arl-s-socx1"
+      ]
+    },
+    {
+      "id": "intel-core-ultra-5-245k",
+      "name": "Intel Core Ultra 5 245K / 245KF",
+      "aliases": [
+        "245K",
+        "245KF",
+        "Ultra 5 245K"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "Core Ultra 200S (Arrow Lake-S)",
+      "release_year": 2024,
+      "package_id": "intel-lga1851",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-arl-s-compute-8p16e",
+        "intel-arl-s-soc",
+        "intel-arl-s-gpu",
+        "intel-arl-s-ioe"
+      ],
+      "die_signatures": [
+        "intel-arl-s-compute-8p16ex1+intel-arl-s-gpux1+intel-arl-s-ioex1+intel-arl-s-socx1"
+      ]
+    },
+    {
+      "id": "intel-core-i9-12900hx",
+      "name": "Intel Core i9-12900HX",
+      "aliases": [
+        "12900HX",
+        "i9-12900HX",
+        "12800HX"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "mobile",
+      "series": "12th Gen Core Mobile HX",
+      "release_year": 2022,
+      "package_id": "intel-bga1964-hx",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-adl-s-c0"
+      ],
+      "die_signatures": [
+        "intel-adl-s-c0x1"
+      ]
+    },
+    {
+      "id": "intel-core-i9-13980hx",
+      "name": "Intel Core i9-13980HX / 13900HX",
+      "aliases": [
+        "13980HX",
+        "13950HX",
+        "13900HX",
+        "13700HX"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "mobile",
+      "series": "13th Gen Core Mobile HX",
+      "release_year": 2023,
+      "package_id": "intel-bga1964-hx",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-rpl-s-b0"
+      ],
+      "die_signatures": [
+        "intel-rpl-s-b0x1"
+      ]
+    },
+    {
+      "id": "intel-core-i9-14900hx",
+      "name": "Intel Core i9-14900HX / i7-14700HX",
+      "aliases": [
+        "14900HX",
+        "14700HX",
+        "14650HX"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "mobile",
+      "series": "14th Gen Core Mobile HX",
+      "release_year": 2024,
+      "package_id": "intel-bga1964-hx",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-rpl-s-b0"
+      ],
+      "die_signatures": [
+        "intel-rpl-s-b0x1"
+      ]
+    },
+    {
+      "id": "intel-core-i7-12700h",
+      "name": "Intel Core i7-12700H / i9-12900H",
+      "aliases": [
+        "12700H",
+        "12900H",
+        "12500H",
+        "12800H"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "mobile",
+      "series": "12th Gen Core Mobile H (Alder Lake-P)",
+      "release_year": 2022,
+      "package_id": "intel-bga1744-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-adl-p-6p8e",
+        "intel-adl-pch-p"
+      ],
+      "die_signatures": [
+        "intel-adl-p-6p8ex1+intel-adl-pch-px1"
+      ]
+    },
+    {
+      "id": "intel-core-i7-13700h",
+      "name": "Intel Core i7-13700H / i9-13900H",
+      "aliases": [
+        "13700H",
+        "13900H",
+        "13500H",
+        "13620H"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "mobile",
+      "series": "13th Gen Core Mobile H (Raptor Lake-H)",
+      "release_year": 2023,
+      "package_id": "intel-bga1744-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-adl-p-6p8e",
+        "intel-adl-pch-p"
+      ],
+      "die_signatures": [
+        "intel-adl-p-6p8ex1+intel-adl-pch-px1"
+      ]
+    },
+    {
+      "id": "intel-core-ultra-7-155h",
+      "name": "Intel Core Ultra 7 155H / Ultra 9 185H",
+      "aliases": [
+        "155H",
+        "165H",
+        "185H",
+        "125H"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "mobile",
+      "series": "Core Ultra 100H (Meteor Lake)",
+      "release_year": 2023,
+      "package_id": "intel-foveros-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-mtl-compute",
+        "intel-mtl-soc",
+        "intel-mtl-gpu",
+        "intel-mtl-ioe"
+      ],
+      "die_signatures": [
+        "intel-mtl-computex1+intel-mtl-gpux1+intel-mtl-ioex1+intel-mtl-socx1"
+      ]
+    },
+    {
+      "id": "intel-core-ultra-7-258v",
+      "name": "Intel Core Ultra 7 258V / Ultra 9 288V",
+      "aliases": [
+        "258V",
+        "256V",
+        "268V",
+        "288V",
+        "226V"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "mobile",
+      "series": "Core Ultra 200V (Lunar Lake)",
+      "release_year": 2024,
+      "package_id": "intel-bga2833-lunar-lake",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-lnl-compute",
+        "intel-lnl-pct"
+      ],
+      "die_signatures": [
+        "intel-lnl-computex1+intel-lnl-pctx1"
+      ]
+    },
+    {
+      "id": "intel-core-ultra-7-270k-plus",
+      "name": "Intel Core Ultra 7 270K Plus / Ultra 5 250K Plus",
+      "aliases": [
+        "270K Plus",
+        "270KF Plus",
+        "250K Plus",
+        "250KF Plus"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "desktop",
+      "series": "Core Ultra 200S Plus (Arrow Lake-S Refresh)",
+      "release_year": 2026,
+      "package_id": "intel-lga1851",
+      "has_ihs": true,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-arl-s-compute-8p16e",
+        "intel-arl-s-soc",
+        "intel-arl-s-gpu",
+        "intel-arl-s-ioe"
+      ],
+      "die_signatures": [
+        "intel-arl-s-compute-8p16ex1+intel-arl-s-gpux1+intel-arl-s-ioex1+intel-arl-s-socx1"
+      ]
+    },
+    {
+      "id": "intel-core-ultra-9-285hx",
+      "name": "Intel Core Ultra 9 285HX / 290HX Plus / Ultra 7 275HX",
+      "aliases": [
+        "285HX",
+        "290HX Plus",
+        "275HX",
+        "270HX Plus",
+        "255HX"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "mobile",
+      "series": "Core Ultra 200HX / 200HX Plus (Arrow Lake-HX)",
+      "release_year": 2025,
+      "package_id": "intel-foveros-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-arl-s-compute-8p16e",
+        "intel-arl-s-soc",
+        "intel-arl-s-gpu",
+        "intel-arl-s-ioe"
+      ],
+      "die_signatures": [
+        "intel-arl-s-compute-8p16ex1+intel-arl-s-gpux1+intel-arl-s-ioex1+intel-arl-s-socx1"
+      ]
+    },
+    {
+      "id": "intel-core-ultra-x9-388h",
+      "name": "Intel Core Ultra X9 388H / X7 358H (12-Xe3)",
+      "aliases": [
+        "X9 388H",
+        "X9 378H",
+        "X7 368H",
+        "X7 358H"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "mobile",
+      "series": "Core Ultra 300 (Panther Lake)",
+      "release_year": 2026,
+      "package_id": "intel-foveros-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-ptl-compute-16c",
+        "intel-ptl-gpu-12xe3",
+        "intel-ptl-io"
+      ],
+      "die_signatures": [
+        "intel-ptl-compute-16cx1+intel-ptl-gpu-12xe3x1+intel-ptl-iox1"
+      ]
+    },
+    {
+      "id": "intel-core-ultra-9-386h",
+      "name": "Intel Core Ultra 9 386H / Ultra 7 356H (4-Xe3)",
+      "aliases": [
+        "386H",
+        "366H",
+        "356H"
+      ],
+      "vendor": "Intel",
+      "category": "cpu",
+      "platform": "mobile",
+      "series": "Core Ultra 300 (Panther Lake)",
+      "release_year": 2026,
+      "package_id": "intel-foveros-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-ptl-compute-16c",
+        "intel-ptl-gpu-4xe3",
+        "intel-ptl-io"
+      ],
+      "die_signatures": [
+        "intel-ptl-compute-16cx1+intel-ptl-gpu-4xe3x1+intel-ptl-iox1"
+      ]
+    },
+    {
+      "id": "amd-rx-480",
+      "name": "Radeon RX 480",
+      "aliases": [
+        "RX 480",
+        "480"
+      ],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 400",
+      "release_year": 2016,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-polaris10"
+      ],
+      "die_signatures": [
+        "amd-polaris10x1"
+      ]
+    },
+    {
+      "id": "amd-rx-470",
+      "name": "Radeon RX 470 / RX 470D",
+      "aliases": [
+        "RX 470",
+        "RX 470D",
+        "470"
+      ],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 400",
+      "release_year": 2016,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-polaris10"
+      ],
+      "die_signatures": [
+        "amd-polaris10x1"
+      ]
+    },
+    {
+      "id": "amd-rx-460",
+      "name": "Radeon RX 460",
+      "aliases": [
+        "RX 460",
+        "460"
+      ],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 400",
+      "release_year": 2016,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-polaris11"
+      ],
+      "die_signatures": [
+        "amd-polaris11x1"
+      ]
+    },
+    {
+      "id": "amd-rx-590",
+      "name": "Radeon RX 590",
+      "aliases": [
+        "RX 590",
+        "590"
+      ],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 500",
+      "release_year": 2018,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-polaris30"
+      ],
+      "die_signatures": [
+        "amd-polaris30x1"
+      ]
+    },
+    {
+      "id": "amd-rx-590-gme",
+      "name": "Radeon RX 590 GME",
+      "aliases": [
+        "RX 590 GME",
+        "590GME"
+      ],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 500",
+      "release_year": 2020,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-polaris20"
+      ],
+      "die_signatures": [
+        "amd-polaris20x1"
+      ]
+    },
+    {
+      "id": "amd-rx-580",
+      "name": "Radeon RX 580 / RX 580 2048SP",
+      "aliases": [
+        "RX 580",
+        "580",
+        "RX 580 2048SP"
+      ],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 500",
+      "release_year": 2017,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-polaris20"
+      ],
+      "die_signatures": [
+        "amd-polaris20x1"
+      ]
+    },
+    {
+      "id": "amd-rx-570",
+      "name": "Radeon RX 570",
+      "aliases": [
+        "RX 570",
+        "570"
+      ],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 500",
+      "release_year": 2017,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-polaris20"
+      ],
+      "die_signatures": [
+        "amd-polaris20x1"
+      ]
+    },
+    {
+      "id": "amd-rx-560-xt",
+      "name": "Radeon RX 560 XT",
+      "aliases": [
+        "RX 560 XT"
+      ],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 500",
+      "release_year": 2019,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-polaris10"
+      ],
+      "die_signatures": [
+        "amd-polaris10x1"
+      ]
+    },
+    {
+      "id": "amd-rx-560",
+      "name": "Radeon RX 560 / RX 560D",
+      "aliases": [
+        "RX 560",
+        "560",
+        "RX 560D"
+      ],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 500",
+      "release_year": 2017,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-polaris21"
+      ],
+      "die_signatures": [
+        "amd-polaris21x1"
+      ]
+    },
+    {
+      "id": "amd-rx-550",
+      "name": "Radeon RX 550",
+      "aliases": [
+        "RX 550",
+        "550",
+        "RX 550 640SP"
+      ],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 500",
+      "release_year": 2017,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": true,
+      "die_ids": [
+        "amd-polaris12",
+        "amd-polaris21"
+      ],
+      "die_signatures": [
+        "amd-polaris12x1",
+        "amd-polaris21x1"
+      ]
+    },
+    {
+      "id": "amd-rx-vega-64",
+      "name": "Radeon RX Vega 64 / Vega 56",
+      "aliases": [
+        "Vega 64",
+        "Vega 56",
+        "RX Vega 64",
+        "RX Vega 56"
+      ],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX Vega",
+      "release_year": 2017,
+      "package_id": "gpu-hbm-interposer",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-vega10"
+      ],
+      "die_signatures": [
+        "amd-vega10x1"
+      ]
+    },
+    {
+      "id": "amd-radeon-vii",
+      "name": "AMD Radeon VII",
+      "aliases": [
+        "Radeon VII",
+        "Radeon 7"
+      ],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX Vega (7nm)",
+      "release_year": 2019,
+      "package_id": "gpu-hbm-interposer",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-vega20"
+      ],
+      "die_signatures": [
+        "amd-vega20x1"
+      ]
+    },
+    {
+      "id": "amd-rx-5700-xt",
+      "name": "Radeon RX 5700 XT",
+      "aliases": [
+        "RX 5700 XT",
+        "5700XT"
+      ],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 5000",
+      "release_year": 2019,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-navi10"
+      ],
+      "die_signatures": [
+        "amd-navi10x1"
+      ]
+    },
+    {
+      "id": "amd-rx-5700",
+      "name": "Radeon RX 5700",
+      "aliases": [
+        "RX 5700",
+        "5700"
+      ],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 5000",
+      "release_year": 2019,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-navi10"
+      ],
+      "die_signatures": [
+        "amd-navi10x1"
+      ]
+    },
+    {
+      "id": "amd-rx-5600-xt",
+      "name": "Radeon RX 5600 XT",
+      "aliases": [
+        "RX 5600 XT",
+        "5600XT"
+      ],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 5000",
+      "release_year": 2020,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-navi10"
+      ],
+      "die_signatures": [
+        "amd-navi10x1"
+      ]
+    },
+    {
+      "id": "amd-rx-5500-xt",
+      "name": "Radeon RX 5500 XT / RX 5300",
+      "aliases": [
+        "RX 5500 XT",
+        "5500XT",
+        "RX 5300",
+        "RX 5500M"
+      ],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 5000",
+      "release_year": 2019,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-navi14"
+      ],
+      "die_signatures": [
+        "amd-navi14x1"
+      ]
+    },
+    {
+      "id": "amd-rx-6950-xt",
+      "name": "Radeon RX 6950 XT",
+      "aliases": [
+        "RX 6950 XT",
+        "6950XT"
+      ],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 6000",
+      "release_year": 2022,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-navi21"
+      ],
+      "die_signatures": [
+        "amd-navi21x1"
+      ]
+    },
+    {
+      "id": "amd-rx-6900-xt",
+      "name": "Radeon RX 6900 XT",
+      "aliases": [
+        "RX 6900 XT",
+        "6900XT"
+      ],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 6000",
+      "release_year": 2020,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-navi21"
+      ],
+      "die_signatures": [
+        "amd-navi21x1"
+      ]
+    },
+    {
+      "id": "amd-rx-6800-xt",
+      "name": "Radeon RX 6800 XT",
+      "aliases": [
+        "RX 6800 XT",
+        "6800XT"
+      ],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 6000",
+      "release_year": 2020,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-navi21"
+      ],
+      "die_signatures": [
+        "amd-navi21x1"
+      ]
+    },
+    {
+      "id": "amd-rx-6800",
+      "name": "Radeon RX 6800",
+      "aliases": [
+        "RX 6800",
+        "6800"
+      ],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 6000",
+      "release_year": 2020,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-navi21"
+      ],
+      "die_signatures": [
+        "amd-navi21x1"
+      ]
+    },
+    {
+      "id": "amd-rx-6750-xt",
+      "name": "Radeon RX 6750 XT",
+      "aliases": [
+        "RX 6750 XT",
+        "6750XT"
+      ],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 6000",
+      "release_year": 2022,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-navi22"
+      ],
+      "die_signatures": [
+        "amd-navi22x1"
+      ]
+    },
+    {
+      "id": "amd-rx-6700-xt",
+      "name": "Radeon RX 6700 XT",
+      "aliases": [
+        "RX 6700 XT",
+        "6700XT"
+      ],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 6000",
+      "release_year": 2021,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-navi22"
+      ],
+      "die_signatures": [
+        "amd-navi22x1"
+      ]
+    },
+    {
+      "id": "amd-rx-6750-gre",
+      "name": "Radeon RX 6750 GRE (10GB / 12GB)",
+      "aliases": [
+        "RX 6750 GRE",
+        "6750GRE"
+      ],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 6000",
+      "release_year": 2023,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-navi22"
+      ],
+      "die_signatures": [
+        "amd-navi22x1"
+      ]
+    },
+    {
+      "id": "amd-rx-6800m",
+      "name": "Radeon RX 6800M",
+      "aliases": [
+        "RX 6800M"
+      ],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "Radeon RX 6000M",
+      "release_year": 2021,
+      "package_id": "gpu-bga-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-navi22"
+      ],
+      "die_signatures": [
+        "amd-navi22x1"
+      ]
+    },
+    {
+      "id": "amd-rx-6650-xt",
+      "name": "Radeon RX 6650 XT",
+      "aliases": [
+        "RX 6650 XT",
+        "6650XT"
+      ],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 6000",
+      "release_year": 2022,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-navi23"
+      ],
+      "die_signatures": [
+        "amd-navi23x1"
+      ]
+    },
+    {
+      "id": "amd-rx-6600-xt",
+      "name": "Radeon RX 6600 XT",
+      "aliases": [
+        "RX 6600 XT",
+        "6600XT"
+      ],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 6000",
+      "release_year": 2021,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-navi23"
+      ],
+      "die_signatures": [
+        "amd-navi23x1"
+      ]
+    },
+    {
+      "id": "amd-rx-6600",
+      "name": "Radeon RX 6600",
+      "aliases": [
+        "RX 6600",
+        "6600"
+      ],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 6000",
+      "release_year": 2021,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-navi23"
+      ],
+      "die_signatures": [
+        "amd-navi23x1"
+      ]
+    },
+    {
+      "id": "amd-rx-6500-xt",
+      "name": "Radeon RX 6500 XT",
+      "aliases": [
+        "RX 6500 XT",
+        "6500XT"
+      ],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 6000",
+      "release_year": 2022,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-navi24"
+      ],
+      "die_signatures": [
+        "amd-navi24x1"
+      ]
+    },
+    {
+      "id": "amd-rx-6400",
+      "name": "Radeon RX 6400",
+      "aliases": [
+        "RX 6400",
+        "6400"
+      ],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 6000",
+      "release_year": 2022,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-navi24"
+      ],
+      "die_signatures": [
+        "amd-navi24x1"
+      ]
+    },
+    {
+      "id": "amd-rx-7900-xtx",
+      "name": "Radeon RX 7900 XTX",
+      "aliases": [
+        "RX 7900 XTX",
+        "7900XTX"
+      ],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 7000",
+      "release_year": 2022,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-navi31-gcd",
+        "amd-rdna3-mcd"
+      ],
+      "die_signatures": [
+        "amd-navi31-gcdx1+amd-rdna3-mcdx6"
+      ]
+    },
+    {
+      "id": "amd-rx-7900-xt",
+      "name": "Radeon RX 7900 XT",
+      "aliases": [
+        "RX 7900 XT",
+        "7900XT"
+      ],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 7000",
+      "release_year": 2022,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-navi31-gcd",
+        "amd-rdna3-mcd"
+      ],
+      "die_signatures": [
+        "amd-navi31-gcdx1+amd-rdna3-mcdx6"
+      ]
+    },
+    {
+      "id": "amd-rx-7900-gre",
+      "name": "Radeon RX 7900 GRE",
+      "aliases": [
+        "RX 7900 GRE",
+        "7900GRE"
+      ],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 7000",
+      "release_year": 2023,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-navi31-gcd",
+        "amd-rdna3-mcd"
+      ],
+      "die_signatures": [
+        "amd-navi31-gcdx1+amd-rdna3-mcdx4"
+      ]
+    },
+    {
+      "id": "amd-rx-7800-xt",
+      "name": "Radeon RX 7800 XT",
+      "aliases": [
+        "RX 7800 XT",
+        "7800XT"
+      ],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 7000",
+      "release_year": 2023,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-navi32-gcd",
+        "amd-rdna3-mcd"
+      ],
+      "die_signatures": [
+        "amd-navi32-gcdx1+amd-rdna3-mcdx4"
+      ]
+    },
+    {
+      "id": "amd-rx-7700-xt",
+      "name": "Radeon RX 7700 XT",
+      "aliases": [
+        "RX 7700 XT",
+        "7700XT"
+      ],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 7000",
+      "release_year": 2023,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-navi32-gcd",
+        "amd-rdna3-mcd"
+      ],
+      "die_signatures": [
+        "amd-navi32-gcdx1+amd-rdna3-mcdx4"
+      ]
+    },
+    {
+      "id": "amd-rx-7600-xt",
+      "name": "Radeon RX 7600 XT",
+      "aliases": [
+        "RX 7600 XT",
+        "7600XT"
+      ],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 7000",
+      "release_year": 2024,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-navi33"
+      ],
+      "die_signatures": [
+        "amd-navi33x1"
+      ]
+    },
+    {
+      "id": "amd-rx-7600",
+      "name": "Radeon RX 7600",
+      "aliases": [
+        "RX 7600",
+        "7600"
+      ],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 7000",
+      "release_year": 2023,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-navi33"
+      ],
+      "die_signatures": [
+        "amd-navi33x1"
+      ]
+    },
+    {
+      "id": "amd-rx-7600m-xt",
+      "name": "Radeon RX 7600M XT",
+      "aliases": [
+        "RX 7600M XT",
+        "7600M XT"
+      ],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "Radeon RX 7000M",
+      "release_year": 2023,
+      "package_id": "gpu-bga-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-navi33"
+      ],
+      "die_signatures": [
+        "amd-navi33x1"
+      ]
+    },
+    {
+      "id": "amd-rx-9070-xt",
+      "name": "Radeon RX 9070 XT",
+      "aliases": [
+        "RX 9070 XT",
+        "9070XT"
+      ],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 9000",
+      "release_year": 2025,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-navi48"
+      ],
+      "die_signatures": [
+        "amd-navi48x1"
+      ]
+    },
+    {
+      "id": "amd-rx-9070",
+      "name": "Radeon RX 9070",
+      "aliases": [
+        "RX 9070",
+        "9070"
+      ],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 9000",
+      "release_year": 2025,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-navi48"
+      ],
+      "die_signatures": [
+        "amd-navi48x1"
+      ]
+    },
+    {
+      "id": "amd-rx-9060-xt",
+      "name": "Radeon RX 9060 XT (8GB / 16GB)",
+      "aliases": [
+        "RX 9060 XT",
+        "9060XT"
+      ],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 9000",
+      "release_year": 2025,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-navi44"
+      ],
+      "die_signatures": [
+        "amd-navi44x1"
+      ]
+    },
+    {
+      "id": "amd-rx-9070-gre",
+      "name": "Radeon RX 9070 GRE",
+      "aliases": [
+        "RX 9070 GRE",
+        "9070GRE"
+      ],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 9000",
+      "release_year": 2025,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-navi48"
+      ],
+      "die_signatures": [
+        "amd-navi48x1"
+      ]
+    },
+    {
+      "id": "amd-rx-9060",
+      "name": "Radeon RX 9060",
+      "aliases": [
+        "RX 9060",
+        "9060"
+      ],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 9000",
+      "release_year": 2025,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-navi44"
+      ],
+      "die_signatures": [
+        "amd-navi44x1"
+      ]
+    },
+    {
+      "id": "amd-rx-9050",
+      "name": "Radeon RX 9050 (8GB / 4GB)",
+      "aliases": [
+        "RX 9050",
+        "9050"
+      ],
+      "vendor": "AMD",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Radeon RX 9000",
+      "release_year": 2026,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-navi44"
+      ],
+      "die_signatures": [
+        "amd-navi44x1"
+      ]
+    },
+    {
+      "id": "intel-arc-a770",
+      "name": "Intel Arc A770 (8GB / 16GB)",
+      "aliases": [
+        "Arc A770",
+        "A770"
+      ],
+      "vendor": "Intel",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Intel Arc A-Series",
+      "release_year": 2022,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-acm-g10"
+      ],
+      "die_signatures": [
+        "intel-acm-g10x1"
+      ]
+    },
+    {
+      "id": "intel-arc-a750",
+      "name": "Intel Arc A750",
+      "aliases": [
+        "Arc A750",
+        "A750"
+      ],
+      "vendor": "Intel",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Intel Arc A-Series",
+      "release_year": 2022,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-acm-g10"
+      ],
+      "die_signatures": [
+        "intel-acm-g10x1"
+      ]
+    },
+    {
+      "id": "intel-arc-a580",
+      "name": "Intel Arc A580",
+      "aliases": [
+        "Arc A580",
+        "A580"
+      ],
+      "vendor": "Intel",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Intel Arc A-Series",
+      "release_year": 2023,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-acm-g10"
+      ],
+      "die_signatures": [
+        "intel-acm-g10x1"
+      ]
+    },
+    {
+      "id": "intel-arc-a380",
+      "name": "Intel Arc A380",
+      "aliases": [
+        "Arc A380",
+        "A380"
+      ],
+      "vendor": "Intel",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Intel Arc A-Series",
+      "release_year": 2022,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-acm-g11"
+      ],
+      "die_signatures": [
+        "intel-acm-g11x1"
+      ]
+    },
+    {
+      "id": "intel-arc-a310",
+      "name": "Intel Arc A310",
+      "aliases": [
+        "Arc A310",
+        "A310"
+      ],
+      "vendor": "Intel",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Intel Arc A-Series",
+      "release_year": 2022,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-acm-g11"
+      ],
+      "die_signatures": [
+        "intel-acm-g11x1"
+      ]
+    },
+    {
+      "id": "intel-arc-b580",
+      "name": "Intel Arc B580",
+      "aliases": [
+        "Arc B580",
+        "B580"
+      ],
+      "vendor": "Intel",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Intel Arc B-Series",
+      "release_year": 2024,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-bmg-g21"
+      ],
+      "die_signatures": [
+        "intel-bmg-g21x1"
+      ]
+    },
+    {
+      "id": "intel-arc-b570",
+      "name": "Intel Arc B570",
+      "aliases": [
+        "Arc B570",
+        "B570"
+      ],
+      "vendor": "Intel",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "Intel Arc B-Series",
+      "release_year": 2025,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-bmg-g21"
+      ],
+      "die_signatures": [
+        "intel-bmg-g21x1"
+      ]
+    },
+    {
+      "id": "nvidia-gtx-1080-ti",
+      "name": "GeForce GTX 1080 Ti",
+      "aliases": [
+        "GTX 1080 Ti",
+        "1080Ti"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce GTX 10",
+      "release_year": 2017,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-gp102"
+      ],
+      "die_signatures": [
+        "nvidia-gp102x1"
+      ]
+    },
+    {
+      "id": "nvidia-titan-xp",
+      "name": "NVIDIA TITAN Xp / TITAN X (Pascal)",
+      "aliases": [
+        "TITAN Xp",
+        "TITAN X Pascal"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce GTX 10 / TITAN",
+      "release_year": 2016,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-gp102"
+      ],
+      "die_signatures": [
+        "nvidia-gp102x1"
+      ]
+    },
+    {
+      "id": "nvidia-gtx-1080",
+      "name": "GeForce GTX 1080",
+      "aliases": [
+        "GTX 1080",
+        "1080"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce GTX 10",
+      "release_year": 2016,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-gp104"
+      ],
+      "die_signatures": [
+        "nvidia-gp104x1"
+      ]
+    },
+    {
+      "id": "nvidia-gtx-1070-ti",
+      "name": "GeForce GTX 1070 Ti",
+      "aliases": [
+        "GTX 1070 Ti",
+        "1070Ti"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce GTX 10",
+      "release_year": 2017,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-gp104"
+      ],
+      "die_signatures": [
+        "nvidia-gp104x1"
+      ]
+    },
+    {
+      "id": "nvidia-gtx-1070",
+      "name": "GeForce GTX 1070",
+      "aliases": [
+        "GTX 1070",
+        "1070"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce GTX 10",
+      "release_year": 2016,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-gp104"
+      ],
+      "die_signatures": [
+        "nvidia-gp104x1"
+      ]
+    },
+    {
+      "id": "nvidia-gtx-1060-6gb",
+      "name": "GeForce GTX 1060 6GB",
+      "aliases": [
+        "GTX 1060",
+        "GTX 1060 6GB",
+        "1060 6G",
+        "GTX 1060 GDDR5X"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce GTX 10",
+      "release_year": 2016,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": true,
+      "die_ids": [
+        "nvidia-gp106",
+        "nvidia-gp104"
+      ],
+      "die_signatures": [
+        "nvidia-gp106x1",
+        "nvidia-gp104x1"
+      ]
+    },
+    {
+      "id": "nvidia-gtx-1060-3gb",
+      "name": "GeForce GTX 1060 3GB",
+      "aliases": [
+        "GTX 1060 3GB",
+        "1060 3G"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce GTX 10",
+      "release_year": 2016,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": true,
+      "die_ids": [
+        "nvidia-gp106",
+        "nvidia-gp104"
+      ],
+      "die_signatures": [
+        "nvidia-gp106x1",
+        "nvidia-gp104x1"
+      ]
+    },
+    {
+      "id": "nvidia-gtx-1050-ti",
+      "name": "GeForce GTX 1050 Ti",
+      "aliases": [
+        "GTX 1050 Ti",
+        "1050Ti"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce GTX 10",
+      "release_year": 2016,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-gp107"
+      ],
+      "die_signatures": [
+        "nvidia-gp107x1"
+      ]
+    },
+    {
+      "id": "nvidia-gtx-1050",
+      "name": "GeForce GTX 1050 (2GB / 3GB)",
+      "aliases": [
+        "GTX 1050",
+        "1050"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce GTX 10",
+      "release_year": 2016,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-gp107"
+      ],
+      "die_signatures": [
+        "nvidia-gp107x1"
+      ]
+    },
+    {
+      "id": "nvidia-gt-1030",
+      "name": "GeForce GT 1030 (GDDR5 / DDR4)",
+      "aliases": [
+        "GT 1030",
+        "1030"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce GT 10",
+      "release_year": 2017,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-gp108"
+      ],
+      "die_signatures": [
+        "nvidia-gp108x1"
+      ]
+    },
+    {
+      "id": "nvidia-gtx-1080-mobile",
+      "name": "GeForce GTX 1080 / 1070 Mobile",
+      "aliases": [
+        "GTX 1080 Laptop",
+        "GTX 1070 Laptop"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce GTX 10 Mobile",
+      "release_year": 2016,
+      "package_id": "gpu-bga-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-gp104"
+      ],
+      "die_signatures": [
+        "nvidia-gp104x1"
+      ]
+    },
+    {
+      "id": "nvidia-gtx-1060-mobile",
+      "name": "GeForce GTX 1060 Mobile",
+      "aliases": [
+        "GTX 1060 Laptop"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce GTX 10 Mobile",
+      "release_year": 2016,
+      "package_id": "gpu-bga-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-gp106"
+      ],
+      "die_signatures": [
+        "nvidia-gp106x1"
+      ]
+    },
+    {
+      "id": "nvidia-mx150-mx250",
+      "name": "GeForce MX150 / MX250 / MX330",
+      "aliases": [
+        "MX150",
+        "MX230",
+        "MX250",
+        "MX330"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce MX",
+      "release_year": 2017,
+      "package_id": "gpu-bga-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-gp108"
+      ],
+      "die_signatures": [
+        "nvidia-gp108x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-2080-ti",
+      "name": "GeForce RTX 2080 Ti",
+      "aliases": [
+        "RTX 2080 Ti",
+        "2080Ti",
+        "TITAN RTX"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 20",
+      "release_year": 2018,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-tu102"
+      ],
+      "die_signatures": [
+        "nvidia-tu102x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-2080-super",
+      "name": "GeForce RTX 2080 SUPER",
+      "aliases": [
+        "RTX 2080 Super",
+        "2080S"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 20",
+      "release_year": 2019,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-tu104"
+      ],
+      "die_signatures": [
+        "nvidia-tu104x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-2080",
+      "name": "GeForce RTX 2080",
+      "aliases": [
+        "RTX 2080",
+        "2080"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 20",
+      "release_year": 2018,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-tu104"
+      ],
+      "die_signatures": [
+        "nvidia-tu104x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-2070-super",
+      "name": "GeForce RTX 2070 SUPER",
+      "aliases": [
+        "RTX 2070 Super",
+        "2070S"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 20",
+      "release_year": 2019,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-tu104"
+      ],
+      "die_signatures": [
+        "nvidia-tu104x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-2070",
+      "name": "GeForce RTX 2070",
+      "aliases": [
+        "RTX 2070",
+        "2070"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 20",
+      "release_year": 2018,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-tu106"
+      ],
+      "die_signatures": [
+        "nvidia-tu106x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-2060-super",
+      "name": "GeForce RTX 2060 SUPER",
+      "aliases": [
+        "RTX 2060 Super",
+        "2060S"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 20",
+      "release_year": 2019,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-tu106"
+      ],
+      "die_signatures": [
+        "nvidia-tu106x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-2060-12gb",
+      "name": "GeForce RTX 2060 12GB",
+      "aliases": [
+        "RTX 2060 12GB",
+        "2060 12G"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 20",
+      "release_year": 2021,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-tu106"
+      ],
+      "die_signatures": [
+        "nvidia-tu106x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-2060-6gb",
+      "name": "GeForce RTX 2060 6GB",
+      "aliases": [
+        "RTX 2060",
+        "2060",
+        "RTX 2060 KO"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 20",
+      "release_year": 2019,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": true,
+      "die_ids": [
+        "nvidia-tu106",
+        "nvidia-tu104"
+      ],
+      "die_signatures": [
+        "nvidia-tu106x1",
+        "nvidia-tu104x1"
+      ]
+    },
+    {
+      "id": "nvidia-gtx-1660-ti",
+      "name": "GeForce GTX 1660 Ti",
+      "aliases": [
+        "GTX 1660 Ti",
+        "1660Ti"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce GTX 16",
+      "release_year": 2019,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-tu116"
+      ],
+      "die_signatures": [
+        "nvidia-tu116x1"
+      ]
+    },
+    {
+      "id": "nvidia-gtx-1660-super",
+      "name": "GeForce GTX 1660 SUPER / GTX 1660",
+      "aliases": [
+        "GTX 1660 Super",
+        "1660S",
+        "GTX 1660",
+        "1660"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce GTX 16",
+      "release_year": 2019,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-tu116"
+      ],
+      "die_signatures": [
+        "nvidia-tu116x1"
+      ]
+    },
+    {
+      "id": "nvidia-gtx-1650-super",
+      "name": "GeForce GTX 1650 SUPER",
+      "aliases": [
+        "GTX 1650 Super",
+        "1650S"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce GTX 16",
+      "release_year": 2019,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-tu116"
+      ],
+      "die_signatures": [
+        "nvidia-tu116x1"
+      ]
+    },
+    {
+      "id": "nvidia-gtx-1650",
+      "name": "GeForce GTX 1650",
+      "aliases": [
+        "GTX 1650",
+        "1650",
+        "GTX 1650 GDDR6",
+        "GTX 1650 Ultra"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce GTX 16",
+      "release_year": 2019,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": true,
+      "die_ids": [
+        "nvidia-tu117",
+        "nvidia-tu116",
+        "nvidia-tu106"
+      ],
+      "die_signatures": [
+        "nvidia-tu117x1",
+        "nvidia-tu116x1",
+        "nvidia-tu106x1"
+      ]
+    },
+    {
+      "id": "nvidia-gtx-1630",
+      "name": "GeForce GTX 1630",
+      "aliases": [
+        "GTX 1630",
+        "1630"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce GTX 16",
+      "release_year": 2022,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-tu117"
+      ],
+      "die_signatures": [
+        "nvidia-tu117x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-2080-mobile",
+      "name": "GeForce RTX 2080 / 2070 SUPER Mobile",
+      "aliases": [
+        "RTX 2080 Laptop",
+        "RTX 2080 Super Laptop",
+        "RTX 2070 Super Laptop"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce RTX 20 Mobile",
+      "release_year": 2019,
+      "package_id": "gpu-bga-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-tu104"
+      ],
+      "die_signatures": [
+        "nvidia-tu104x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-2060-mobile",
+      "name": "GeForce RTX 2070 / 2060 Mobile",
+      "aliases": [
+        "RTX 2070 Laptop",
+        "RTX 2060 Laptop"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce RTX 20 Mobile",
+      "release_year": 2019,
+      "package_id": "gpu-bga-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-tu106"
+      ],
+      "die_signatures": [
+        "nvidia-tu106x1"
+      ]
+    },
+    {
+      "id": "nvidia-gtx-1650-mobile",
+      "name": "GeForce GTX 1650 / 1650 Ti Mobile & MX450 / MX550",
+      "aliases": [
+        "GTX 1650 Laptop",
+        "GTX 1650 Ti Laptop",
+        "MX450",
+        "MX550"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce GTX 16 Mobile / MX",
+      "release_year": 2019,
+      "package_id": "gpu-bga-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-tu117"
+      ],
+      "die_signatures": [
+        "nvidia-tu117x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-3090-ti",
+      "name": "GeForce RTX 3090 Ti",
+      "aliases": [
+        "RTX 3090 Ti",
+        "3090Ti"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 30",
+      "release_year": 2022,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-ga102"
+      ],
+      "die_signatures": [
+        "nvidia-ga102x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-3090",
+      "name": "GeForce RTX 3090",
+      "aliases": [
+        "RTX 3090",
+        "3090"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 30",
+      "release_year": 2020,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-ga102"
+      ],
+      "die_signatures": [
+        "nvidia-ga102x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-3080-ti",
+      "name": "GeForce RTX 3080 Ti",
+      "aliases": [
+        "RTX 3080 Ti",
+        "3080Ti"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 30",
+      "release_year": 2021,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-ga102"
+      ],
+      "die_signatures": [
+        "nvidia-ga102x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-3080",
+      "name": "GeForce RTX 3080 (10GB / 12GB)",
+      "aliases": [
+        "RTX 3080",
+        "RTX 3080 10GB",
+        "RTX 3080 12GB",
+        "3080"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 30",
+      "release_year": 2020,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-ga102"
+      ],
+      "die_signatures": [
+        "nvidia-ga102x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-3070-ti",
+      "name": "GeForce RTX 3070 Ti",
+      "aliases": [
+        "RTX 3070 Ti",
+        "3070Ti"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 30",
+      "release_year": 2021,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": true,
+      "die_ids": [
+        "nvidia-ga104",
+        "nvidia-ga102"
+      ],
+      "die_signatures": [
+        "nvidia-ga104x1",
+        "nvidia-ga102x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-3070",
+      "name": "GeForce RTX 3070",
+      "aliases": [
+        "RTX 3070",
+        "3070"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 30",
+      "release_year": 2020,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-ga104"
+      ],
+      "die_signatures": [
+        "nvidia-ga104x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-3060-ti",
+      "name": "GeForce RTX 3060 Ti",
+      "aliases": [
+        "RTX 3060 Ti",
+        "3060Ti",
+        "RTX 3060 Ti GDDR6X"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 30",
+      "release_year": 2020,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": true,
+      "die_ids": [
+        "nvidia-ga104",
+        "nvidia-ga103"
+      ],
+      "die_signatures": [
+        "nvidia-ga104x1",
+        "nvidia-ga103x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-3060-12gb",
+      "name": "GeForce RTX 3060 12GB",
+      "aliases": [
+        "RTX 3060",
+        "RTX 3060 12GB",
+        "3060"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 30",
+      "release_year": 2021,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": true,
+      "die_ids": [
+        "nvidia-ga106",
+        "nvidia-ga104"
+      ],
+      "die_signatures": [
+        "nvidia-ga106x1",
+        "nvidia-ga104x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-3060-8gb",
+      "name": "GeForce RTX 3060 8GB",
+      "aliases": [
+        "RTX 3060 8GB"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 30",
+      "release_year": 2022,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-ga106"
+      ],
+      "die_signatures": [
+        "nvidia-ga106x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-3050-8gb",
+      "name": "GeForce RTX 3050 8GB",
+      "aliases": [
+        "RTX 3050",
+        "RTX 3050 8GB",
+        "3050"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 30",
+      "release_year": 2022,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": true,
+      "die_ids": [
+        "nvidia-ga106",
+        "nvidia-ga107"
+      ],
+      "die_signatures": [
+        "nvidia-ga106x1",
+        "nvidia-ga107x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-3050-6gb",
+      "name": "GeForce RTX 3050 6GB",
+      "aliases": [
+        "RTX 3050 6GB"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 30",
+      "release_year": 2024,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-ga107"
+      ],
+      "die_signatures": [
+        "nvidia-ga107x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-3080-ti-laptop",
+      "name": "GeForce RTX 3080 Ti Laptop GPU",
+      "aliases": [
+        "RTX 3080 Ti Laptop",
+        "3080 Ti Mobile"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce RTX 30 Laptop",
+      "release_year": 2022,
+      "package_id": "gpu-bga-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-ga103"
+      ],
+      "die_signatures": [
+        "nvidia-ga103x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-3080-laptop",
+      "name": "GeForce RTX 3080 Laptop GPU",
+      "aliases": [
+        "RTX 3080 Laptop",
+        "3080 Mobile"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce RTX 30 Laptop",
+      "release_year": 2021,
+      "package_id": "gpu-bga-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-ga104"
+      ],
+      "die_signatures": [
+        "nvidia-ga104x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-3070-ti-laptop",
+      "name": "GeForce RTX 3070 Ti Laptop GPU",
+      "aliases": [
+        "RTX 3070 Ti Laptop",
+        "3070 Ti Mobile"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce RTX 30 Laptop",
+      "release_year": 2022,
+      "package_id": "gpu-bga-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-ga104"
+      ],
+      "die_signatures": [
+        "nvidia-ga104x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-3070-laptop",
+      "name": "GeForce RTX 3070 Laptop GPU",
+      "aliases": [
+        "RTX 3070 Laptop",
+        "3070 Mobile"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce RTX 30 Laptop",
+      "release_year": 2021,
+      "package_id": "gpu-bga-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-ga104"
+      ],
+      "die_signatures": [
+        "nvidia-ga104x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-3060-laptop",
+      "name": "GeForce RTX 3060 Laptop GPU",
+      "aliases": [
+        "RTX 3060 Laptop",
+        "3060 Mobile"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce RTX 30 Laptop",
+      "release_year": 2021,
+      "package_id": "gpu-bga-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-ga106"
+      ],
+      "die_signatures": [
+        "nvidia-ga106x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-3050-ti-laptop",
+      "name": "GeForce RTX 3050 Ti Laptop GPU",
+      "aliases": [
+        "RTX 3050 Ti Laptop"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce RTX 30 Laptop",
+      "release_year": 2021,
+      "package_id": "gpu-bga-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-ga107"
+      ],
+      "die_signatures": [
+        "nvidia-ga107x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-3050-laptop",
+      "name": "GeForce RTX 3050 Laptop GPU",
+      "aliases": [
+        "RTX 3050 Laptop"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce RTX 30 Laptop",
+      "release_year": 2021,
+      "package_id": "gpu-bga-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-ga107"
+      ],
+      "die_signatures": [
+        "nvidia-ga107x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-4090",
+      "name": "GeForce RTX 4090",
+      "aliases": [
+        "RTX 4090",
+        "4090"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 40",
+      "release_year": 2022,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-ad102"
+      ],
+      "die_signatures": [
+        "nvidia-ad102x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-4090d",
+      "name": "GeForce RTX 4090D",
+      "aliases": [
+        "RTX 4090D",
+        "4090D"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 40",
+      "release_year": 2023,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-ad102"
+      ],
+      "die_signatures": [
+        "nvidia-ad102x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-4080-super",
+      "name": "GeForce RTX 4080 SUPER",
+      "aliases": [
+        "RTX 4080 Super",
+        "4080S"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 40",
+      "release_year": 2024,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-ad103"
+      ],
+      "die_signatures": [
+        "nvidia-ad103x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-4080",
+      "name": "GeForce RTX 4080",
+      "aliases": [
+        "RTX 4080",
+        "4080"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 40",
+      "release_year": 2022,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-ad103"
+      ],
+      "die_signatures": [
+        "nvidia-ad103x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-4070-ti-super",
+      "name": "GeForce RTX 4070 Ti SUPER",
+      "aliases": [
+        "RTX 4070 Ti Super",
+        "4070TiS"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 40",
+      "release_year": 2024,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": true,
+      "die_ids": [
+        "nvidia-ad103",
+        "nvidia-ad102"
+      ],
+      "die_signatures": [
+        "nvidia-ad103x1",
+        "nvidia-ad102x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-4070-ti",
+      "name": "GeForce RTX 4070 Ti",
+      "aliases": [
+        "RTX 4070 Ti",
+        "4070Ti"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 40",
+      "release_year": 2023,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-ad104"
+      ],
+      "die_signatures": [
+        "nvidia-ad104x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-4070-super",
+      "name": "GeForce RTX 4070 SUPER",
+      "aliases": [
+        "RTX 4070 Super",
+        "4070S"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 40",
+      "release_year": 2024,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-ad104"
+      ],
+      "die_signatures": [
+        "nvidia-ad104x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-4070",
+      "name": "GeForce RTX 4070",
+      "aliases": [
+        "RTX 4070",
+        "4070",
+        "RTX 4070 GDDR6"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 40",
+      "release_year": 2023,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": true,
+      "die_ids": [
+        "nvidia-ad104",
+        "nvidia-ad103"
+      ],
+      "die_signatures": [
+        "nvidia-ad104x1",
+        "nvidia-ad103x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-4060-ti-16gb",
+      "name": "GeForce RTX 4060 Ti 16GB",
+      "aliases": [
+        "RTX 4060 Ti 16GB",
+        "4060Ti 16G"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 40",
+      "release_year": 2023,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": true,
+      "die_ids": [
+        "nvidia-ad106",
+        "nvidia-ad104"
+      ],
+      "die_signatures": [
+        "nvidia-ad106x1",
+        "nvidia-ad104x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-4060-ti-8gb",
+      "name": "GeForce RTX 4060 Ti 8GB",
+      "aliases": [
+        "RTX 4060 Ti 8GB",
+        "RTX 4060 Ti",
+        "4060Ti"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 40",
+      "release_year": 2023,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-ad106"
+      ],
+      "die_signatures": [
+        "nvidia-ad106x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-4060",
+      "name": "GeForce RTX 4060",
+      "aliases": [
+        "RTX 4060",
+        "4060"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 40",
+      "release_year": 2023,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-ad107"
+      ],
+      "die_signatures": [
+        "nvidia-ad107x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-4090-laptop",
+      "name": "GeForce RTX 4090 Laptop GPU",
+      "aliases": [
+        "RTX 4090 Laptop",
+        "4090 Mobile"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce RTX 40 Laptop",
+      "release_year": 2023,
+      "package_id": "gpu-bga-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-ad103"
+      ],
+      "die_signatures": [
+        "nvidia-ad103x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-4080-laptop",
+      "name": "GeForce RTX 4080 Laptop GPU",
+      "aliases": [
+        "RTX 4080 Laptop",
+        "4080 Mobile"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce RTX 40 Laptop",
+      "release_year": 2023,
+      "package_id": "gpu-bga-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-ad104"
+      ],
+      "die_signatures": [
+        "nvidia-ad104x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-4070-laptop",
+      "name": "GeForce RTX 4070 Laptop GPU",
+      "aliases": [
+        "RTX 4070 Laptop",
+        "4070 Mobile"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce RTX 40 Laptop",
+      "release_year": 2023,
+      "package_id": "gpu-bga-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-ad106"
+      ],
+      "die_signatures": [
+        "nvidia-ad106x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-4060-laptop",
+      "name": "GeForce RTX 4060 Laptop GPU",
+      "aliases": [
+        "RTX 4060 Laptop",
+        "4060 Mobile"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce RTX 40 Laptop",
+      "release_year": 2023,
+      "package_id": "gpu-bga-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-ad107"
+      ],
+      "die_signatures": [
+        "nvidia-ad107x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-4050-laptop",
+      "name": "GeForce RTX 4050 Laptop GPU",
+      "aliases": [
+        "RTX 4050 Laptop",
+        "4050 Mobile"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce RTX 40 Laptop",
+      "release_year": 2023,
+      "package_id": "gpu-bga-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-ad107"
+      ],
+      "die_signatures": [
+        "nvidia-ad107x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-5090",
+      "name": "GeForce RTX 5090",
+      "aliases": [
+        "RTX 5090",
+        "5090"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 50",
+      "release_year": 2025,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-gb202"
+      ],
+      "die_signatures": [
+        "nvidia-gb202x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-5090d",
+      "name": "GeForce RTX 5090D / 5090D v2",
+      "aliases": [
+        "RTX 5090D",
+        "5090D",
+        "RTX 5090D v2"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 50",
+      "release_year": 2025,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-gb202"
+      ],
+      "die_signatures": [
+        "nvidia-gb202x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-5080",
+      "name": "GeForce RTX 5080",
+      "aliases": [
+        "RTX 5080",
+        "5080"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 50",
+      "release_year": 2025,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-gb203"
+      ],
+      "die_signatures": [
+        "nvidia-gb203x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-5070-ti",
+      "name": "GeForce RTX 5070 Ti",
+      "aliases": [
+        "RTX 5070 Ti",
+        "5070Ti"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 50",
+      "release_year": 2025,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-gb203"
+      ],
+      "die_signatures": [
+        "nvidia-gb203x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-5070",
+      "name": "GeForce RTX 5070",
+      "aliases": [
+        "RTX 5070",
+        "5070"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 50",
+      "release_year": 2025,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": true,
+      "die_ids": [
+        "nvidia-gb205",
+        "nvidia-gb203"
+      ],
+      "die_signatures": [
+        "nvidia-gb205x1",
+        "nvidia-gb203x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-5060-ti",
+      "name": "GeForce RTX 5060 Ti (8GB / 16GB)",
+      "aliases": [
+        "RTX 5060 Ti",
+        "5060Ti"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 50",
+      "release_year": 2025,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-gb206"
+      ],
+      "die_signatures": [
+        "nvidia-gb206x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-5060",
+      "name": "GeForce RTX 5060",
+      "aliases": [
+        "RTX 5060",
+        "5060"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 50",
+      "release_year": 2025,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": true,
+      "die_ids": [
+        "nvidia-gb206",
+        "nvidia-gb205"
+      ],
+      "die_signatures": [
+        "nvidia-gb206x1",
+        "nvidia-gb205x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-5050",
+      "name": "GeForce RTX 5050",
+      "aliases": [
+        "RTX 5050",
+        "5050"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "desktop",
+      "series": "GeForce RTX 50",
+      "release_year": 2025,
+      "package_id": "gpu-bga-desktop",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-gb207"
+      ],
+      "die_signatures": [
+        "nvidia-gb207x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-5090-laptop",
+      "name": "GeForce RTX 5090 Laptop GPU",
+      "aliases": [
+        "RTX 5090 Laptop",
+        "5090 Mobile"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce RTX 50 Laptop",
+      "release_year": 2025,
+      "package_id": "gpu-bga-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-gb203"
+      ],
+      "die_signatures": [
+        "nvidia-gb203x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-5080-laptop",
+      "name": "GeForce RTX 5080 Laptop GPU",
+      "aliases": [
+        "RTX 5080 Laptop",
+        "5080 Mobile"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce RTX 50 Laptop",
+      "release_year": 2025,
+      "package_id": "gpu-bga-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-gb203"
+      ],
+      "die_signatures": [
+        "nvidia-gb203x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-5070-ti-laptop",
+      "name": "GeForce RTX 5070 Ti Laptop GPU",
+      "aliases": [
+        "RTX 5070 Ti Laptop",
+        "5070 Ti Mobile"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce RTX 50 Laptop",
+      "release_year": 2025,
+      "package_id": "gpu-bga-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-gb205"
+      ],
+      "die_signatures": [
+        "nvidia-gb205x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-5070-laptop",
+      "name": "GeForce RTX 5070 Laptop GPU",
+      "aliases": [
+        "RTX 5070 Laptop",
+        "5070 Mobile"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce RTX 50 Laptop",
+      "release_year": 2025,
+      "package_id": "gpu-bga-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-gb206"
+      ],
+      "die_signatures": [
+        "nvidia-gb206x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-5060-laptop",
+      "name": "GeForce RTX 5060 Laptop GPU",
+      "aliases": [
+        "RTX 5060 Laptop",
+        "5060 Mobile"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce RTX 50 Laptop",
+      "release_year": 2025,
+      "package_id": "gpu-bga-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-gb206"
+      ],
+      "die_signatures": [
+        "nvidia-gb206x1"
+      ]
+    },
+    {
+      "id": "nvidia-rtx-5050-laptop",
+      "name": "GeForce RTX 5050 Laptop GPU",
+      "aliases": [
+        "RTX 5050 Laptop",
+        "5050 Mobile"
+      ],
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "platform": "mobile",
+      "series": "GeForce RTX 50 Laptop",
+      "release_year": 2025,
+      "package_id": "gpu-bga-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-gb207"
+      ],
+      "die_signatures": [
+        "nvidia-gb207x1"
+      ]
+    },
+    {
+      "id": "nintendo-switch",
+      "name": "Nintendo Switch (V1 HAC-001 / 電力加強版 V2)",
+      "aliases": [
+        "Switch",
+        "Switch V1",
+        "Switch V2",
+        "HAC-001"
+      ],
+      "vendor": "Nintendo",
+      "category": "soc",
+      "platform": "handheld",
+      "series": "Nintendo Switch",
+      "release_year": 2017,
+      "package_id": "handheld-soc-bga",
+      "has_ihs": false,
+      "is_mixed_die": true,
+      "die_ids": [
+        "nvidia-tegra-x1-erista",
+        "nvidia-tegra-x1-mariko"
+      ],
+      "die_signatures": [
+        "nvidia-tegra-x1-eristax1",
+        "nvidia-tegra-x1-marikox1"
+      ]
+    },
+    {
+      "id": "nintendo-switch-oled-lite",
+      "name": "Nintendo Switch OLED / Switch Lite",
+      "aliases": [
+        "Switch OLED",
+        "Switch Lite",
+        "HEG-001",
+        "HDH-001"
+      ],
+      "vendor": "Nintendo",
+      "category": "soc",
+      "platform": "handheld",
+      "series": "Nintendo Switch",
+      "release_year": 2019,
+      "package_id": "handheld-soc-bga",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-tegra-x1-mariko"
+      ],
+      "die_signatures": [
+        "nvidia-tegra-x1-marikox1"
+      ]
+    },
+    {
+      "id": "nintendo-switch-2",
+      "name": "Nintendo Switch 2",
+      "aliases": [
+        "Switch 2",
+        "NS2"
+      ],
+      "vendor": "Nintendo",
+      "category": "soc",
+      "platform": "handheld",
+      "series": "Nintendo Switch 2",
+      "release_year": 2025,
+      "package_id": "handheld-soc-bga",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "nvidia-tegra-t239"
+      ],
+      "die_signatures": [
+        "nvidia-tegra-t239x1"
+      ]
+    },
+    {
+      "id": "valve-steam-deck-lcd",
+      "name": "Valve Steam Deck LCD",
+      "aliases": [
+        "Steam Deck",
+        "Steam Deck LCD"
+      ],
+      "vendor": "Valve",
+      "category": "apu",
+      "platform": "handheld",
+      "series": "Steam Deck",
+      "release_year": 2022,
+      "package_id": "handheld-soc-bga",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-aerith"
+      ],
+      "die_signatures": [
+        "amd-aerithx1"
+      ]
+    },
+    {
+      "id": "valve-steam-deck-oled",
+      "name": "Valve Steam Deck OLED",
+      "aliases": [
+        "Steam Deck OLED"
+      ],
+      "vendor": "Valve",
+      "category": "apu",
+      "platform": "handheld",
+      "series": "Steam Deck",
+      "release_year": 2023,
+      "package_id": "handheld-soc-bga",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-sephiroth"
+      ],
+      "die_signatures": [
+        "amd-sephirothx1"
+      ]
+    },
+    {
+      "id": "asus-rog-ally",
+      "name": "ASUS ROG Ally (RC71L — Z1 Extreme / Z1)",
+      "aliases": [
+        "ROG Ally",
+        "RC71L",
+        "ROG Ally X"
+      ],
+      "vendor": "ASUS",
+      "category": "apu",
+      "platform": "handheld",
+      "series": "ROG Ally",
+      "release_year": 2023,
+      "package_id": "amd-fp7-fp8-mobile",
+      "has_ihs": false,
+      "is_mixed_die": true,
+      "die_ids": [
+        "amd-phoenix",
+        "amd-phoenix2"
+      ],
+      "die_signatures": [
+        "amd-phoenixx1",
+        "amd-phoenix2x1"
+      ]
+    },
+    {
+      "id": "asus-rog-xbox-ally",
+      "name": "ASUS ROG Xbox Ally (Ryzen Z2 A)",
+      "aliases": [
+        "ROG Xbox Ally",
+        "Ryzen Z2 A",
+        "Z2 A"
+      ],
+      "vendor": "ASUS",
+      "category": "apu",
+      "platform": "handheld",
+      "series": "ROG Ally (2025)",
+      "release_year": 2025,
+      "package_id": "handheld-soc-bga",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-aerith"
+      ],
+      "die_signatures": [
+        "amd-aerithx1"
+      ]
+    },
+    {
+      "id": "asus-rog-xbox-ally-x",
+      "name": "ASUS ROG Xbox Ally X (Ryzen AI Z2 Extreme)",
+      "aliases": [
+        "ROG Xbox Ally X",
+        "Ryzen AI Z2 Extreme",
+        "Z2 Extreme"
+      ],
+      "vendor": "ASUS",
+      "category": "apu",
+      "platform": "handheld",
+      "series": "ROG Ally (2025)",
+      "release_year": 2025,
+      "package_id": "amd-fp7-fp8-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-strix-point"
+      ],
+      "die_signatures": [
+        "amd-strix-pointx1"
+      ]
+    },
+    {
+      "id": "lenovo-legion-go",
+      "name": "Lenovo Legion Go (1st Gen)",
+      "aliases": [
+        "Legion Go"
+      ],
+      "vendor": "Lenovo",
+      "category": "apu",
+      "platform": "handheld",
+      "series": "Legion Go",
+      "release_year": 2023,
+      "package_id": "amd-fp7-fp8-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-phoenix"
+      ],
+      "die_signatures": [
+        "amd-phoenixx1"
+      ]
+    },
+    {
+      "id": "lenovo-legion-go-s",
+      "name": "Lenovo Legion Go S (Z2 Go / Z1 Extreme)",
+      "aliases": [
+        "Legion Go S",
+        "Ryzen Z2 Go",
+        "Z2 Go"
+      ],
+      "vendor": "Lenovo",
+      "category": "apu",
+      "platform": "handheld",
+      "series": "Legion Go (2025)",
+      "release_year": 2025,
+      "package_id": "amd-fp7-fp8-mobile",
+      "has_ihs": false,
+      "is_mixed_die": true,
+      "die_ids": [
+        "amd-rembrandt",
+        "amd-phoenix"
+      ],
+      "die_signatures": [
+        "amd-rembrandtx1",
+        "amd-phoenixx1"
+      ]
+    },
+    {
+      "id": "lenovo-legion-go-2",
+      "name": "Lenovo Legion Go 2 (Z2 Extreme / Z2)",
+      "aliases": [
+        "Legion Go 2",
+        "Ryzen Z2"
+      ],
+      "vendor": "Lenovo",
+      "category": "apu",
+      "platform": "handheld",
+      "series": "Legion Go (2025)",
+      "release_year": 2025,
+      "package_id": "amd-fp7-fp8-mobile",
+      "has_ihs": false,
+      "is_mixed_die": true,
+      "die_ids": [
+        "amd-strix-point",
+        "amd-phoenix"
+      ],
+      "die_signatures": [
+        "amd-strix-pointx1",
+        "amd-phoenixx1"
+      ]
+    },
+    {
+      "id": "msi-claw-a1m",
+      "name": "MSI Claw A1M (Core Ultra 135H / 155H)",
+      "aliases": [
+        "Claw A1M",
+        "MSI Claw"
+      ],
+      "vendor": "MSI",
+      "category": "cpu",
+      "platform": "handheld",
+      "series": "MSI Claw",
+      "release_year": 2024,
+      "package_id": "intel-foveros-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-mtl-compute",
+        "intel-mtl-soc",
+        "intel-mtl-gpu",
+        "intel-mtl-ioe"
+      ],
+      "die_signatures": [
+        "intel-mtl-computex1+intel-mtl-gpux1+intel-mtl-ioex1+intel-mtl-socx1"
+      ]
+    },
+    {
+      "id": "msi-claw-8-ai-plus",
+      "name": "MSI Claw 8 AI+ / Claw 7 AI+ (Lunar Lake)",
+      "aliases": [
+        "Claw 8 AI+",
+        "Claw 7 AI+"
+      ],
+      "vendor": "MSI",
+      "category": "cpu",
+      "platform": "handheld",
+      "series": "MSI Claw",
+      "release_year": 2024,
+      "package_id": "intel-bga2833-lunar-lake",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-lnl-compute",
+        "intel-lnl-pct"
+      ],
+      "die_signatures": [
+        "intel-lnl-computex1+intel-lnl-pctx1"
+      ]
+    },
+    {
+      "id": "msi-claw-a8",
+      "name": "MSI Claw A8 (Ryzen Z2 Extreme)",
+      "aliases": [
+        "Claw A8",
+        "MSI Claw A8"
+      ],
+      "vendor": "MSI",
+      "category": "apu",
+      "platform": "handheld",
+      "series": "MSI Claw",
+      "release_year": 2025,
+      "package_id": "amd-fp7-fp8-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "amd-strix-point"
+      ],
+      "die_signatures": [
+        "amd-strix-pointx1"
+      ]
+    },
+    {
+      "id": "msi-claw-8-ex-ai-plus",
+      "name": "MSI Claw 8 EX AI+ (Panther Lake / Arc G3 Extreme)",
+      "aliases": [
+        "Claw 8 EX AI+",
+        "OneXPlayer 3"
+      ],
+      "vendor": "MSI",
+      "category": "cpu",
+      "platform": "handheld",
+      "series": "MSI Claw (2026)",
+      "release_year": 2026,
+      "package_id": "intel-foveros-mobile",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "intel-ptl-compute-16c",
+        "intel-ptl-gpu-12xe3",
+        "intel-ptl-io"
+      ],
+      "die_signatures": [
+        "intel-ptl-compute-16cx1+intel-ptl-gpu-12xe3x1+intel-ptl-iox1"
+      ]
+    },
+    {
+      "id": "apple-m1-devices",
+      "name": "Apple M1 (MacBook Air/Pro 13 / Mac mini / iMac 24 / iPad Pro & Air)",
+      "aliases": [
+        "M1",
+        "Apple M1",
+        "MacBook Air M1",
+        "Mac mini M1"
+      ],
+      "vendor": "Apple",
+      "category": "soc",
+      "platform": "mobile",
+      "series": "Apple M1",
+      "release_year": 2020,
+      "package_id": "apple-sip-bare-die",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "apple-m1"
+      ],
+      "die_signatures": [
+        "apple-m1x1"
+      ]
+    },
+    {
+      "id": "apple-m1-pro-devices",
+      "name": "Apple M1 Pro (MacBook Pro 14 / 16 2021)",
+      "aliases": [
+        "M1 Pro",
+        "Apple M1 Pro"
+      ],
+      "vendor": "Apple",
+      "category": "soc",
+      "platform": "mobile",
+      "series": "Apple M1",
+      "release_year": 2021,
+      "package_id": "apple-sip-bare-die",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "apple-m1-pro"
+      ],
+      "die_signatures": [
+        "apple-m1-prox1"
+      ]
+    },
+    {
+      "id": "apple-m1-max-devices",
+      "name": "Apple M1 Max (MacBook Pro 14/16 / Mac Studio)",
+      "aliases": [
+        "M1 Max",
+        "Apple M1 Max"
+      ],
+      "vendor": "Apple",
+      "category": "soc",
+      "platform": "mobile",
+      "series": "Apple M1",
+      "release_year": 2021,
+      "package_id": "apple-sip-bare-die",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "apple-m1-max"
+      ],
+      "die_signatures": [
+        "apple-m1-maxx1"
+      ]
+    },
+    {
+      "id": "apple-m1-ultra-devices",
+      "name": "Apple M1 Ultra (Mac Studio 2022)",
+      "aliases": [
+        "M1 Ultra",
+        "Apple M1 Ultra"
+      ],
+      "vendor": "Apple",
+      "category": "soc",
+      "platform": "desktop",
+      "series": "Apple M1",
+      "release_year": 2022,
+      "package_id": "apple-ultrafusion-package",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "apple-m1-max"
+      ],
+      "die_signatures": [
+        "apple-m1-maxx2"
+      ]
+    },
+    {
+      "id": "apple-m2-devices",
+      "name": "Apple M2 (MacBook Air/Pro / Mac mini / iPad Pro & Air / Vision Pro)",
+      "aliases": [
+        "M2",
+        "Apple M2",
+        "MacBook Air M2"
+      ],
+      "vendor": "Apple",
+      "category": "soc",
+      "platform": "mobile",
+      "series": "Apple M2",
+      "release_year": 2022,
+      "package_id": "apple-sip-bare-die",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "apple-m2"
+      ],
+      "die_signatures": [
+        "apple-m2x1"
+      ]
+    },
+    {
+      "id": "apple-m2-pro-devices",
+      "name": "Apple M2 Pro (MacBook Pro 14/16 / Mac mini 2023)",
+      "aliases": [
+        "M2 Pro",
+        "Apple M2 Pro"
+      ],
+      "vendor": "Apple",
+      "category": "soc",
+      "platform": "mobile",
+      "series": "Apple M2",
+      "release_year": 2023,
+      "package_id": "apple-sip-bare-die",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "apple-m2-pro"
+      ],
+      "die_signatures": [
+        "apple-m2-prox1"
+      ]
+    },
+    {
+      "id": "apple-m2-max-devices",
+      "name": "Apple M2 Max (MacBook Pro 14/16 / Mac Studio 2023)",
+      "aliases": [
+        "M2 Max",
+        "Apple M2 Max"
+      ],
+      "vendor": "Apple",
+      "category": "soc",
+      "platform": "mobile",
+      "series": "Apple M2",
+      "release_year": 2023,
+      "package_id": "apple-sip-bare-die",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "apple-m2-max"
+      ],
+      "die_signatures": [
+        "apple-m2-maxx1"
+      ]
+    },
+    {
+      "id": "apple-m2-ultra-devices",
+      "name": "Apple M2 Ultra (Mac Studio / Mac Pro 2023)",
+      "aliases": [
+        "M2 Ultra",
+        "Apple M2 Ultra"
+      ],
+      "vendor": "Apple",
+      "category": "soc",
+      "platform": "desktop",
+      "series": "Apple M2",
+      "release_year": 2023,
+      "package_id": "apple-ultrafusion-package",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "apple-m2-max"
+      ],
+      "die_signatures": [
+        "apple-m2-maxx2"
+      ]
+    },
+    {
+      "id": "apple-m3-devices",
+      "name": "Apple M3 (MacBook Air/Pro 14 / iMac 24 / iPad Air 2025)",
+      "aliases": [
+        "M3",
+        "Apple M3"
+      ],
+      "vendor": "Apple",
+      "category": "soc",
+      "platform": "mobile",
+      "series": "Apple M3",
+      "release_year": 2023,
+      "package_id": "apple-sip-bare-die",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "apple-m3"
+      ],
+      "die_signatures": [
+        "apple-m3x1"
+      ]
+    },
+    {
+      "id": "apple-m3-pro-devices",
+      "name": "Apple M3 Pro (MacBook Pro 14 / 16 2023)",
+      "aliases": [
+        "M3 Pro",
+        "Apple M3 Pro"
+      ],
+      "vendor": "Apple",
+      "category": "soc",
+      "platform": "mobile",
+      "series": "Apple M3",
+      "release_year": 2023,
+      "package_id": "apple-sip-bare-die",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "apple-m3-pro"
+      ],
+      "die_signatures": [
+        "apple-m3-prox1"
+      ]
+    },
+    {
+      "id": "apple-m3-max-devices",
+      "name": "Apple M3 Max (MacBook Pro 14 / 16 2023)",
+      "aliases": [
+        "M3 Max",
+        "Apple M3 Max"
+      ],
+      "vendor": "Apple",
+      "category": "soc",
+      "platform": "mobile",
+      "series": "Apple M3",
+      "release_year": 2023,
+      "package_id": "apple-sip-bare-die",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "apple-m3-max"
+      ],
+      "die_signatures": [
+        "apple-m3-maxx1"
+      ]
+    },
+    {
+      "id": "apple-m3-ultra-devices",
+      "name": "Apple M3 Ultra (Mac Studio 2025)",
+      "aliases": [
+        "M3 Ultra",
+        "Apple M3 Ultra"
+      ],
+      "vendor": "Apple",
+      "category": "soc",
+      "platform": "desktop",
+      "series": "Apple M3",
+      "release_year": 2025,
+      "package_id": "apple-ultrafusion-package",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "apple-m3-max"
+      ],
+      "die_signatures": [
+        "apple-m3-maxx2"
+      ]
+    },
+    {
+      "id": "apple-m4-devices",
+      "name": "Apple M4 (iPad Pro / MacBook Pro & Air / Mac mini / iMac 24)",
+      "aliases": [
+        "M4",
+        "Apple M4",
+        "Mac mini M4"
+      ],
+      "vendor": "Apple",
+      "category": "soc",
+      "platform": "mobile",
+      "series": "Apple M4",
+      "release_year": 2024,
+      "package_id": "apple-sip-bare-die",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "apple-m4"
+      ],
+      "die_signatures": [
+        "apple-m4x1"
+      ]
+    },
+    {
+      "id": "apple-m4-pro-devices",
+      "name": "Apple M4 Pro (MacBook Pro 14/16 / Mac mini 2024)",
+      "aliases": [
+        "M4 Pro",
+        "Apple M4 Pro"
+      ],
+      "vendor": "Apple",
+      "category": "soc",
+      "platform": "mobile",
+      "series": "Apple M4",
+      "release_year": 2024,
+      "package_id": "apple-sip-bare-die",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "apple-m4-pro"
+      ],
+      "die_signatures": [
+        "apple-m4-prox1"
+      ]
+    },
+    {
+      "id": "apple-m4-max-devices",
+      "name": "Apple M4 Max (MacBook Pro 14/16 / Mac Studio 2025)",
+      "aliases": [
+        "M4 Max",
+        "Apple M4 Max"
+      ],
+      "vendor": "Apple",
+      "category": "soc",
+      "platform": "mobile",
+      "series": "Apple M4",
+      "release_year": 2024,
+      "package_id": "apple-sip-bare-die",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "apple-m4-max"
+      ],
+      "die_signatures": [
+        "apple-m4-maxx1"
+      ]
+    },
+    {
+      "id": "apple-m5-devices",
+      "name": "Apple M5 (iPad Pro / MacBook Pro 14 / Vision Pro / MacBook Air 2026)",
+      "aliases": [
+        "M5",
+        "Apple M5"
+      ],
+      "vendor": "Apple",
+      "category": "soc",
+      "platform": "mobile",
+      "series": "Apple M5",
+      "release_year": 2025,
+      "package_id": "apple-sip-bare-die",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "apple-m5"
+      ],
+      "die_signatures": [
+        "apple-m5x1"
+      ]
+    },
+    {
+      "id": "apple-m5-pro-devices",
+      "name": "Apple M5 Pro (MacBook Pro 14/16 / Mac mini 2026)",
+      "aliases": [
+        "M5 Pro",
+        "Apple M5 Pro"
+      ],
+      "vendor": "Apple",
+      "category": "soc",
+      "platform": "mobile",
+      "series": "Apple M5",
+      "release_year": 2026,
+      "package_id": "apple-sip-bare-die",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "apple-m5-fusion-cpu-tile",
+        "apple-m5-pro-gpu-tile"
+      ],
+      "die_signatures": [
+        "apple-m5-fusion-cpu-tilex1+apple-m5-pro-gpu-tilex1"
+      ]
+    },
+    {
+      "id": "apple-m5-max-devices",
+      "name": "Apple M5 Max (MacBook Pro 14/16 / Mac Studio 2026)",
+      "aliases": [
+        "M5 Max",
+        "Apple M5 Max"
+      ],
+      "vendor": "Apple",
+      "category": "soc",
+      "platform": "mobile",
+      "series": "Apple M5",
+      "release_year": 2026,
+      "package_id": "apple-sip-bare-die",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "apple-m5-fusion-cpu-tile",
+        "apple-m5-max-gpu-tile"
+      ],
+      "die_signatures": [
+        "apple-m5-fusion-cpu-tilex1+apple-m5-max-gpu-tilex1"
+      ]
+    },
+    {
+      "id": "apple-m5-ultra-devices",
+      "name": "Apple M5 Ultra (Mac Studio 2026)",
+      "aliases": [
+        "M5 Ultra",
+        "Apple M5 Ultra"
+      ],
+      "vendor": "Apple",
+      "category": "soc",
+      "platform": "desktop",
+      "series": "Apple M5",
+      "release_year": 2026,
+      "package_id": "apple-ultrafusion-package",
+      "has_ihs": false,
+      "is_mixed_die": false,
+      "die_ids": [
+        "apple-m5-fusion-cpu-tile",
+        "apple-m5-max-gpu-tile"
+      ],
+      "die_signatures": [
+        "apple-m5-fusion-cpu-tilex2+apple-m5-max-gpu-tilex2"
+      ]
+    }
+  ],
+  "dies_index": [
+    {
+      "id": "amd-zeppelin-14nm",
+      "vendor": "AMD",
+      "category": "cpu",
+      "codename": "Zeppelin (Summit Ridge / Zen 1)",
+      "stepping": "B1",
+      "architecture": "Zen",
+      "role": "monolithic_cpu",
+      "area_mm2": 213,
+      "length_mm": 22.05,
+      "width_mm": 9.66,
+      "precision": "measured",
+      "product_count": 3
+    },
+    {
+      "id": "amd-zeppelin-12nm",
+      "vendor": "AMD",
+      "category": "cpu",
+      "codename": "Zeppelin (Pinnacle Ridge / Zen+)",
+      "stepping": "B2",
+      "architecture": "Zen+",
+      "role": "monolithic_cpu",
+      "area_mm2": 213,
+      "length_mm": 21.94,
+      "width_mm": 9.65,
+      "precision": "measured",
+      "product_count": 4
+    },
+    {
+      "id": "amd-raven-ridge",
+      "vendor": "AMD",
+      "category": "apu",
+      "codename": "Raven Ridge",
+      "stepping": null,
+      "architecture": "Zen + Vega 11",
+      "role": "monolithic_apu",
+      "area_mm2": 209.78,
+      "length_mm": 19.2,
+      "width_mm": 10.9,
+      "precision": "measured",
+      "product_count": 2
+    },
+    {
+      "id": "amd-picasso",
+      "vendor": "AMD",
+      "category": "apu",
+      "codename": "Picasso",
+      "stepping": null,
+      "architecture": "Zen+ + Vega 11",
+      "role": "monolithic_apu",
+      "area_mm2": 210,
+      "length_mm": 19.16,
+      "width_mm": 10.88,
+      "precision": "measured",
+      "product_count": 1
+    },
+    {
+      "id": "amd-dali",
+      "vendor": "AMD",
+      "category": "apu",
+      "codename": "Dali / Raven 2",
+      "stepping": null,
+      "architecture": "Zen + Vega 3",
+      "role": "monolithic_apu",
+      "area_mm2": 149,
+      "length_mm": 12.8,
+      "width_mm": 11.6,
+      "precision": "measured",
+      "product_count": 1
+    },
+    {
+      "id": "amd-zen2-ccd",
+      "vendor": "AMD",
+      "category": "cpu",
+      "codename": "Matisse CCD (Zen 2)",
+      "stepping": null,
+      "architecture": "Zen 2",
+      "role": "cpu_ccd",
+      "area_mm2": 74,
+      "length_mm": 10.32,
+      "width_mm": 7.34,
+      "precision": "measured",
+      "product_count": 3
+    },
+    {
+      "id": "amd-renoir",
+      "vendor": "AMD",
+      "category": "apu",
+      "codename": "Renoir / Lucienne",
+      "stepping": null,
+      "architecture": "Zen 2 + Vega 8",
+      "role": "monolithic_apu",
+      "area_mm2": 156,
+      "length_mm": 13.98,
+      "width_mm": 11.09,
+      "precision": "measured",
+      "product_count": 2
+    },
+    {
+      "id": "amd-aerith",
+      "vendor": "AMD",
+      "category": "apu",
+      "codename": "Aerith / Van Gogh (7nm)",
+      "stepping": null,
+      "architecture": "Zen 2 + RDNA 2",
+      "role": "monolithic_apu",
+      "area_mm2": 163,
+      "length_mm": 13.3,
+      "width_mm": 12.1,
+      "precision": "measured",
+      "product_count": 2
+    },
+    {
+      "id": "amd-sephiroth",
+      "vendor": "AMD",
+      "category": "apu",
+      "codename": "Sephiroth (6nm)",
+      "stepping": null,
+      "architecture": "Zen 2 + RDNA 2",
+      "role": "monolithic_apu",
+      "area_mm2": 131,
+      "length_mm": null,
+      "width_mm": null,
+      "precision": "area_only",
+      "product_count": 1
+    },
+    {
+      "id": "amd-mendocino",
+      "vendor": "AMD",
+      "category": "apu",
+      "codename": "Mendocino",
+      "stepping": null,
+      "architecture": "Zen 2 + RDNA 2 (2 CU)",
+      "role": "monolithic_apu",
+      "area_mm2": 100,
+      "length_mm": 10.24,
+      "width_mm": 9.7,
+      "precision": "measured",
+      "product_count": 1
+    },
+    {
+      "id": "amd-zen3-ccd",
+      "vendor": "AMD",
+      "category": "cpu",
+      "codename": "Vermeer CCD (Zen 3)",
+      "stepping": null,
+      "architecture": "Zen 3",
+      "role": "cpu_ccd",
+      "area_mm2": 80.7,
+      "length_mm": 11.27,
+      "width_mm": 7.43,
+      "precision": "measured",
+      "product_count": 8
+    },
+    {
+      "id": "amd-am4-ciod",
+      "vendor": "AMD",
+      "category": "cpu",
+      "codename": "AM4 cIOD (Matisse/Vermeer)",
+      "stepping": null,
+      "architecture": "Zen 2 / Zen 3 I/O",
+      "role": "cpu_iod",
+      "area_mm2": 125,
+      "length_mm": 12.92,
+      "width_mm": 9.67,
+      "precision": "measured",
+      "product_count": 11
+    },
+    {
+      "id": "amd-cezanne",
+      "vendor": "AMD",
+      "category": "apu",
+      "codename": "Cezanne",
+      "stepping": null,
+      "architecture": "Zen 3 + Vega",
+      "role": "monolithic_apu",
+      "area_mm2": 180,
+      "length_mm": 13.91,
+      "width_mm": 12.91,
+      "precision": "measured",
+      "product_count": 4
+    },
+    {
+      "id": "amd-rembrandt",
+      "vendor": "AMD",
+      "category": "apu",
+      "codename": "Rembrandt",
+      "stepping": null,
+      "architecture": "Zen 3+ + RDNA 2",
+      "role": "monolithic_apu",
+      "area_mm2": 210,
+      "length_mm": 16.25,
+      "width_mm": 12.84,
+      "precision": "measured",
+      "product_count": 2
+    },
+    {
+      "id": "amd-zen4-ccd",
+      "vendor": "AMD",
+      "category": "cpu",
+      "codename": "Raphael CCD (Zen 4)",
+      "stepping": null,
+      "architecture": "Zen 4",
+      "role": "cpu_ccd",
+      "area_mm2": 71,
+      "length_mm": 10.36,
+      "width_mm": 6.71,
+      "precision": "measured",
+      "product_count": 7
+    },
+    {
+      "id": "amd-am5-ciod",
+      "vendor": "AMD",
+      "category": "cpu",
+      "codename": "AM5 cIOD (Raphael/Granite Ridge)",
+      "stepping": null,
+      "architecture": "Zen 4 / Zen 5 Client I/O",
+      "role": "cpu_iod",
+      "area_mm2": 122,
+      "length_mm": null,
+      "width_mm": null,
+      "precision": "area_only",
+      "product_count": 14
+    },
+    {
+      "id": "amd-phoenix",
+      "vendor": "AMD",
+      "category": "apu",
+      "codename": "Phoenix / Hawk Point (PHX1)",
+      "stepping": null,
+      "architecture": "Zen 4 + RDNA 3",
+      "role": "monolithic_apu",
+      "area_mm2": 178,
+      "length_mm": 15.91,
+      "width_mm": 11.11,
+      "precision": "measured",
+      "product_count": 9
+    },
+    {
+      "id": "amd-phoenix2",
+      "vendor": "AMD",
+      "category": "apu",
+      "codename": "Phoenix 2 (PHX2)",
+      "stepping": null,
+      "architecture": "Zen 4 + Zen 4c + RDNA 3",
+      "role": "monolithic_apu",
+      "area_mm2": 137,
+      "length_mm": 15.01,
+      "width_mm": 9.06,
+      "precision": "measured",
+      "product_count": 4
+    },
+    {
+      "id": "amd-zen5-ccd",
+      "vendor": "AMD",
+      "category": "cpu",
+      "codename": "Granite Ridge CCD (Zen 5)",
+      "stepping": null,
+      "architecture": "Zen 5",
+      "role": "cpu_ccd",
+      "area_mm2": 70.6,
+      "length_mm": 9.05,
+      "width_mm": 7.76,
+      "precision": "measured",
+      "product_count": 7
+    },
+    {
+      "id": "amd-strix-point",
+      "vendor": "AMD",
+      "category": "apu",
+      "codename": "Strix Point",
+      "stepping": null,
+      "architecture": "Zen 5 + Zen 5c + RDNA 3.5",
+      "role": "monolithic_apu",
+      "area_mm2": 232.5,
+      "length_mm": 18.71,
+      "width_mm": 12.06,
+      "precision": "measured",
+      "product_count": 5
+    },
+    {
+      "id": "amd-strix-halo-ccd",
+      "vendor": "AMD",
+      "category": "cpu",
+      "codename": "Strix Halo CCD (Zen 5)",
+      "stepping": null,
+      "architecture": "Zen 5",
+      "role": "cpu_ccd",
+      "area_mm2": 66.3,
+      "length_mm": 9.06,
+      "width_mm": 7.33,
+      "precision": "measured",
+      "product_count": 2
+    },
+    {
+      "id": "amd-strix-halo-iod",
+      "vendor": "AMD",
+      "category": "apu",
+      "codename": "Strix Halo IOD / iGPU",
+      "stepping": null,
+      "architecture": "RDNA 3.5 + XDNA 2 + I/O",
+      "role": "cpu_iod",
+      "area_mm2": 307.6,
+      "length_mm": 19.18,
+      "width_mm": 16.02,
+      "precision": "measured",
+      "product_count": 2
+    },
+    {
+      "id": "amd-krackan-point",
+      "vendor": "AMD",
+      "category": "apu",
+      "codename": "Krackan Point (KRK1)",
+      "stepping": null,
+      "architecture": "Zen 5 + Zen 5c + RDNA 3.5 (8 CU)",
+      "role": "monolithic_apu",
+      "area_mm2": null,
+      "length_mm": null,
+      "width_mm": null,
+      "precision": "area_only",
+      "product_count": 2
+    },
+    {
+      "id": "intel-skl-s-4p2",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Skylake-S (4+2)",
+      "stepping": "R0",
+      "architecture": "Skylake (6th Gen)",
+      "role": "monolithic_cpu",
+      "area_mm2": 122.4,
+      "length_mm": 13.52,
+      "width_mm": 9.05,
+      "precision": "measured",
+      "product_count": 2
+    },
+    {
+      "id": "intel-skl-s-2p2",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Skylake-S (2+2)",
+      "stepping": "S0",
+      "architecture": "Skylake (6th Gen)",
+      "role": "monolithic_cpu",
+      "area_mm2": 98.6,
+      "length_mm": null,
+      "width_mm": null,
+      "precision": "area_only",
+      "product_count": 2
+    },
+    {
+      "id": "intel-kbl-s-4p2",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Kaby Lake-S / Coffee Lake-S (4+2)",
+      "stepping": "B0",
+      "architecture": "Kaby Lake / Coffee Lake 4-Core",
+      "role": "monolithic_cpu",
+      "area_mm2": 126,
+      "length_mm": null,
+      "width_mm": null,
+      "precision": "area_only",
+      "product_count": 3
+    },
+    {
+      "id": "intel-cfl-s-6p2-u0",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Coffee Lake-S (6+2)",
+      "stepping": "U0",
+      "architecture": "Coffee Lake (8th/9th Gen)",
+      "role": "monolithic_cpu",
+      "area_mm2": 149.6,
+      "length_mm": 16.3,
+      "width_mm": 9.2,
+      "precision": "measured",
+      "product_count": 6
+    },
+    {
+      "id": "intel-cfl-s-8p2-p0r0",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Coffee Lake-S Refresh (8+2)",
+      "stepping": "P0 / R0",
+      "architecture": "Coffee Lake Refresh (9th Gen)",
+      "role": "monolithic_cpu",
+      "area_mm2": 174,
+      "length_mm": 19.6,
+      "width_mm": 9.2,
+      "precision": "measured",
+      "product_count": 5
+    },
+    {
+      "id": "intel-cml-s-6p2-g1",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Comet Lake-S (6+2)",
+      "stepping": "G1",
+      "architecture": "Comet Lake (10th Gen)",
+      "role": "monolithic_cpu",
+      "area_mm2": 150,
+      "length_mm": null,
+      "width_mm": null,
+      "precision": "area_only",
+      "product_count": 3
+    },
+    {
+      "id": "intel-cml-s-10p2-q0",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Comet Lake-S (10+2)",
+      "stepping": "Q0",
+      "architecture": "Comet Lake (10th Gen)",
+      "role": "monolithic_cpu",
+      "area_mm2": 206.1,
+      "length_mm": 22.4,
+      "width_mm": 9.2,
+      "precision": "measured",
+      "product_count": 4
+    },
+    {
+      "id": "intel-rkl-s-8p1-b0",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Rocket Lake-S (8+1)",
+      "stepping": "B0",
+      "architecture": "Cypress Cove (11th Gen)",
+      "role": "monolithic_cpu",
+      "area_mm2": 276,
+      "length_mm": 23.99,
+      "width_mm": 11.62,
+      "precision": "measured",
+      "product_count": 2
+    },
+    {
+      "id": "intel-icl-u-4p2",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Ice Lake-U (4+2)",
+      "stepping": "D1",
+      "architecture": "Sunny Cove (10th Gen Mobile)",
+      "role": "monolithic_cpu",
+      "area_mm2": 122.5,
+      "length_mm": 11.4,
+      "width_mm": 10.7,
+      "precision": "measured",
+      "product_count": 1
+    },
+    {
+      "id": "intel-tgl-up3-4c",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Tiger Lake-UP3 / H35 (4C + 96 EU)",
+      "stepping": "B1",
+      "architecture": "Willow Cove (11th Gen Mobile)",
+      "role": "monolithic_cpu",
+      "area_mm2": 146.1,
+      "length_mm": 13.6,
+      "width_mm": 10.7,
+      "precision": "measured",
+      "product_count": 1
+    },
+    {
+      "id": "intel-tgl-h45-8c",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Tiger Lake-H45 (8C + 32 EU)",
+      "stepping": "R0",
+      "architecture": "Willow Cove (11th Gen Mobile H)",
+      "role": "monolithic_cpu",
+      "area_mm2": 190,
+      "length_mm": null,
+      "width_mm": null,
+      "precision": "area_only",
+      "product_count": 1
+    },
+    {
+      "id": "intel-adl-s-c0",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Alder Lake-S (8P+8E)",
+      "stepping": "C0",
+      "architecture": "Alder Lake",
+      "role": "monolithic_cpu",
+      "area_mm2": 215.25,
+      "length_mm": 20.5,
+      "width_mm": 10.5,
+      "precision": "measured",
+      "product_count": 9
+    },
+    {
+      "id": "intel-adl-s-h0",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Alder Lake-S (6P+0E)",
+      "stepping": "H0",
+      "architecture": "Alder Lake",
+      "role": "monolithic_cpu",
+      "area_mm2": 162.75,
+      "length_mm": 15.5,
+      "width_mm": 10.5,
+      "precision": "measured",
+      "product_count": 4
+    },
+    {
+      "id": "intel-rpl-s-b0",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Raptor Lake-S (8P+16E)",
+      "stepping": "B0",
+      "architecture": "Raptor Lake",
+      "role": "monolithic_cpu",
+      "area_mm2": 257,
+      "length_mm": 23.8,
+      "width_mm": 10.8,
+      "precision": "measured",
+      "product_count": 10
+    },
+    {
+      "id": "intel-adl-p-6p8e",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Alder Lake-P / Raptor Lake-H (6P+8E)",
+      "stepping": null,
+      "architecture": "Alder Lake / Raptor Lake Mobile",
+      "role": "monolithic_cpu",
+      "area_mm2": 217.18,
+      "length_mm": 20.45,
+      "width_mm": 10.62,
+      "precision": "measured",
+      "product_count": 2
+    },
+    {
+      "id": "intel-adl-pch-p",
+      "vendor": "Intel",
+      "category": "chipset",
+      "codename": "Alder/Raptor Lake PCH-P",
+      "stepping": null,
+      "architecture": "Intel Mobile PCH",
+      "role": "pch_die",
+      "area_mm2": 54,
+      "length_mm": null,
+      "width_mm": null,
+      "precision": "area_only",
+      "product_count": 2
+    },
+    {
+      "id": "intel-mtl-compute",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Meteor Lake Compute Tile (6P+8E)",
+      "stepping": null,
+      "architecture": "Meteor Lake (Redwood Cove + Crestmont)",
+      "role": "cpu_compute_tile",
+      "area_mm2": 69.7,
+      "length_mm": 8.59,
+      "width_mm": 7.93,
+      "precision": "measured",
+      "product_count": 2
+    },
+    {
+      "id": "intel-mtl-soc",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Meteor Lake SoC Tile",
+      "stepping": null,
+      "architecture": "Meteor Lake",
+      "role": "cpu_soc_tile",
+      "area_mm2": 100.2,
+      "length_mm": 10.67,
+      "width_mm": 9.07,
+      "precision": "measured",
+      "product_count": 2
+    },
+    {
+      "id": "intel-mtl-gpu",
+      "vendor": "Intel",
+      "category": "gpu",
+      "codename": "Meteor Lake GPU Tile (Xe-LPG 8-Xe)",
+      "stepping": null,
+      "architecture": "Xe-LPG",
+      "role": "cpu_gpu_tile",
+      "area_mm2": 44.3,
+      "length_mm": 9.97,
+      "width_mm": 4.2,
+      "precision": "measured",
+      "product_count": 2
+    },
+    {
+      "id": "intel-mtl-ioe",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Meteor Lake I/O Extender Tile",
+      "stepping": null,
+      "architecture": "Meteor Lake",
+      "role": "cpu_io_tile",
+      "area_mm2": 27.4,
+      "length_mm": 9.2,
+      "width_mm": 2.98,
+      "precision": "measured",
+      "product_count": 2
+    },
+    {
+      "id": "intel-lnl-compute",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Lunar Lake Compute Tile",
+      "stepping": null,
+      "architecture": "Lunar Lake (Lion Cove + Skymont + Xe2)",
+      "role": "cpu_compute_tile",
+      "area_mm2": 139.6,
+      "length_mm": 16.27,
+      "width_mm": 8.58,
+      "precision": "measured",
+      "product_count": 2
+    },
+    {
+      "id": "intel-lnl-pct",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Lunar Lake Platform Controller Tile",
+      "stepping": null,
+      "architecture": "Lunar Lake",
+      "role": "cpu_soc_tile",
+      "area_mm2": 46,
+      "length_mm": 11.51,
+      "width_mm": 3.97,
+      "precision": "measured",
+      "product_count": 2
+    },
+    {
+      "id": "intel-arl-s-compute-8p16e",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Arrow Lake-S Compute Tile (8P+16E)",
+      "stepping": "B0",
+      "architecture": "Arrow Lake (Lion Cove + Skymont)",
+      "role": "cpu_compute_tile",
+      "area_mm2": 117.4,
+      "length_mm": 15.01,
+      "width_mm": 7.82,
+      "precision": "measured",
+      "product_count": 5
+    },
+    {
+      "id": "intel-arl-s-soc",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Arrow Lake-S SoC Tile",
+      "stepping": null,
+      "architecture": "Arrow Lake",
+      "role": "cpu_soc_tile",
+      "area_mm2": 86.7,
+      "length_mm": null,
+      "width_mm": null,
+      "precision": "area_only",
+      "product_count": 5
+    },
+    {
+      "id": "intel-arl-s-ioe",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Arrow Lake-S I/O Tile",
+      "stepping": null,
+      "architecture": "Arrow Lake",
+      "role": "cpu_io_tile",
+      "area_mm2": 24.5,
+      "length_mm": null,
+      "width_mm": null,
+      "precision": "area_only",
+      "product_count": 5
+    },
+    {
+      "id": "intel-arl-s-gpu",
+      "vendor": "Intel",
+      "category": "gpu",
+      "codename": "Arrow Lake-S Graphics Tile (4 Xe-LPG)",
+      "stepping": null,
+      "architecture": "Xe-LPG",
+      "role": "cpu_gpu_tile",
+      "area_mm2": 23.1,
+      "length_mm": 10.15,
+      "width_mm": 2.28,
+      "precision": "measured",
+      "product_count": 5
+    },
+    {
+      "id": "intel-ptl-compute-16c",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Panther Lake Compute Tile (16C)",
+      "stepping": null,
+      "architecture": "Panther Lake (Cougar Cove + Darkmont)",
+      "role": "cpu_compute_tile",
+      "area_mm2": 115,
+      "length_mm": 14.32,
+      "width_mm": 8.04,
+      "precision": "measured",
+      "product_count": 3
+    },
+    {
+      "id": "intel-ptl-gpu-4xe3",
+      "vendor": "Intel",
+      "category": "gpu",
+      "codename": "Panther Lake GPU Tile (4 Xe3)",
+      "stepping": null,
+      "architecture": "Xe3-LPG (Celestial)",
+      "role": "cpu_gpu_tile",
+      "area_mm2": 55.2,
+      "length_mm": 8.14,
+      "width_mm": 6.78,
+      "precision": "measured",
+      "product_count": 1
+    },
+    {
+      "id": "intel-ptl-gpu-12xe3",
+      "vendor": "Intel",
+      "category": "gpu",
+      "codename": "Panther Lake GPU Tile (12 Xe3 / Arc B390)",
+      "stepping": null,
+      "architecture": "Xe3-LPG (Celestial)",
+      "role": "cpu_gpu_tile",
+      "area_mm2": 54.7,
+      "length_mm": null,
+      "width_mm": null,
+      "precision": "area_only",
+      "product_count": 2
+    },
+    {
+      "id": "intel-ptl-io",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Panther Lake Platform Controller / I/O Tile",
+      "stepping": null,
+      "architecture": "Panther Lake",
+      "role": "cpu_io_tile",
+      "area_mm2": 49.8,
+      "length_mm": 12.44,
+      "width_mm": 4,
+      "precision": "measured",
+      "product_count": 3
+    },
+    {
+      "id": "amd-polaris10",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "Polaris 10 (Ellesmere)",
+      "stepping": null,
+      "architecture": "GCN 4.0 (Polaris)",
+      "role": "monolithic_gpu",
+      "area_mm2": 232,
+      "length_mm": 17.64,
+      "width_mm": 13.82,
+      "precision": "measured",
+      "product_count": 3
+    },
+    {
+      "id": "amd-polaris20",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "Polaris 20 (Ellesmere Refresh)",
+      "stepping": null,
+      "architecture": "GCN 4.0 (Polaris)",
+      "role": "monolithic_gpu",
+      "area_mm2": 232,
+      "length_mm": 17.64,
+      "width_mm": 13.82,
+      "precision": "measured",
+      "product_count": 3
+    },
+    {
+      "id": "amd-polaris30",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "Polaris 30 (Ellesmere 12nm)",
+      "stepping": null,
+      "architecture": "GCN 4.0 (Polaris)",
+      "role": "monolithic_gpu",
+      "area_mm2": 232,
+      "length_mm": null,
+      "width_mm": null,
+      "precision": "area_only",
+      "product_count": 1
+    },
+    {
+      "id": "amd-polaris11",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "Polaris 11 (Baffin)",
+      "stepping": null,
+      "architecture": "GCN 4.0 (Polaris)",
+      "role": "monolithic_gpu",
+      "area_mm2": 123,
+      "length_mm": 12.15,
+      "width_mm": 10.65,
+      "precision": "measured",
+      "product_count": 1
+    },
+    {
+      "id": "amd-polaris21",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "Polaris 21 (Baffin Refresh)",
+      "stepping": null,
+      "architecture": "GCN 4.0 (Polaris)",
+      "role": "monolithic_gpu",
+      "area_mm2": 123,
+      "length_mm": 12.15,
+      "width_mm": 10.65,
+      "precision": "measured",
+      "product_count": 2
+    },
+    {
+      "id": "amd-polaris12",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "Polaris 12 / 23 (Lexa)",
+      "stepping": null,
+      "architecture": "GCN 4.0 (Polaris)",
+      "role": "monolithic_gpu",
+      "area_mm2": 101,
+      "length_mm": 12.06,
+      "width_mm": 8.65,
+      "precision": "measured",
+      "product_count": 1
+    },
+    {
+      "id": "amd-vega10",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "Vega 10 (Greenland)",
+      "stepping": null,
+      "architecture": "GCN 5.0 (Vega)",
+      "role": "gpu_hbm_package",
+      "area_mm2": 486,
+      "length_mm": 26.1,
+      "width_mm": 19.53,
+      "precision": "measured",
+      "product_count": 1
+    },
+    {
+      "id": "amd-vega20",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "Vega 20",
+      "stepping": null,
+      "architecture": "GCN 5.1 (Vega 7nm)",
+      "role": "gpu_hbm_package",
+      "area_mm2": 331,
+      "length_mm": 22.87,
+      "width_mm": 14.47,
+      "precision": "measured",
+      "product_count": 1
+    },
+    {
+      "id": "amd-navi10",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "Navi 10",
+      "stepping": null,
+      "architecture": "RDNA 1",
+      "role": "monolithic_gpu",
+      "area_mm2": 251,
+      "length_mm": 17.64,
+      "width_mm": 14.15,
+      "precision": "measured",
+      "product_count": 3
+    },
+    {
+      "id": "amd-navi14",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "Navi 14",
+      "stepping": null,
+      "architecture": "RDNA 1",
+      "role": "monolithic_gpu",
+      "area_mm2": 158,
+      "length_mm": 13.62,
+      "width_mm": 11.52,
+      "precision": "measured",
+      "product_count": 1
+    },
+    {
+      "id": "amd-navi21",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "Navi 21",
+      "stepping": null,
+      "architecture": "RDNA 2",
+      "role": "monolithic_gpu",
+      "area_mm2": 520,
+      "length_mm": 28.45,
+      "width_mm": 18.25,
+      "precision": "measured",
+      "product_count": 4
+    },
+    {
+      "id": "amd-navi22",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "Navi 22",
+      "stepping": null,
+      "architecture": "RDNA 2",
+      "role": "monolithic_gpu",
+      "area_mm2": 335,
+      "length_mm": 18.33,
+      "width_mm": 18.28,
+      "precision": "measured",
+      "product_count": 4
+    },
+    {
+      "id": "amd-navi23",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "Navi 23",
+      "stepping": null,
+      "architecture": "RDNA 2",
+      "role": "monolithic_gpu",
+      "area_mm2": 237,
+      "length_mm": 16.51,
+      "width_mm": 14.28,
+      "precision": "measured",
+      "product_count": 3
+    },
+    {
+      "id": "amd-navi24",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "Navi 24",
+      "stepping": null,
+      "architecture": "RDNA 2",
+      "role": "monolithic_gpu",
+      "area_mm2": 107,
+      "length_mm": null,
+      "width_mm": null,
+      "precision": "area_only",
+      "product_count": 2
+    },
+    {
+      "id": "amd-navi31-gcd",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "Navi 31 GCD",
+      "stepping": null,
+      "architecture": "RDNA 3",
+      "role": "gpu_gcd",
+      "area_mm2": 300,
+      "length_mm": null,
+      "width_mm": null,
+      "precision": "area_only",
+      "product_count": 3
+    },
+    {
+      "id": "amd-navi32-gcd",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "Navi 32 GCD",
+      "stepping": null,
+      "architecture": "RDNA 3",
+      "role": "gpu_gcd",
+      "area_mm2": 200,
+      "length_mm": null,
+      "width_mm": null,
+      "precision": "area_only",
+      "product_count": 2
+    },
+    {
+      "id": "amd-rdna3-mcd",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "RDNA 3 MCD",
+      "stepping": null,
+      "architecture": "RDNA 3",
+      "role": "gpu_mcd",
+      "area_mm2": 37,
+      "length_mm": null,
+      "width_mm": null,
+      "precision": "area_only",
+      "product_count": 5
+    },
+    {
+      "id": "amd-navi33",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "Navi 33",
+      "stepping": null,
+      "architecture": "RDNA 3",
+      "role": "monolithic_gpu",
+      "area_mm2": 204,
+      "length_mm": null,
+      "width_mm": null,
+      "precision": "area_only",
+      "product_count": 3
+    },
+    {
+      "id": "amd-navi48",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "Navi 48",
+      "stepping": null,
+      "architecture": "RDNA 4",
+      "role": "monolithic_gpu",
+      "area_mm2": 356.5,
+      "length_mm": null,
+      "width_mm": null,
+      "precision": "area_only",
+      "product_count": 3
+    },
+    {
+      "id": "amd-navi44",
+      "vendor": "AMD",
+      "category": "gpu",
+      "codename": "Navi 44",
+      "stepping": null,
+      "architecture": "RDNA 4",
+      "role": "monolithic_gpu",
+      "area_mm2": 199,
+      "length_mm": null,
+      "width_mm": null,
+      "precision": "area_only",
+      "product_count": 3
+    },
+    {
+      "id": "intel-acm-g10",
+      "vendor": "Intel",
+      "category": "gpu",
+      "codename": "ACM-G10",
+      "stepping": null,
+      "architecture": "Alchemist (Xe-HPG)",
+      "role": "monolithic_gpu",
+      "area_mm2": 406,
+      "length_mm": null,
+      "width_mm": null,
+      "precision": "area_only",
+      "product_count": 3
+    },
+    {
+      "id": "intel-acm-g11",
+      "vendor": "Intel",
+      "category": "gpu",
+      "codename": "ACM-G11",
+      "stepping": null,
+      "architecture": "Alchemist (Xe-HPG)",
+      "role": "monolithic_gpu",
+      "area_mm2": 157,
+      "length_mm": null,
+      "width_mm": null,
+      "precision": "area_only",
+      "product_count": 2
+    },
+    {
+      "id": "intel-bmg-g21",
+      "vendor": "Intel",
+      "category": "gpu",
+      "codename": "BMG-G21",
+      "stepping": null,
+      "architecture": "Battlemage (Xe2-HPG)",
+      "role": "monolithic_gpu",
+      "area_mm2": 272,
+      "length_mm": null,
+      "width_mm": null,
+      "precision": "area_only",
+      "product_count": 2
+    },
+    {
+      "id": "nvidia-gp102",
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "codename": "GP102",
+      "stepping": null,
+      "architecture": "Pascal",
+      "role": "monolithic_gpu",
+      "area_mm2": 471,
+      "length_mm": 24.45,
+      "width_mm": 19.65,
+      "precision": "measured",
+      "product_count": 2
+    },
+    {
+      "id": "nvidia-gp104",
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "codename": "GP104",
+      "stepping": null,
+      "architecture": "Pascal",
+      "role": "monolithic_gpu",
+      "area_mm2": 314,
+      "length_mm": 19.49,
+      "width_mm": 16.56,
+      "precision": "measured",
+      "product_count": 6
+    },
+    {
+      "id": "nvidia-gp106",
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "codename": "GP106",
+      "stepping": null,
+      "architecture": "Pascal",
+      "role": "monolithic_gpu",
+      "area_mm2": 200,
+      "length_mm": 17.7,
+      "width_mm": 11.54,
+      "precision": "measured",
+      "product_count": 3
+    },
+    {
+      "id": "nvidia-gp107",
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "codename": "GP107",
+      "stepping": null,
+      "architecture": "Pascal",
+      "role": "monolithic_gpu",
+      "area_mm2": 132,
+      "length_mm": null,
+      "width_mm": null,
+      "precision": "area_only",
+      "product_count": 2
+    },
+    {
+      "id": "nvidia-gp108",
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "codename": "GP108",
+      "stepping": null,
+      "architecture": "Pascal",
+      "role": "monolithic_gpu",
+      "area_mm2": 74,
+      "length_mm": null,
+      "width_mm": null,
+      "precision": "area_only",
+      "product_count": 2
+    },
+    {
+      "id": "nvidia-tu102",
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "codename": "TU102",
+      "stepping": null,
+      "architecture": "Turing",
+      "role": "monolithic_gpu",
+      "area_mm2": 754,
+      "length_mm": 30.92,
+      "width_mm": 24.72,
+      "precision": "measured",
+      "product_count": 1
+    },
+    {
+      "id": "nvidia-tu104",
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "codename": "TU104",
+      "stepping": null,
+      "architecture": "Turing",
+      "role": "monolithic_gpu",
+      "area_mm2": 545,
+      "length_mm": 24.5,
+      "width_mm": 22.69,
+      "precision": "measured",
+      "product_count": 5
+    },
+    {
+      "id": "nvidia-tu106",
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "codename": "TU106",
+      "stepping": null,
+      "architecture": "Turing",
+      "role": "monolithic_gpu",
+      "area_mm2": 445,
+      "length_mm": 24.38,
+      "width_mm": 18.59,
+      "precision": "measured",
+      "product_count": 6
+    },
+    {
+      "id": "nvidia-tu116",
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "codename": "TU116",
+      "stepping": null,
+      "architecture": "Turing",
+      "role": "monolithic_gpu",
+      "area_mm2": 284,
+      "length_mm": 22.46,
+      "width_mm": 12.85,
+      "precision": "measured",
+      "product_count": 4
+    },
+    {
+      "id": "nvidia-tu117",
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "codename": "TU117",
+      "stepping": null,
+      "architecture": "Turing",
+      "role": "monolithic_gpu",
+      "area_mm2": 200,
+      "length_mm": null,
+      "width_mm": null,
+      "precision": "area_only",
+      "product_count": 3
+    },
+    {
+      "id": "nvidia-ga102",
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "codename": "GA102",
+      "stepping": null,
+      "architecture": "Ampere",
+      "role": "monolithic_gpu",
+      "area_mm2": 628.4,
+      "length_mm": null,
+      "width_mm": null,
+      "precision": "area_only",
+      "product_count": 5
+    },
+    {
+      "id": "nvidia-ga103",
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "codename": "GA103",
+      "stepping": null,
+      "architecture": "Ampere",
+      "role": "monolithic_gpu",
+      "area_mm2": 496,
+      "length_mm": null,
+      "width_mm": null,
+      "precision": "area_only",
+      "product_count": 2
+    },
+    {
+      "id": "nvidia-ga104",
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "codename": "GA104",
+      "stepping": null,
+      "architecture": "Ampere",
+      "role": "monolithic_gpu",
+      "area_mm2": 392.5,
+      "length_mm": 20.2,
+      "width_mm": 20.11,
+      "precision": "measured",
+      "product_count": 7
+    },
+    {
+      "id": "nvidia-ga106",
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "codename": "GA106",
+      "stepping": null,
+      "architecture": "Ampere",
+      "role": "monolithic_gpu",
+      "area_mm2": 276,
+      "length_mm": 19.82,
+      "width_mm": 14.48,
+      "precision": "measured",
+      "product_count": 4
+    },
+    {
+      "id": "nvidia-ga107",
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "codename": "GA107",
+      "stepping": null,
+      "architecture": "Ampere",
+      "role": "monolithic_gpu",
+      "area_mm2": 200,
+      "length_mm": 14.67,
+      "width_mm": 13.97,
+      "precision": "measured",
+      "product_count": 4
+    },
+    {
+      "id": "nvidia-ad102",
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "codename": "AD102",
+      "stepping": null,
+      "architecture": "Ada Lovelace",
+      "role": "monolithic_gpu",
+      "area_mm2": 608.5,
+      "length_mm": 26.36,
+      "width_mm": 23.37,
+      "precision": "measured",
+      "product_count": 3
+    },
+    {
+      "id": "nvidia-ad103",
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "codename": "AD103",
+      "stepping": null,
+      "architecture": "Ada Lovelace",
+      "role": "monolithic_gpu",
+      "area_mm2": 378.6,
+      "length_mm": null,
+      "width_mm": null,
+      "precision": "area_only",
+      "product_count": 5
+    },
+    {
+      "id": "nvidia-ad104",
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "codename": "AD104",
+      "stepping": null,
+      "architecture": "Ada Lovelace",
+      "role": "monolithic_gpu",
+      "area_mm2": 294.5,
+      "length_mm": null,
+      "width_mm": null,
+      "precision": "area_only",
+      "product_count": 5
+    },
+    {
+      "id": "nvidia-ad106",
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "codename": "AD106",
+      "stepping": null,
+      "architecture": "Ada Lovelace",
+      "role": "monolithic_gpu",
+      "area_mm2": 188,
+      "length_mm": null,
+      "width_mm": null,
+      "precision": "area_only",
+      "product_count": 3
+    },
+    {
+      "id": "nvidia-ad107",
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "codename": "AD107",
+      "stepping": null,
+      "architecture": "Ada Lovelace",
+      "role": "monolithic_gpu",
+      "area_mm2": 159,
+      "length_mm": null,
+      "width_mm": null,
+      "precision": "area_only",
+      "product_count": 3
+    },
+    {
+      "id": "nvidia-gb202",
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "codename": "GB202",
+      "stepping": null,
+      "architecture": "Blackwell",
+      "role": "monolithic_gpu",
+      "area_mm2": 750,
+      "length_mm": 31.6,
+      "width_mm": 24.1,
+      "precision": "measured",
+      "product_count": 2
+    },
+    {
+      "id": "nvidia-gb203",
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "codename": "GB203",
+      "stepping": null,
+      "architecture": "Blackwell",
+      "role": "monolithic_gpu",
+      "area_mm2": 378,
+      "length_mm": null,
+      "width_mm": null,
+      "precision": "area_only",
+      "product_count": 5
+    },
+    {
+      "id": "nvidia-gb205",
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "codename": "GB205",
+      "stepping": null,
+      "architecture": "Blackwell",
+      "role": "monolithic_gpu",
+      "area_mm2": 263,
+      "length_mm": null,
+      "width_mm": null,
+      "precision": "area_only",
+      "product_count": 3
+    },
+    {
+      "id": "nvidia-gb206",
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "codename": "GB206",
+      "stepping": null,
+      "architecture": "Blackwell",
+      "role": "monolithic_gpu",
+      "area_mm2": 181,
+      "length_mm": null,
+      "width_mm": null,
+      "precision": "area_only",
+      "product_count": 4
+    },
+    {
+      "id": "nvidia-gb207",
+      "vendor": "NVIDIA",
+      "category": "gpu",
+      "codename": "GB207",
+      "stepping": null,
+      "architecture": "Blackwell",
+      "role": "monolithic_gpu",
+      "area_mm2": 149,
+      "length_mm": null,
+      "width_mm": null,
+      "precision": "area_only",
+      "product_count": 2
+    },
+    {
+      "id": "apple-m1",
+      "vendor": "Apple",
+      "category": "soc",
+      "codename": "Apple M1 (T8103 / APL1102)",
+      "stepping": null,
+      "architecture": "Firestorm + Icestorm / G13G",
+      "role": "monolithic_soc",
+      "area_mm2": 120.5,
+      "length_mm": 11.34,
+      "width_mm": 10.85,
+      "precision": "measured",
+      "product_count": 1
+    },
+    {
+      "id": "apple-m1-pro",
+      "vendor": "Apple",
+      "category": "soc",
+      "codename": "Apple M1 Pro (T6000 / Jade Chop)",
+      "stepping": null,
+      "architecture": "Firestorm + Icestorm / G13S",
+      "role": "monolithic_soc",
+      "area_mm2": 245,
+      "length_mm": 18.95,
+      "width_mm": 13.36,
+      "precision": "measured",
+      "product_count": 1
+    },
+    {
+      "id": "apple-m1-max",
+      "vendor": "Apple",
+      "category": "soc",
+      "codename": "Apple M1 Max (T6001 / Jade C)",
+      "stepping": null,
+      "architecture": "Firestorm + Icestorm / G13C",
+      "role": "monolithic_soc",
+      "area_mm2": 420.24,
+      "length_mm": 22.06,
+      "width_mm": 19.05,
+      "precision": "measured",
+      "product_count": 2
+    },
+    {
+      "id": "apple-m2",
+      "vendor": "Apple",
+      "category": "soc",
+      "codename": "Apple M2 (T8112 / Staten)",
+      "stepping": null,
+      "architecture": "Avalanche + Blizzard / G14G",
+      "role": "monolithic_soc",
+      "area_mm2": 155.25,
+      "length_mm": 12.93,
+      "width_mm": 11.85,
+      "precision": "measured",
+      "product_count": 1
+    },
+    {
+      "id": "apple-m2-pro",
+      "vendor": "Apple",
+      "category": "soc",
+      "codename": "Apple M2 Pro (T6020 / Rhodes Chop)",
+      "stepping": null,
+      "architecture": "Avalanche + Blizzard / G14S",
+      "role": "monolithic_soc",
+      "area_mm2": 293.06,
+      "length_mm": 20.77,
+      "width_mm": 14.19,
+      "precision": "measured",
+      "product_count": 1
+    },
+    {
+      "id": "apple-m2-max",
+      "vendor": "Apple",
+      "category": "soc",
+      "codename": "Apple M2 Max (T6021 / Rhodes 1C)",
+      "stepping": null,
+      "architecture": "Avalanche + Blizzard / G14C",
+      "role": "monolithic_soc",
+      "area_mm2": 485.6,
+      "length_mm": null,
+      "width_mm": null,
+      "precision": "area_only",
+      "product_count": 2
+    },
+    {
+      "id": "apple-m3",
+      "vendor": "Apple",
+      "category": "soc",
+      "codename": "Apple M3 (T8122 / Ibiza)",
+      "stepping": null,
+      "architecture": "M3 CPU + G15G GPU",
+      "role": "monolithic_soc",
+      "area_mm2": 146,
+      "length_mm": 13.57,
+      "width_mm": 11.24,
+      "precision": "measured",
+      "product_count": 1
+    },
+    {
+      "id": "apple-m3-pro",
+      "vendor": "Apple",
+      "category": "soc",
+      "codename": "Apple M3 Pro (T6030 / Lobos)",
+      "stepping": null,
+      "architecture": "M3 CPU + G15S GPU",
+      "role": "monolithic_soc",
+      "area_mm2": 219.22,
+      "length_mm": 15.92,
+      "width_mm": 13.77,
+      "precision": "measured",
+      "product_count": 1
+    },
+    {
+      "id": "apple-m3-max",
+      "vendor": "Apple",
+      "category": "soc",
+      "codename": "Apple M3 Max (T6031 / Palma)",
+      "stepping": null,
+      "architecture": "M3 CPU + G15C GPU",
+      "role": "monolithic_soc",
+      "area_mm2": 531,
+      "length_mm": null,
+      "width_mm": null,
+      "precision": "area_only",
+      "product_count": 2
+    },
+    {
+      "id": "apple-m4",
+      "vendor": "Apple",
+      "category": "soc",
+      "codename": "Apple M4 (T8132 / Donan)",
+      "stepping": null,
+      "architecture": "ARMv9.2 / G16G",
+      "role": "monolithic_soc",
+      "area_mm2": 165,
+      "length_mm": 13.21,
+      "width_mm": 12.82,
+      "precision": "measured",
+      "product_count": 1
+    },
+    {
+      "id": "apple-m4-pro",
+      "vendor": "Apple",
+      "category": "soc",
+      "codename": "Apple M4 Pro (T6040 / Brava S)",
+      "stepping": null,
+      "architecture": "ARMv9.2 / G16S",
+      "role": "monolithic_soc",
+      "area_mm2": 325,
+      "length_mm": null,
+      "width_mm": null,
+      "precision": "area_only",
+      "product_count": 1
+    },
+    {
+      "id": "apple-m4-max",
+      "vendor": "Apple",
+      "category": "soc",
+      "codename": "Apple M4 Max (T6041 / Brava C)",
+      "stepping": null,
+      "architecture": "ARMv9.2 / G16C",
+      "role": "monolithic_soc",
+      "area_mm2": 454,
+      "length_mm": null,
+      "width_mm": null,
+      "precision": "area_only",
+      "product_count": 1
+    },
+    {
+      "id": "apple-m5",
+      "vendor": "Apple",
+      "category": "soc",
+      "codename": "Apple M5 (T8142 / Hidra)",
+      "stepping": null,
+      "architecture": "M5 ARMv9 + Neural Accelerator GPU",
+      "role": "monolithic_soc",
+      "area_mm2": 155.8,
+      "length_mm": null,
+      "width_mm": null,
+      "precision": "area_only",
+      "product_count": 1
+    },
+    {
+      "id": "apple-m5-fusion-cpu-tile",
+      "vendor": "Apple",
+      "category": "soc",
+      "codename": "Apple M5 Pro/Max CPU Tile (Fusion Arch)",
+      "stepping": null,
+      "architecture": "M5 Fusion (18C CPU + NPU)",
+      "role": "cpu_compute_tile",
+      "area_mm2": 166.85,
+      "length_mm": 17.98,
+      "width_mm": 9.28,
+      "precision": "measured",
+      "product_count": 3
+    },
+    {
+      "id": "apple-m5-pro-gpu-tile",
+      "vendor": "Apple",
+      "category": "gpu",
+      "codename": "Apple M5 Pro GPU Tile (20C)",
+      "stepping": null,
+      "architecture": "M5 GPU + Media/Memory PHY",
+      "role": "cpu_gpu_tile",
+      "area_mm2": 160.47,
+      "length_mm": 19.57,
+      "width_mm": 8.2,
+      "precision": "measured",
+      "product_count": 1
+    },
+    {
+      "id": "apple-m5-max-gpu-tile",
+      "vendor": "Apple",
+      "category": "gpu",
+      "codename": "Apple M5 Max GPU Tile (40C)",
+      "stepping": null,
+      "architecture": "M5 GPU + Media/Memory PHY",
+      "role": "cpu_gpu_tile",
+      "area_mm2": 300,
+      "length_mm": null,
+      "width_mm": null,
+      "precision": "area_only",
+      "product_count": 2
+    },
+    {
+      "id": "nvidia-tegra-x1-erista",
+      "vendor": "NVIDIA",
+      "category": "soc",
+      "codename": "Tegra X1 Erista (T210 / ODNX02)",
+      "stepping": "A2",
+      "architecture": "ARM Cortex-A57 + Maxwell GM20B",
+      "role": "monolithic_soc",
+      "area_mm2": 118,
+      "length_mm": null,
+      "width_mm": null,
+      "precision": "area_only",
+      "product_count": 1
+    },
+    {
+      "id": "nvidia-tegra-x1-mariko",
+      "vendor": "NVIDIA",
+      "category": "soc",
+      "codename": "Tegra X1+ Mariko (T210B01 / ODNX10)",
+      "stepping": "A1",
+      "architecture": "ARM Cortex-A57 + Maxwell",
+      "role": "monolithic_soc",
+      "area_mm2": 100,
+      "length_mm": null,
+      "width_mm": null,
+      "precision": "area_only",
+      "product_count": 2
+    },
+    {
+      "id": "nvidia-tegra-t239",
+      "vendor": "NVIDIA",
+      "category": "soc",
+      "codename": "Tegra T239 (GMLX30)",
+      "stepping": "A1",
+      "architecture": "ARM Cortex-A78C + Ampere (12 SM / DLSS)",
+      "role": "monolithic_soc",
+      "area_mm2": 207.35,
+      "length_mm": 16.25,
+      "width_mm": 12.76,
+      "precision": "measured",
+      "product_count": 1
+    }
+  ]
+}

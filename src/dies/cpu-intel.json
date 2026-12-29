@@ -1,0 +1,824 @@
+{
+  "$schema": "../../schema/dies.schema.json",
+  "schema_version": "1.0.0",
+  "dies": [
+    {
+      "id": "intel-skl-s-4p2",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Skylake-S (4+2)",
+      "stepping": "R0",
+      "architecture": "Skylake (6th Gen)",
+      "role": "monolithic_cpu",
+      "process": {
+        "foundry": "Intel Foundry",
+        "node": "Intel 14nm"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 122.4,
+        "measured_area_mm2": 122.36,
+        "length_mm": 13.52,
+        "width_mm": 9.05,
+        "precision": "measured",
+        "note": "實測 13.52 × 9.05 mm（122.4 mm²）。"
+      },
+      "release_year": 2015,
+      "notes": "第 6 代四核主力核心（i7-6700K～i5-6400），亦混用於盒裝版 Pentium G4400（SR2DC）。",
+      "sources": [
+        "TechPowerUp / AnandTech (Skylake-S 4+2)"
+      ]
+    },
+    {
+      "id": "intel-skl-s-2p2",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Skylake-S (2+2)",
+      "stepping": "S0",
+      "architecture": "Skylake (6th Gen)",
+      "role": "monolithic_cpu",
+      "process": {
+        "foundry": "Intel Foundry",
+        "node": "Intel 14nm"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 98.6,
+        "measured_area_mm2": null,
+        "length_mm": null,
+        "width_mm": null,
+        "precision": "area_only",
+        "note": "原生雙核精簡裸晶，約 98.6–99 mm²。"
+      },
+      "release_year": 2015,
+      "notes": "用於 i3-6100 / 6300、Celeron G3900 及散片版 Pentium G4400（SR2HK）。",
+      "sources": [
+        "CPU-World / Technical.City (Skylake-S 2+2)"
+      ]
+    },
+    {
+      "id": "intel-kbl-s-4p2",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Kaby Lake-S / Coffee Lake-S (4+2)",
+      "stepping": "B0",
+      "architecture": "Kaby Lake / Coffee Lake 4-Core",
+      "role": "monolithic_cpu",
+      "process": {
+        "foundry": "Intel Foundry",
+        "node": "Intel 14nm+ / 14nm++"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 126.0,
+        "measured_area_mm2": null,
+        "length_mm": null,
+        "width_mm": null,
+        "precision": "area_only",
+        "note": "面積約 123–126 mm²，跨第 7 代四核旗艦（i7-7700K）至第 8 / 9 代原生四核 i3（i3-8100 / 9100F B0）。"
+      },
+      "release_year": 2017,
+      "notes": "經典 4+2 裸晶，橫跨 7700K、7600K 與 8/9 代 i3 原生四核版本。",
+      "sources": [
+        "TechPowerUp / WikiChip / CPU-World"
+      ]
+    },
+    {
+      "id": "intel-cfl-s-6p2-u0",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Coffee Lake-S (6+2)",
+      "stepping": "U0",
+      "architecture": "Coffee Lake (8th/9th Gen)",
+      "role": "monolithic_cpu",
+      "process": {
+        "foundry": "Intel Foundry",
+        "node": "Intel 14nm++"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 149.6,
+        "measured_area_mm2": 149.96,
+        "length_mm": 16.3,
+        "width_mm": 9.2,
+        "precision": "measured",
+        "note": "Fritzchens Fritz 實測 16.3 × 9.2 mm（149.6 mm²，der8auer 游標卡尺含邊緣測得 16.7 × 9.2 mm = 153.6 mm²）；頂蓋內皆採用矽脂導熱（pTIM）。"
+      },
+      "release_year": 2017,
+      "notes": "第 8 代主力（i7-8700K / i5-8400），亦混用於 9 代 i5-9400/9400F/9500F（U0 矽脂版）與部分 i3-9100F（SRF6N）。",
+      "sources": [
+        "Fritzchens Fritz / HardwareLuxx",
+        "der8auer / Tom's Hardware"
+      ]
+    },
+    {
+      "id": "intel-cfl-s-8p2-p0r0",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Coffee Lake-S Refresh (8+2)",
+      "stepping": "P0 / R0",
+      "architecture": "Coffee Lake Refresh (9th Gen)",
+      "role": "monolithic_cpu",
+      "process": {
+        "foundry": "Intel Foundry",
+        "node": "Intel 14nm++"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 174.0,
+        "measured_area_mm2": 180.32,
+        "length_mm": 19.6,
+        "width_mm": 9.2,
+        "precision": "measured",
+        "note": "der8auer 開蓋實測 19.6 × 9.2 mm（180.3 mm²，淨面積約 174–177 mm²）；此裸晶版本頂蓋下採用銦釬焊（STIM）。"
+      },
+      "release_year": 2018,
+      "notes": "第 9 代高階（i9-9900K / i7-9700K / i5-9600K），且因屏蔽下放而混用於部分 i5-9400/9400F/9500F（釬焊版）。",
+      "sources": [
+        "der8auer / Tom's Hardware (i9-9900K measurement)",
+        "TechPowerUp / CPU-World"
+      ]
+    },
+    {
+      "id": "intel-cml-s-6p2-g1",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Comet Lake-S (6+2)",
+      "stepping": "G1",
+      "architecture": "Comet Lake (10th Gen)",
+      "role": "monolithic_cpu",
+      "process": {
+        "foundry": "Intel Foundry",
+        "node": "Intel 14nm+++"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 150.0,
+        "measured_area_mm2": null,
+        "length_mm": null,
+        "width_mm": null,
+        "precision": "area_only",
+        "note": "衍生自 6+2 裸晶家族（約 149–151 mm²），採矽脂導熱（pTIM）。"
+      },
+      "release_year": 2020,
+      "notes": "用於 10 代 i3-10100/10105、i5-10500/10600 非 K 版，以及 i5-10400/10400F 的 G1 矽脂批次。",
+      "sources": [
+        "TechPowerUp / Intel ARK / CPU-World"
+      ]
+    },
+    {
+      "id": "intel-cml-s-10p2-q0",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Comet Lake-S (10+2)",
+      "stepping": "Q0",
+      "architecture": "Comet Lake (10th Gen)",
+      "role": "monolithic_cpu",
+      "process": {
+        "foundry": "Intel Foundry",
+        "node": "Intel 14nm+++"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 206.1,
+        "measured_area_mm2": 206.08,
+        "length_mm": 22.4,
+        "width_mm": 9.2,
+        "precision": "measured",
+        "note": "der8auer 開蓋實測 22.4 × 9.2 mm（206.1 mm²）；矽晶圓減薄至 500 µm 並搭配加厚頂蓋與釬焊（STIM）。"
+      },
+      "release_year": 2020,
+      "notes": "用於 i9-10900K、i9-10850K、i7-10700K、i5-10600K，並混用於 i5-10400/10400F 的 Q0 釬焊批次（SRH78/SRH79）。",
+      "sources": [
+        "der8auer / Tom's Hardware (i9-10900K measurement)",
+        "Intel ARK / TechPowerUp"
+      ]
+    },
+    {
+      "id": "intel-rkl-s-8p1-b0",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Rocket Lake-S (8+1)",
+      "stepping": "B0",
+      "architecture": "Cypress Cove (11th Gen)",
+      "role": "monolithic_cpu",
+      "process": {
+        "foundry": "Intel Foundry",
+        "node": "Intel 14nm+++"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 276.0,
+        "measured_area_mm2": 278.76,
+        "length_mm": 23.99,
+        "width_mm": 11.62,
+        "precision": "measured",
+        "note": "Fritzchens Fritz 實測 23.99 × 11.62 mm（278.7 mm²，Tom's Hardware / Igor's LAB 測得約 24.0 × 11.5 mm = 276 mm²），14nm 反向移植架構使裸晶相當碩大。"
+      },
+      "release_year": 2021,
+      "notes": "第 11 代全線桌機 i5～i9（11400 至 11900K）統一共用這顆超大單一裸晶，無小核心分流。",
+      "sources": [
+        "Fritzchens Fritz / HardwareLuxx",
+        "Tom's Hardware / Igor's LAB (Rocket Lake-S)"
+      ]
+    },
+    {
+      "id": "intel-icl-u-4p2",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Ice Lake-U (4+2)",
+      "stepping": "D1",
+      "architecture": "Sunny Cove (10th Gen Mobile)",
+      "role": "monolithic_cpu",
+      "process": {
+        "foundry": "Intel Foundry",
+        "node": "Intel 10nm+"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 122.5,
+        "measured_area_mm2": 121.98,
+        "length_mm": 11.4,
+        "width_mm": 10.7,
+        "precision": "measured",
+        "note": "Fritzchens Fritz / Locuza 實測 11.4 × 10.7 mm（約 122.5 mm²）。"
+      },
+      "release_year": 2019,
+      "notes": "第 10 代 10nm 輕薄本處理器（i7-1065G7 / i5-1035G7 / i3-1005G1）共用裸晶。",
+      "sources": [
+        "Fritzchens Fritz / WikiChip (Ice Lake-U)"
+      ]
+    },
+    {
+      "id": "intel-tgl-up3-4c",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Tiger Lake-UP3 / H35 (4C + 96 EU)",
+      "stepping": "B1",
+      "architecture": "Willow Cove (11th Gen Mobile)",
+      "role": "monolithic_cpu",
+      "process": {
+        "foundry": "Intel Foundry",
+        "node": "Intel 10nm SuperFin"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 146.1,
+        "measured_area_mm2": 145.52,
+        "length_mm": 13.6,
+        "width_mm": 10.7,
+        "precision": "measured",
+        "note": "Fritzchens Fritz / Locuza 實測 13.6 × 10.7 mm（146.1 mm²）。"
+      },
+      "release_year": 2020,
+      "notes": "涵蓋第 11 代輕薄本（i7-1165G7 / 1185G7 / i5-1135G7）與 H35 系列（i7-11370H）。",
+      "sources": [
+        "Fritzchens Fritz / WikiChip (Tiger Lake-UP3)"
+      ]
+    },
+    {
+      "id": "intel-tgl-h45-8c",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Tiger Lake-H45 (8C + 32 EU)",
+      "stepping": "R0",
+      "architecture": "Willow Cove (11th Gen Mobile H)",
+      "role": "monolithic_cpu",
+      "process": {
+        "foundry": "Intel Foundry",
+        "node": "Intel 10nm SuperFin"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 190.0,
+        "measured_area_mm2": null,
+        "length_mm": null,
+        "width_mm": null,
+        "precision": "area_only",
+        "note": "面積約 190 mm²（190–191 mm²），無公開高精度邊長實測。"
+      },
+      "release_year": 2021,
+      "notes": "第 11 代標壓電競筆電（i9-11980HK / 11900H / i7-11800H / i5-11400H）共用核心。",
+      "sources": [
+        "Intel / SemiAccurate / TechPowerUp (Tiger Lake-H45)"
+      ]
+    },
+    {
+      "id": "intel-adl-s-c0",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Alder Lake-S (8P+8E)",
+      "stepping": "C0",
+      "architecture": "Alder Lake",
+      "role": "monolithic_cpu",
+      "process": {
+        "foundry": "Intel Foundry",
+        "node": "Intel 7"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 215.25,
+        "measured_area_mm2": 215.25,
+        "length_mm": 20.5,
+        "width_mm": 10.5,
+        "precision": "measured",
+        "note": "開蓋實測 20.5 × 10.5 mm（約 215.25 mm²，部分早期估算約 209 mm²），長條形單體裸晶。"
+      },
+      "release_year": 2021,
+      "notes": "跨三代超級長壽共用核心！除了 12 代 i9/i7/i5K 與 12900HX 之外，還大量下放混用於 i5-12400（C0 批次）、i5-13400/13500 及 i5-14400/14500。",
+      "sources": [
+        "TechPowerUp Alder Lake Die Measurements"
+      ]
+    },
+    {
+      "id": "intel-adl-s-h0",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Alder Lake-S (6P+0E)",
+      "stepping": "H0",
+      "architecture": "Alder Lake",
+      "role": "monolithic_cpu",
+      "process": {
+        "foundry": "Intel Foundry",
+        "node": "Intel 7"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 162.75,
+        "measured_area_mm2": 162.75,
+        "length_mm": 15.5,
+        "width_mm": 10.5,
+        "precision": "measured",
+        "note": "開蓋實測 15.5 × 10.5 mm（約 162.75 mm²），比 C0 裸晶短了整整 5 mm。"
+      },
+      "release_year": 2022,
+      "notes": "原生純大核（無 E-core）精簡裸晶，用於 i5-12400 主力批次、i3-12100、i3-13100 與 i3-14100。",
+      "sources": [
+        "TechPowerUp Alder Lake H0 Die Measurements"
+      ]
+    },
+    {
+      "id": "intel-rpl-s-b0",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Raptor Lake-S (8P+16E)",
+      "stepping": "B0",
+      "architecture": "Raptor Lake",
+      "role": "monolithic_cpu",
+      "process": {
+        "foundry": "Intel Foundry",
+        "node": "Intel 7"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 257.0,
+        "measured_area_mm2": 257.04,
+        "length_mm": 23.8,
+        "width_mm": 10.8,
+        "precision": "measured",
+        "note": "開蓋實測 23.8 × 10.8 mm（約 257 mm²），P-core 升級至每核 2MB L2 快取，裸晶比 Alder Lake C0 更長。"
+      },
+      "release_year": 2022,
+      "notes": "第 13 / 14 代中高階桌機（13600K～14900KS）與筆電 HX 旗艦（13980HX / 14900HX）主力核心，同時也混用於部分批次的 i5-13400 與 i5-14400。",
+      "sources": [
+        "Tom's Hardware / TechPowerUp Raptor Lake B0 Die Measurements"
+      ]
+    },
+    {
+      "id": "intel-adl-p-6p8e",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Alder Lake-P / Raptor Lake-H (6P+8E)",
+      "stepping": null,
+      "architecture": "Alder Lake / Raptor Lake Mobile",
+      "role": "monolithic_cpu",
+      "process": {
+        "foundry": "Intel Foundry",
+        "node": "Intel 7"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 217.18,
+        "measured_area_mm2": 217.18,
+        "length_mm": 20.45,
+        "width_mm": 10.62,
+        "precision": "measured",
+        "note": "實測 20.45 × 10.62 mm（217.18 mm²），在 BGA1744 基板上與獨立 PCH-P 裸晶並排封裝。"
+      },
+      "release_year": 2022,
+      "notes": "涵蓋第 12 代（i5-12500H / i7-12700H / i9-12900H）與第 13 代同架構筆電（i5-13500H / i7-13700H / i9-13900H）主力行動裸晶。",
+      "sources": [
+        "Wikipedia Alder Lake / Intel Mobile Mechanical Specs"
+      ]
+    },
+    {
+      "id": "intel-adl-pch-p",
+      "vendor": "Intel",
+      "category": "chipset",
+      "codename": "Alder/Raptor Lake PCH-P",
+      "stepping": null,
+      "architecture": "Intel Mobile PCH",
+      "role": "pch_die",
+      "process": {
+        "foundry": "Intel Foundry",
+        "node": "Intel 14nm-class"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 54.0,
+        "measured_area_mm2": null,
+        "length_mm": null,
+        "width_mm": null,
+        "precision": "area_only",
+        "note": "面積約 54 mm²，與 CPU 主裸晶並列在同一塊 BGA1744 封裝基板上。"
+      },
+      "release_year": 2022,
+      "notes": "常見於第 12 / 13 代筆電 U / P / H 系列封裝內，拆機重塗散熱膏或貼相變片時常會看到這顆位於主 Die 旁的副晶粒。",
+      "sources": [
+        "SemiAnalysis Alder Lake-P Package Breakdown"
+      ]
+    },
+    {
+      "id": "intel-mtl-compute",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Meteor Lake Compute Tile (6P+8E)",
+      "stepping": null,
+      "architecture": "Meteor Lake (Redwood Cove + Crestmont)",
+      "role": "cpu_compute_tile",
+      "process": {
+        "foundry": "Intel Foundry",
+        "node": "Intel 4"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 69.7,
+        "measured_area_mm2": 68.12,
+        "length_mm": 8.59,
+        "width_mm": 7.93,
+        "precision": "measured",
+        "note": "Kurnal Insights 實測 8.59 × 7.93 mm（68.12 mm²，官方/文獻約 69.7 mm²），與 SoC / GPU / IOE 共同封裝在 Foveros 基底中介層上。"
+      },
+      "release_year": 2023,
+      "notes": "Core Ultra 100H 系列（155H / 165H / 185H 等，含 MSI Claw A1M）共用運算 Tile。",
+      "sources": [
+        "Kurnal Insights (Meteor Lake tile measurements)",
+        "TechPowerUp / Wikipedia Meteor Lake"
+      ]
+    },
+    {
+      "id": "intel-mtl-soc",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Meteor Lake SoC Tile",
+      "stepping": null,
+      "architecture": "Meteor Lake",
+      "role": "cpu_soc_tile",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N6"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 100.2,
+        "measured_area_mm2": 96.78,
+        "length_mm": 10.67,
+        "width_mm": 9.07,
+        "precision": "measured",
+        "note": "Kurnal Insights 實測 10.67 × 9.07 mm（96.78 mm²），內含 LP-E 核心、NPU、媒體與顯示引擎。"
+      },
+      "release_year": 2023,
+      "notes": "Core Ultra 100 系列共用 SoC Tile。",
+      "sources": [
+        "Kurnal Insights (Meteor Lake tile measurements)"
+      ]
+    },
+    {
+      "id": "intel-mtl-gpu",
+      "vendor": "Intel",
+      "category": "gpu",
+      "codename": "Meteor Lake GPU Tile (Xe-LPG 8-Xe)",
+      "stepping": null,
+      "architecture": "Xe-LPG",
+      "role": "cpu_gpu_tile",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N5"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 44.3,
+        "measured_area_mm2": 41.87,
+        "length_mm": 9.97,
+        "width_mm": 4.2,
+        "precision": "measured",
+        "note": "Kurnal Insights 實測 8 Xe-Core 版本 9.97 × 4.20 mm（41.87 mm²）。"
+      },
+      "release_year": 2023,
+      "notes": "Core Ultra 100H 系列共用 Arc 內顯 Tile。",
+      "sources": [
+        "Kurnal Insights (Meteor Lake tile measurements)"
+      ]
+    },
+    {
+      "id": "intel-mtl-ioe",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Meteor Lake I/O Extender Tile",
+      "stepping": null,
+      "architecture": "Meteor Lake",
+      "role": "cpu_io_tile",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N6"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 27.4,
+        "measured_area_mm2": 27.42,
+        "length_mm": 9.2,
+        "width_mm": 2.98,
+        "precision": "measured",
+        "note": "Kurnal Insights 實測 9.20 × 2.98 mm（27.42 mm²）。"
+      },
+      "release_year": 2023,
+      "notes": "Core Ultra 100H 系列共用 I/O Tile。",
+      "sources": [
+        "Kurnal Insights (Meteor Lake tile measurements)"
+      ]
+    },
+    {
+      "id": "intel-lnl-compute",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Lunar Lake Compute Tile",
+      "stepping": null,
+      "architecture": "Lunar Lake (Lion Cove + Skymont + Xe2)",
+      "role": "cpu_compute_tile",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N3B"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 139.6,
+        "measured_area_mm2": 139.59,
+        "length_mm": 16.27,
+        "width_mm": 8.58,
+        "precision": "measured",
+        "note": "Kurnal Insights 實測 16.27 × 8.58 mm（139.59 mm²），整合 CPU、Xe2 內顯、NPU 與記憶體側快取。"
+      },
+      "release_year": 2024,
+      "notes": "Core Ultra 200V 全系列輕薄筆電與掌機（MSI Claw 7/8 AI+）共用同一顆 Compute Tile。",
+      "sources": [
+        "Kurnal Insights (Lunar Lake measurement)",
+        "Wikipedia Lunar Lake"
+      ]
+    },
+    {
+      "id": "intel-lnl-pct",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Lunar Lake Platform Controller Tile",
+      "stepping": null,
+      "architecture": "Lunar Lake",
+      "role": "cpu_soc_tile",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N6"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 46.0,
+        "measured_area_mm2": 45.69,
+        "length_mm": 11.51,
+        "width_mm": 3.97,
+        "precision": "measured",
+        "note": "Kurnal Insights 實測 11.51 × 3.97 mm（45.69 mm²），與 Compute Tile 共同構成 16.77 × 13.10 mm 裸晶模組。"
+      },
+      "release_year": 2024,
+      "notes": "Core Ultra 200V 全系列共用 I/O 平台控制 Tile。",
+      "sources": [
+        "Kurnal Insights (Lunar Lake measurement)"
+      ]
+    },
+    {
+      "id": "intel-arl-s-compute-8p16e",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Arrow Lake-S Compute Tile (8P+16E)",
+      "stepping": "B0",
+      "architecture": "Arrow Lake (Lion Cove + Skymont)",
+      "role": "cpu_compute_tile",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N3B"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 117.4,
+        "measured_area_mm2": 117.38,
+        "length_mm": 15.01,
+        "width_mm": 7.82,
+        "precision": "measured",
+        "note": "Kurnal Insights 實測 15.01 × 7.82 mm（117.4 mm²；另有資料估計約 114.5 mm²）。"
+      },
+      "release_year": 2024,
+      "notes": "用於 Core Ultra 9 285K、Core Ultra 7 265K、Core Ultra 9 285HX 等高階處理器，亦見於部分 6P+8E 的 Core Ultra 5 245K/235 降規配置。",
+      "sources": [
+        "Kurnal Insights (Arrow Lake-S Compute Tile measurement)",
+        "TechPowerUp Arrow Lake Architecture"
+      ]
+    },
+    {
+      "id": "intel-arl-s-soc",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Arrow Lake-S SoC Tile",
+      "stepping": null,
+      "architecture": "Arrow Lake",
+      "role": "cpu_soc_tile",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N6"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 86.7,
+        "measured_area_mm2": null,
+        "length_mm": null,
+        "width_mm": null,
+        "precision": "area_only",
+        "note": "面積約 86.7 mm²，整合 DDR5 記憶體控制器、NPU 與媒體顯示引擎。"
+      },
+      "release_year": 2024,
+      "notes": "Core Ultra 200S 桌機與 200HX 筆電系列共用 SoC Tile。",
+      "sources": [
+        "TechPowerUp Arrow Lake-S Tile Breakdown"
+      ]
+    },
+    {
+      "id": "intel-arl-s-ioe",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Arrow Lake-S I/O Tile",
+      "stepping": null,
+      "architecture": "Arrow Lake",
+      "role": "cpu_io_tile",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N6"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 24.5,
+        "measured_area_mm2": null,
+        "length_mm": null,
+        "width_mm": null,
+        "precision": "area_only",
+        "note": "面積約 24.5 mm²，負責 PCIe 通道與 Thunderbolt 4 控制器。"
+      },
+      "release_year": 2024,
+      "notes": "Core Ultra 200S / 200HX 共用 I/O Tile。",
+      "sources": [
+        "TechPowerUp Arrow Lake-S Tile Breakdown"
+      ]
+    },
+    {
+      "id": "intel-arl-s-gpu",
+      "vendor": "Intel",
+      "category": "gpu",
+      "codename": "Arrow Lake-S Graphics Tile (4 Xe-LPG)",
+      "stepping": null,
+      "architecture": "Xe-LPG",
+      "role": "cpu_gpu_tile",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N5P"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 23.1,
+        "measured_area_mm2": 23.14,
+        "length_mm": 10.15,
+        "width_mm": 2.28,
+        "precision": "measured",
+        "note": "Kurnal Insights 實測 10.15 × 2.28 mm（23.1 mm²），細長條形 4 Xe-Core 桌機內顯 Tile。"
+      },
+      "release_year": 2024,
+      "notes": "Core Ultra 200S / 200S Plus / 200HX 共用內顯 Tile。",
+      "sources": [
+        "Kurnal Insights (Arrow Lake-S Tile Measurements)",
+        "TechPowerUp Arrow Lake-S Tile Breakdown"
+      ]
+    },
+    {
+      "id": "intel-ptl-compute-16c",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Panther Lake Compute Tile (16C)",
+      "stepping": null,
+      "architecture": "Panther Lake (Cougar Cove + Darkmont)",
+      "role": "cpu_compute_tile",
+      "process": {
+        "foundry": "Intel Foundry",
+        "node": "Intel 18A"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 115.0,
+        "measured_area_mm2": 115.13,
+        "length_mm": 14.32,
+        "width_mm": 8.04,
+        "precision": "measured",
+        "note": "Kurnal Insights 實測 14.32 × 8.04 mm（115.13 mm²），首款採用 Intel 18A 製程的消費級行動處理器運算 Tile。"
+      },
+      "release_year": 2026,
+      "notes": "Core Ultra Series 3（Panther Lake）高階 16 核心（4P+8E+4LPE）筆電與 2026 掌機共用運算 Tile。",
+      "sources": [
+        "Kurnal Insights / TechPowerUp Panther Lake Die Analysis (2026)"
+      ]
+    },
+    {
+      "id": "intel-ptl-gpu-4xe3",
+      "vendor": "Intel",
+      "category": "gpu",
+      "codename": "Panther Lake GPU Tile (4 Xe3)",
+      "stepping": null,
+      "architecture": "Xe3-LPG (Celestial)",
+      "role": "cpu_gpu_tile",
+      "process": {
+        "foundry": "Intel Foundry",
+        "node": "Intel 3"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 55.2,
+        "measured_area_mm2": 55.19,
+        "length_mm": 8.14,
+        "width_mm": 6.78,
+        "precision": "measured",
+        "note": "Kurnal Insights 實測 8.14 × 6.78 mm（55.2 mm²）。"
+      },
+      "release_year": 2026,
+      "notes": "標準版 Panther Lake-H（如 Core Ultra 9 386H / 7 356H）採用的 4 Xe3 內顯 Tile。",
+      "sources": [
+        "Kurnal Insights / TechPowerUp (2026)"
+      ]
+    },
+    {
+      "id": "intel-ptl-gpu-12xe3",
+      "vendor": "Intel",
+      "category": "gpu",
+      "codename": "Panther Lake GPU Tile (12 Xe3 / Arc B390)",
+      "stepping": null,
+      "architecture": "Xe3-LPG (Celestial)",
+      "role": "cpu_gpu_tile",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N3E"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 54.7,
+        "measured_area_mm2": null,
+        "length_mm": null,
+        "width_mm": null,
+        "precision": "area_only",
+        "note": "採 TSMC N3E 代工的 12 Xe3 高階內顯 Tile，面積約 54.7 mm²，尚待顯微實測精確邊長。"
+      },
+      "release_year": 2026,
+      "notes": "高階 Core Ultra X9 388H / X7 358H 與 MSI Claw 8 EX AI+ 掌機使用的 Arc B390 / G3 Extreme 內顯 Tile。",
+      "sources": [
+        "TechPowerUp / Igor's LAB (Panther Lake 2026)"
+      ]
+    },
+    {
+      "id": "intel-ptl-io",
+      "vendor": "Intel",
+      "category": "cpu",
+      "codename": "Panther Lake Platform Controller / I/O Tile",
+      "stepping": null,
+      "architecture": "Panther Lake",
+      "role": "cpu_io_tile",
+      "process": {
+        "foundry": "TSMC",
+        "node": "N6"
+      },
+      "transistors_billion": null,
+      "dimensions": {
+        "area_mm2": 49.8,
+        "measured_area_mm2": 49.76,
+        "length_mm": 12.44,
+        "width_mm": 4.0,
+        "precision": "measured",
+        "note": "Kurnal Insights 實測 12.44 × 4.00 mm（49.8 mm²）。"
+      },
+      "release_year": 2026,
+      "notes": "Panther Lake-H 全系列共用平台控制與 I/O Tile。",
+      "sources": [
+        "Kurnal Insights / TechPowerUp (2026)"
+      ]
+    }
+  ]
+}
