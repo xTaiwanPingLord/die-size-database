@@ -317,8 +317,10 @@
             "length_mm": null,
             "width_mm": null,
             "area_mm2": 265.7,
-            "precision": "official",
-            "note": "與 Core Ultra 155H 筆電版共用完全相同 4-Tile Foveros 模組。"
+            "precision": "estimated",
+            "layout": "contiguous",
+            "arrangement": "foveros_mtl_4strip",
+            "note": "與 Core Ultra 155H 筆電版共用完全相同 4-Tile 橫向並排 Foveros 模組（主動矽 231.5 mm²＋填充矽構成單一平坦裸晶，建議導熱墊預留 > 25 × 12 mm）。"
           },
           "identifiers": { "chip_marking": ["Core Ultra 7 155H", "Core Ultra 5 135H"], "stepping": [], "s_spec": [] },
           "notes": null
@@ -350,7 +352,9 @@
             "width_mm": 13.1,
             "area_mm2": 219.7,
             "precision": "measured",
-            "note": "與筆電 Core Ultra 7 258V 共用同一裸晶模組（16.77 × 13.10 mm）與同基板 LPDDR5X。"
+            "layout": "contiguous",
+            "arrangement": "foveros_2tile",
+            "note": "與筆電 Core Ultra 7 258V 共用同一 Foveros 拼接裸晶模組（實測 16.77 × 13.10 mm）與同基板 LPDDR5X。"
           },
           "identifiers": { "chip_marking": ["Core Ultra 7 258V"], "stepping": [], "s_spec": [] },
           "notes": null
@@ -402,11 +406,13 @@
             { "die_id": "intel-ptl-io", "count": 1, "active_note": "12.44 × 4.00 mm (TSMC N6)" }
           ],
           "assembly_dimensions": {
-            "length_mm": null,
-            "width_mm": null,
-            "area_mm2": 219.6,
-            "precision": "sum_of_dies",
-            "note": "2026 年 Panther Lake 世代掌機，改回獨立記憶體設計（非 Lunar Lake MoP）。"
+            "length_mm": 21.78,
+            "width_mm": 12.59,
+            "area_mm2": 274.2,
+            "precision": "official",
+            "layout": "contiguous",
+            "arrangement": "foveros_3tile",
+            "note": "與 Core Ultra X9 388H 共用 12Xe3 Panther Lake 3-Tile Foveros-S 模組（藍圖外框 21.78 × 12.59 mm，含 2 塊填充矽形成平坦接觸面），採獨立記憶體設計。"
           },
           "identifiers": { "chip_marking": ["Core G3 Extreme"], "stepping": [], "s_spec": [] },
           "notes": null

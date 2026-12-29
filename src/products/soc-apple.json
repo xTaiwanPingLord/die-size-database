@@ -81,7 +81,11 @@
       "series": "Apple M1",
       "release_year": 2022,
       "package_id": "apple-ultrafusion-package",
-      "package_override": null,
+      "package_override": {
+        "substrate_length_mm": 72.0,
+        "substrate_width_mm": 65.0,
+        "notes": "TechInsights / Semiconductor Digest 實測封裝與一體式鍍鎳銅質均熱蓋（IHS）尺寸為 72.0 × 65.0 mm（4,680 mm²），涵蓋雙 M1 Max 與 8 顆 LPDDR5；UltraFusion 矽橋為 18.80 × 2.88 mm。"
+      },
       "die_configs": [
         {
           "variant_id": "m1-ultra-2x-max",
@@ -93,7 +97,9 @@
             "width_mm": null,
             "area_mm2": 840.5,
             "precision": "sum_of_dies",
-            "note": "兩顆 22.06 × 19.05 mm M1 Max 裸晶並排封裝，外部覆蓋一體式鍍鎳銅質金屬均熱蓋。"
+            "layout": "spaced",
+            "arrangement": "side_by_side_2",
+            "note": "兩顆 22.06 × 19.05 mm M1 Max 沿 19.05 mm 側邊以 UltraFusion（18.80 × 2.88 mm）橋接；實際對外散熱面為覆蓋整塊封裝的一體式鍍鎳銅質均熱蓋（72.0 × 65.0 mm）。"
           },
           "identifiers": { "chip_marking": ["APL1W06", "T6002"], "stepping": [], "s_spec": [] },
           "notes": null
@@ -179,7 +185,11 @@
       "series": "Apple M2",
       "release_year": 2023,
       "package_id": "apple-ultrafusion-package",
-      "package_override": null,
+      "package_override": {
+        "substrate_length_mm": 68.5,
+        "substrate_width_mm": 68.5,
+        "notes": "TechInsights 拆解紀錄封裝外框為 68.5 × 68.5 mm（4,692 mm²），外部覆蓋一體式鍍鎳銅質均熱蓋。"
+      },
       "die_configs": [
         {
           "variant_id": "m2-ultra-2x-max",
@@ -191,7 +201,9 @@
             "width_mm": null,
             "area_mm2": 971.2,
             "precision": "sum_of_dies",
-            "note": "兩顆 M2 Max 裸晶透過 UltraFusion 串接，外部覆蓋一體式金屬均熱蓋。"
+            "layout": "spaced",
+            "arrangement": "side_by_side_2",
+            "note": "兩顆 M2 Max 裸晶透過 UltraFusion 串接，外部覆蓋一體式金屬均熱蓋（封裝外框 68.5 × 68.5 mm）。"
           },
           "identifiers": { "chip_marking": ["APL1W12", "T6022"], "stepping": [], "s_spec": [] },
           "notes": null
@@ -289,7 +301,9 @@
             "width_mm": null,
             "area_mm2": 1062.0,
             "precision": "sum_of_dies",
-            "note": "2025 年 3 月與 M4 Max 同場推出於 Mac Studio（跳過 M4 Ultra），兩顆 M3 Max 總矽面積破 1,060 mm²。"
+            "layout": "spaced",
+            "arrangement": "side_by_side_2",
+            "note": "2025 年 3 月與 M4 Max 同場推出於 Mac Studio（跳過 M4 Ultra），兩顆 M3 Max 總矽面積破 1,060 mm²，外部覆蓋一體式金屬均熱蓋。"
           },
           "identifiers": { "chip_marking": ["T6032"], "stepping": [], "s_spec": [] },
           "notes": null
@@ -413,7 +427,9 @@
             "width_mm": null,
             "area_mm2": 327.3,
             "precision": "sum_of_dies",
-            "note": "Apple 首代分離式 SoIC-mH 雙裸晶 Pro 晶片，與 M5 Max 共用同一顆 18 核 CPU Tile。"
+            "layout": "spaced",
+            "arrangement": "dual_tile_m5",
+            "note": "Apple 首代分離式 SoIC-mH 雙裸晶 Pro 晶片（CPU 17.98 × 9.28 mm + GPU 19.57 × 8.20 mm），與 M5 Max 共用同一顆 18 核 CPU Tile（整體含間隙包絡外框待實測）。"
           },
           "identifiers": { "chip_marking": ["T6050"], "stepping": [], "s_spec": [] },
           "notes": null
@@ -445,7 +461,9 @@
             "width_mm": null,
             "area_mm2": 466.9,
             "precision": "sum_of_dies",
-            "note": "總矽面積約 467–488 mm²。"
+            "layout": "spaced",
+            "arrangement": "dual_tile_m5",
+            "note": "雙裸晶 SoIC-mH 封裝（17.98 × 9.28 mm CPU Tile + ~300 mm² GPU Tile），總矽面積約 467–488 mm²。"
           },
           "identifiers": { "chip_marking": ["APL1X16", "T6051"], "stepping": [], "s_spec": [] },
           "notes": null
@@ -477,6 +495,8 @@
             "width_mm": null,
             "area_mm2": 933.7,
             "precision": "sum_of_dies",
+            "layout": "spaced",
+            "arrangement": "quad_tile_m5_ultra",
             "note": "2026 年 9 月出貨，以 UltraFusion 連接兩組雙裸晶 M5 Max（共 4 顆主動裸晶），外部覆蓋一體式金屬均熱蓋。"
           },
           "identifiers": { "chip_marking": ["T6052"], "stepping": [], "s_spec": [] },

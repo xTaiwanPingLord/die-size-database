@@ -723,7 +723,9 @@
             "width_mm": null,
             "area_mm2": 522.0,
             "precision": "sum_of_dies",
-            "note": "總矽晶粒面積約 522–533 mm²（中央 GCD 兩側各緊密排列 3 顆 MCD，整體構成單一散熱接觸區）。"
+            "layout": "contiguous",
+            "arrangement": "navi31_6mcd",
+            "note": "總矽晶粒面積約 522–533 mm²（中央 GCD 兩側各緊密排列 3 顆 MCD，構成單一矩形散熱接觸區；一級實測外框長寬尚未公開，Thermal Grizzly 官方 KryoSheet 對應裁片規格為 29 × 25 mm 供選型參考）。"
           },
           "identifiers": { "chip_marking": ["Navi 31 XTX"], "stepping": [], "s_spec": [] },
           "notes": null
@@ -759,7 +761,9 @@
             "width_mm": null,
             "area_mm2": 522.0,
             "precision": "sum_of_dies",
-            "note": "雖然僅啟用 5 顆 MCD，但第 6 槽仍放入同高度矽假晶粒以維持散熱壓力平衡，實體接觸面積與 RX 7900 XTX 完全相同。"
+            "layout": "contiguous",
+            "arrangement": "navi31_6mcd",
+            "note": "雖然僅啟用 5 顆 MCD，但第 6 槽仍放入同高度矽假晶粒以維持散熱壓力平衡，實體接觸面積與 RX 7900 XTX 完全相同（Thermal Grizzly KryoSheet 對應裁片同為 29 × 25 mm）。"
           },
           "identifiers": { "chip_marking": ["Navi 31 XT"], "stepping": [], "s_spec": [] },
           "notes": null
@@ -777,25 +781,27 @@
       "release_year": 2023,
       "package_id": "gpu-bga-desktop",
       "package_override": {
-        "substrate_length_mm": null,
-        "substrate_width_mm": null,
-        "notes": "採縮小版 Navi 31 封裝基板（尺寸接近 Navi 32 封裝，比 XTX/XT 基板更緊湊）。"
+        "substrate_length_mm": 40.0,
+        "substrate_width_mm": 40.0,
+        "notes": "採縮小版方形 Navi 31 XL 封裝基板（40.0 × 40.0 mm，與 Navi 32 基板同大），但中央裸晶區仍保留 6 顆 MCD 槽位（4 顆主動 + 2 顆結構假矽）。"
       },
       "die_configs": [
         {
           "variant_id": "navi31-xl",
-          "label": "Chiplet 緊湊封裝版 (1× GCD + 4× MCD)",
+          "label": "Chiplet 緊湊封裝版 (1× GCD + 4 主動 + 2 結構假晶片 MCD)",
           "status": "primary",
           "dies": [
             { "die_id": "amd-navi31-gcd", "count": 1, "active_note": "80 CU" },
-            { "die_id": "amd-rdna3-mcd", "count": 4, "active_note": "4 顆啟用 (256-bit)" }
+            { "die_id": "amd-rdna3-mcd", "count": 6, "active_note": "4 顆主動啟用 (256-bit) + 2 顆結構假矽維持平整均壓" }
           ],
           "assembly_dimensions": {
             "length_mm": null,
             "width_mm": null,
-            "area_mm2": 448.0,
+            "area_mm2": 522.0,
             "precision": "sum_of_dies",
-            "note": "核心本體仍為 Navi 31 GCD，但僅配 4 顆 MCD 並改用更小的基板封裝。"
+            "layout": "contiguous",
+            "arrangement": "navi31_6mcd",
+            "note": "TechPowerUp 拆解確認雖僅啟用 4 顆 MCD（主動矽 ~448 mm²）並換成 40 × 40 mm 方形基板，實體仍放滿 2 顆結構假 MCD 維持與 XTX 相同的 7 晶粒接觸外框（KryoSheet 對應規格同為 29 × 25 mm）。"
           },
           "identifiers": { "chip_marking": ["Navi 31 XL"], "stepping": [], "s_spec": [] },
           "notes": null
@@ -812,7 +818,11 @@
       "series": "Radeon RX 7000",
       "release_year": 2023,
       "package_id": "gpu-bga-desktop",
-      "package_override": null,
+      "package_override": {
+        "substrate_length_mm": 40.0,
+        "substrate_width_mm": 40.0,
+        "notes": "Navi 32 採用 40.0 × 40.0 mm 方形 BGA 封裝基板。"
+      },
       "die_configs": [
         {
           "variant_id": "navi32-xt",
@@ -827,7 +837,9 @@
             "width_mm": null,
             "area_mm2": 346.0,
             "precision": "sum_of_dies",
-            "note": "總有效矽面積約 346–350 mm²（1× 200 mm² GCD + 4× ~37 mm² MCD）。"
+            "layout": "contiguous",
+            "arrangement": "navi32_4mcd",
+            "note": "總有效矽面積約 346–350 mm²（1× 200 mm² GCD 兩側各緊密排列 2 顆 MCD；外框長寬未公開實測，Thermal Grizzly 官方 KryoSheet 對應規格為 25 × 25 mm 供選型參考）。"
           },
           "identifiers": { "chip_marking": ["Navi 32 XT"], "stepping": [], "s_spec": [] },
           "notes": null
@@ -844,7 +856,11 @@
       "series": "Radeon RX 7000",
       "release_year": 2023,
       "package_id": "gpu-bga-desktop",
-      "package_override": null,
+      "package_override": {
+        "substrate_length_mm": 40.0,
+        "substrate_width_mm": 40.0,
+        "notes": "與 RX 7800 XT 共用 40.0 × 40.0 mm Navi 32 封裝基板。"
+      },
       "die_configs": [
         {
           "variant_id": "navi32-xl",
@@ -859,7 +875,9 @@
             "width_mm": null,
             "area_mm2": 346.0,
             "precision": "sum_of_dies",
-            "note": "保留第 4 顆結構假晶粒維持平整，實體散熱覆蓋區與 RX 7800 XT 相同。"
+            "layout": "contiguous",
+            "arrangement": "navi32_4mcd",
+            "note": "保留第 4 顆結構假晶粒維持平整，實體散熱覆蓋區與 RX 7800 XT 相同（KryoSheet 參考規格 25 × 25 mm）。"
           },
           "identifiers": { "chip_marking": ["Navi 32 XL"], "stepping": [], "s_spec": [] },
           "notes": null
@@ -1156,7 +1174,9 @@
             "width_mm": null,
             "area_mm2": 522.0,
             "precision": "sum_of_dies",
-            "note": "與消費級 RX 7900 XTX / XT 共用 Navi 31 Chiplet 核心。"
+            "layout": "contiguous",
+            "arrangement": "navi31_6mcd",
+            "note": "與消費級 RX 7900 XTX / XT 共用 Navi 31 7 晶粒緊密排列核心。"
           },
           "identifiers": { "chip_marking": ["Navi 31"], "stepping": [], "s_spec": [] },
           "notes": null
@@ -1188,7 +1208,9 @@
             "width_mm": null,
             "area_mm2": 346.0,
             "precision": "sum_of_dies",
-            "note": "與 RX 7800 XT / 7700 XT 共用 Navi 32。"
+            "layout": "contiguous",
+            "arrangement": "navi32_4mcd",
+            "note": "與 RX 7800 XT / 7700 XT 共用 Navi 32 5 晶粒緊密排列核心（40.0 × 40.0 mm 基板）。"
           },
           "identifiers": { "chip_marking": ["Navi 32"], "stepping": [], "s_spec": [] },
           "notes": null
@@ -1309,7 +1331,9 @@
             "width_mm": null,
             "area_mm2": 1448.0,
             "precision": "sum_of_dies",
-            "note": "兩顆 724 mm² Aldebaran GCD 透過 EFB 矽橋封裝並搭配 8 顆 HBM2e。"
+            "layout": "contiguous",
+            "arrangement": "side_by_side_2",
+            "note": "兩顆 724 mm² Aldebaran GCD 透過 EFB 矽橋並排封裝並搭配 8 顆 HBM2e（OAM 生產版多採無頂蓋裸晶直觸冷板）。"
           },
           "identifiers": { "chip_marking": ["Aldebaran MCM"], "stepping": [], "s_spec": [] },
           "notes": null
@@ -1345,7 +1369,9 @@
             "width_mm": null,
             "area_mm2": 2388.0,
             "precision": "sum_of_dies",
-            "note": "MI300X (192GB HBM3, 750W) 與 2024 年 MI325X (256GB HBM3e, 1000W) 使用相同 153B 電晶體運算矽組件。"
+            "layout": "contiguous",
+            "arrangement": "mi300_3d",
+            "note": "MI300X (192GB HBM3, 750W) 與 MI325X (256GB HBM3e, 1000W) 採 8× XCD 3D 堆疊於 4× 基底 IOD（29×13 mm）並置於 ~3,000–3,500 mm² CoWoS-S 中介層；TechInsights 實測整體封裝外框 76.8 × 72.0 × 4.9 mm。"
           },
           "identifiers": { "chip_marking": ["Aqua Vanjaram"], "stepping": [], "s_spec": [] },
           "notes": null
@@ -1362,7 +1388,11 @@
       "series": "Instinct MI300 (CDNA 3 + Zen 4)",
       "release_year": 2023,
       "package_id": "gpu-datacenter-cowos",
-      "package_override": null,
+      "package_override": {
+        "substrate_length_mm": 75.4,
+        "substrate_width_mm": 72.0,
+        "notes": "Socket SH5 LGA 有金屬頂蓋（Lidded IHS）封裝，基板尺寸為 75.4 × 72.0 mm（與 SP5 寬度同級）。"
+      },
       "die_configs": [
         {
           "variant_id": "aqua-vanjaram-apu",
@@ -1378,7 +1408,9 @@
             "width_mm": null,
             "area_mm2": 2381.0,
             "precision": "sum_of_dies",
-            "note": "資料中心旗艦 APU，總電晶體 146B，搭配 128GB 統一 HBM3 記憶體（SH5 腳位）。"
+            "layout": "contiguous",
+            "arrangement": "mi300_3d",
+            "note": "資料中心旗艦 APU，總電晶體 146B，搭配 128GB 統一 HBM3 記憶體，採帶金屬頂蓋之 SH5 75.4 × 72.0 mm 插槽封裝。"
           },
           "identifiers": { "chip_marking": ["Aqua Vanjaram APU"], "stepping": [], "s_spec": [] },
           "notes": null
@@ -1410,7 +1442,9 @@
             "width_mm": null,
             "area_mm2": null,
             "precision": null,
-            "note": "總電晶體 185B，搭配 288GB 12-Hi HBM3e（MI350X 氣冷 1000W / MI355X 液冷 1400W）。"
+            "layout": "contiguous",
+            "arrangement": "mi300_3d",
+            "note": "總電晶體 185B（8× 110 mm² N3P XCD 堆疊於 2× 鏡像 N6 基底 IOD），搭配 288GB 12-Hi HBM3e（MI350X 氣冷 1000W / MI355X 無頂蓋液冷 1400W）。"
           },
           "identifiers": { "chip_marking": ["CDNA 4"], "stepping": [], "s_spec": [] },
           "notes": null
@@ -1441,6 +1475,8 @@
             "width_mm": null,
             "area_mm2": null,
             "precision": null,
+            "layout": "contiguous",
+            "arrangement": null,
             "note": "2026 年 7 月發布、2H 2026 起出貨（Helios 機櫃平台），MI455X 總封裝約 320B 電晶體（含 2× FCD 與 2× IOD），各子晶粒精確面積待後續公開。"
           },
           "identifiers": { "chip_marking": ["CDNA 5"], "stepping": [], "s_spec": [] },

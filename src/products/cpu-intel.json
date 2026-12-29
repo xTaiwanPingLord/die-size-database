@@ -1051,9 +1051,11 @@
           "assembly_dimensions": {
             "length_mm": null,
             "width_mm": null,
-            "area_mm2": 300.0,
-            "precision": "estimated",
-            "note": "四大功能 Tile 搭配結構填充矽共同固定於 Foveros 基底中介層上（整體封裝約 300 mm²），日常安裝散熱器接觸 LGA 1851 頂蓋（38.3 × 28.3 mm）。"
+            "area_mm2": 300.9,
+            "precision": "official",
+            "layout": "contiguous",
+            "arrangement": "foveros_4tile",
+            "note": "四大功能 Tile（主動矽合計 ~243–251.8 mm²）搭配結構填充矽接合於 300.9–302.9 mm² Foveros 22FFL 基底中介層上（外框精確長寬尚無一級顯微公開值），日常安裝散熱器接觸 LGA 1851 頂蓋（38.3 × 28.3 mm）。"
           },
           "identifiers": { "chip_marking": [], "stepping": ["B0"], "s_spec": [] },
           "notes": null
@@ -1085,9 +1087,11 @@
           "assembly_dimensions": {
             "length_mm": null,
             "width_mm": null,
-            "area_mm2": 300.0,
-            "precision": "estimated",
-            "note": null
+            "area_mm2": 300.9,
+            "precision": "official",
+            "layout": "contiguous",
+            "arrangement": "foveros_4tile",
+            "note": "四大功能 Tile 接合於 300.9–302.9 mm² Foveros 基底中介層上，與 285K 具完全相同實體封裝。"
           },
           "identifiers": { "chip_marking": [], "stepping": ["B0"], "s_spec": [] },
           "notes": null
@@ -1119,9 +1123,11 @@
           "assembly_dimensions": {
             "length_mm": null,
             "width_mm": null,
-            "area_mm2": 300.0,
-            "precision": "estimated",
-            "note": "與 285K / 265K 共用同一顆 Compute Tile 與整套 Tile 封裝尺寸。"
+            "area_mm2": 300.9,
+            "precision": "official",
+            "layout": "contiguous",
+            "arrangement": "foveros_4tile",
+            "note": "與 285K / 265K 共用同一顆 Compute Tile 與整套 300.9 mm² Foveros Tile 封裝尺寸。"
           },
           "identifiers": { "chip_marking": [], "stepping": ["B0"], "s_spec": [] },
           "notes": null
@@ -1222,7 +1228,9 @@
             "width_mm": null,
             "area_mm2": 271.2,
             "precision": "sum_of_dies",
-            "note": "兩顆裸晶分開並排於 50 × 25 mm 基板上，更換散熱材料時主 CPU 裸晶務必完整覆蓋，側邊 PCH 依各筆電散熱模組設計決定是否接觸導熱墊。"
+            "layout": "spaced",
+            "arrangement": "cpu_pch_pair",
+            "note": "兩顆裸晶分開並排於 50 × 25 mm 基板上（非單一拼接面），更換散熱材料時主 CPU 裸晶（20.45 × 10.62 mm）務必完整覆蓋，側邊 PCH 依各筆電散熱模組設計決定是否接觸導熱墊。"
           },
           "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
           "notes": null
@@ -1254,7 +1262,9 @@
             "width_mm": null,
             "area_mm2": 271.2,
             "precision": "sum_of_dies",
-            "note": "沿用與 12 代 H 系列相同的雙裸晶並排封裝。"
+            "layout": "spaced",
+            "arrangement": "cpu_pch_pair",
+            "note": "沿用與 12 代 H 系列相同的雙裸晶分開並排封裝（主 CPU 20.45 × 10.62 mm + 側邊獨立 PCH）。"
           },
           "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
           "notes": null
@@ -1287,8 +1297,10 @@
             "length_mm": null,
             "width_mm": null,
             "area_mm2": 265.7,
-            "precision": "official",
-            "note": "四顆功能 Tile 緊密接合在 265.7 mm² Foveros 基底中介層上，整體形成單一平坦散熱接觸面。"
+            "precision": "estimated",
+            "layout": "contiguous",
+            "arrangement": "foveros_mtl_4strip",
+            "note": "四顆主動 Tile（Kurnal 實測合計 231.5 mm²，橫向四條並排總寬度已達 23.93 mm 以上，含填充矽與間隙）緊密接合於 Foveros 基底中介層上形成單一平坦長條裸晶；網路流傳 23.1 × 11.5 mm 缺乏一級實測依據且小於實測四磚寬度和，故精確外框長寬暫不強填，建議導熱墊預留略大於 25 × 12 mm 之覆蓋空間。"
           },
           "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
           "notes": null
@@ -1320,7 +1332,9 @@
             "width_mm": 13.1,
             "area_mm2": 219.7,
             "precision": "measured",
-            "note": "實測整體多晶片模組頂部接觸區為 16.77 × 13.10 mm（219.7 mm²），所有 200V 型號（226V～288V）共用同一裸晶模組，差異僅在頻率、Xe2 核心啟用數與封裝側邊整合的 16GB/32GB LPDDR5X 記憶體。"
+            "layout": "contiguous",
+            "arrangement": "foveros_2tile",
+            "note": "Kurnal Insights 實測整體 Foveros 拼接裸晶頂部接觸區為 16.77 × 13.10 mm（219.7 mm²，含主動矽 185.3 mm² 與角落填充矽）；所有 200V 型號（226V～288V）共用同一裸晶模組，側邊另有兩顆獨立封裝之 LPDDR5X 記憶體。"
           },
           "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
           "notes": null
@@ -1354,7 +1368,9 @@
             "width_mm": null,
             "area_mm2": 300.9,
             "precision": "official",
-            "note": "2026 年 3 月推出的 Arrow Lake-S Refresh，沿用與 285K/265K/245K 相同的整套物理 Tile 與 LGA 1851 頂蓋尺寸。"
+            "layout": "contiguous",
+            "arrangement": "foveros_4tile",
+            "note": "2026 年 3 月推出的 Arrow Lake-S Refresh，沿用與 285K/265K/245K 相同的整套 300.9 mm² Foveros Tile 與 LGA 1851 頂蓋尺寸。"
           },
           "identifiers": { "chip_marking": [], "stepping": ["B0"], "s_spec": [] },
           "notes": null
@@ -1388,7 +1404,9 @@
             "width_mm": null,
             "area_mm2": 300.9,
             "precision": "official",
-            "note": "直接移植桌機 Arrow Lake-S 整套 Tile 封裝至筆電 BGA，含 2026 年 3 月推出之 290HX Plus / 270HX Plus。"
+            "layout": "contiguous",
+            "arrangement": "foveros_4tile",
+            "note": "直接移植桌機 Arrow Lake-S 整套 4-Tile Foveros 模組（基底面積 300.9–302.9 mm²，外框長寬未公開實測）至筆電無頂蓋 BGA，含 2026 年 3 月推出之 290HX Plus / 270HX Plus。"
           },
           "identifiers": { "chip_marking": [], "stepping": ["B0"], "s_spec": [] },
           "notes": null
@@ -1417,11 +1435,13 @@
             { "die_id": "intel-ptl-io", "count": 1, "active_note": "12.44 × 4.00 mm (TSMC N6)" }
           ],
           "assembly_dimensions": {
-            "length_mm": null,
-            "width_mm": null,
-            "area_mm2": 219.6,
-            "precision": "sum_of_dies",
-            "note": "三大主動邏輯 Tile 總面積約 219 mm²，透過 Foveros-3D 與填充矽構成單一平坦裸晶頂面。"
+            "length_mm": 21.78,
+            "width_mm": 12.59,
+            "area_mm2": 274.2,
+            "precision": "official",
+            "layout": "contiguous",
+            "arrangement": "foveros_3tile",
+            "note": "依 Intel 機械藍圖（Chiphell / XFastest，Compute Tile 與 Kurnal 顯微實測誤差 <0.4%）記載，Foveros-S 整體拼裝裸晶外框為 21.78 × 12.59 mm（274.2 mm²，含 3 顆主動 Tile 合計 ~218.1 mm² 與 2 塊填充矽），構成單一平坦散熱接觸面。"
           },
           "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
           "notes": "2026 年 CES 發布之首款 Intel 18A 旗艦輕薄與高效能筆電平台。"
@@ -1454,7 +1474,9 @@
             "width_mm": null,
             "area_mm2": 220.1,
             "precision": "sum_of_dies",
-            "note": "與 X 系列共用同一顆 Intel 18A 16 核 Compute Tile 與 I/O Tile，但內顯 Tile 改採 Intel 3 製程 4 Xe3 版本。"
+            "layout": "contiguous",
+            "arrangement": "foveros_3tile",
+            "note": "與 X 系列共用同一顆 Intel 18A 16 核 Compute Tile 與 I/O Tile，內顯 Tile 改採 Intel 3 製程 4 Xe3 版本（8.14 × 6.78 mm），透過 Foveros-S 與填充矽形成平坦裸晶頂面（4Xe3 整組外框長寬尚未公開量測）。"
           },
           "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
           "notes": null
@@ -1598,7 +1620,9 @@
             "width_mm": null,
             "area_mm2": 1575.5,
             "precision": "sum_of_dies",
-            "note": "透過 10 條 EMIB 矽橋連接 4 顆運算晶粒，與伺服器旗艦 Xeon Platinum 8490H 共用相同核心組件。"
+            "layout": "spaced",
+            "arrangement": "quad_2x2",
+            "note": "透過 10 條 EMIB 矽橋連接 4 顆運算晶粒（2×2 排列，微米級間隙），外部覆蓋大型 LGA 4677 釬焊金屬頂蓋，與伺服器旗艦 Xeon Platinum 8490H 共用相同核心組件。"
           },
           "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
           "notes": null
@@ -1742,7 +1766,9 @@
             "width_mm": null,
             "area_mm2": 1575.5,
             "precision": "sum_of_dies",
-            "note": null
+            "layout": "spaced",
+            "arrangement": "quad_2x2",
+            "note": "4 顆 20.56 × 20.31 mm 運算晶粒採 2×2 EMIB 排列，覆蓋於 LGA 4677 釬焊頂蓋下。"
           },
           "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
           "notes": null
@@ -1794,7 +1820,9 @@
             "width_mm": null,
             "area_mm2": 1526.1,
             "precision": "sum_of_dies",
-            "note": "相較前代 4 磚拼接改為 2 顆近光罩極限大晶粒拼接，延遲更低、L3 容量暴增至 320MB。"
+            "layout": "spaced",
+            "arrangement": "side_by_side_2",
+            "note": "相較前代 4 磚拼接改為 2 顆近光罩極限大晶粒（30.58 × 25.05 mm）並排透過 EMIB 連接，覆蓋於 LGA 4677 頂蓋下。"
           },
           "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
           "notes": null
@@ -1849,7 +1877,9 @@
             "width_mm": null,
             "area_mm2": 2276.0,
             "precision": "sum_of_dies",
-            "note": "總主動矽面積超過 2,270 mm²，安裝於超巨型 LGA 7529（104.5 × 70.5 mm 基板）500W 封裝中。"
+            "layout": "spaced",
+            "arrangement": "xeon_tiles_io",
+            "note": "總主動矽面積超過 2,270 mm²（中央 3 顆 Compute Tile，上下各 1 顆 I/O Tile，EMIB 互連），安裝於超巨型 LGA 7529（104.5 × 70.5 mm 基板）500W 釬焊頂蓋封裝中。"
           },
           "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
           "notes": null
@@ -1881,7 +1911,9 @@
             "width_mm": null,
             "area_mm2": 1678.0,
             "precision": "sum_of_dies",
-            "note": "與 6980P 共用同一顆 Intel 3 XCC Compute Tile 與 Birch Stream I/O Tile，改採 2 顆封裝於 LGA 4710。"
+            "layout": "spaced",
+            "arrangement": "xeon_tiles_io",
+            "note": "與 6980P 共用同一顆 Intel 3 XCC Compute Tile 與 Birch Stream I/O Tile，改採 2 顆運算＋2 顆 I/O 封裝於 LGA 4710。"
           },
           "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
           "notes": null
@@ -1913,7 +1945,9 @@
             "width_mm": null,
             "area_mm2": 1060.0,
             "precision": "sum_of_dies",
-            "note": null
+            "layout": "spaced",
+            "arrangement": "xeon_tiles_io",
+            "note": "中央 1 顆 144E Compute Tile 搭配上下 2 顆 Birch Stream I/O Tile，透過 EMIB 連接於 LGA 4710 頂蓋下。"
           },
           "identifiers": { "chip_marking": [], "stepping": [], "s_spec": [] },
           "notes": null

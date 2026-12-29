@@ -1,18 +1,18 @@
 {
   "meta": {
     "schema_version": "1.0.0",
-    "built_at": "2026-12-29T14:48:33.019Z",
+    "built_at": "2026-12-29T15:15:55.812Z",
     "stats": {
       "package_count": 29,
       "desktop_ihs_package_count": 14,
       "die_count": 150,
-      "dies_with_measured_lxw": 87,
-      "dies_area_only": 63,
+      "dies_with_measured_lxw": 91,
+      "dies_area_only": 59,
       "product_count": 336,
       "desktop_cpu_with_ihs_count": 120,
       "multi_die_product_count": 35,
       "shared_die_count": 108,
-      "die_signature_count": 158,
+      "die_signature_count": 157,
       "shared_signature_count": 85,
       "by_vendor": {
         "AMD": 131,
@@ -649,7 +649,7 @@
       "has_ihs": false,
       "substrate_mm": null,
       "ihs": null,
-      "notes": "Apple M1 / M2 / M3 / M5 Ultra 專用高階桌機封裝：透過 UltraFusion 矽橋接雙倍核心，外部覆蓋一體式鍍鎳銅質大型金屬均熱蓋（同時涵蓋多顆裸晶與四周統一記憶體顆粒；官方未公布精確金屬蓋長寬 mm）。",
+      "notes": "Apple M1 / M2 / M3 / M5 Ultra 專用高階桌機封裝：透過 UltraFusion 矽橋接雙倍核心，外部覆蓋一體式鍍鎳銅質大型金屬均熱蓋（同時涵蓋多顆裸晶與四周統一記憶體顆粒；TechInsights 實測 M1 Ultra 均熱蓋／封裝為 72.0 × 65.0 mm，M2 Ultra 封裝為 68.5 × 68.5 mm）。",
       "sources": [
         "TechInsights / Apple Mac Studio Teardowns"
       ]
@@ -1113,17 +1113,17 @@
       "transistors_billion": 3.4,
       "dimensions": {
         "area_mm2": 122,
-        "measured_area_mm2": null,
-        "length_mm": null,
-        "width_mm": null,
-        "precision": "area_only",
-        "note": "官方標稱面積 122 mm²（含 2 CU RDNA 2 基礎內顯、DDR5 與 PCIe 5.0 控制器）。"
+        "measured_area_mm2": 125.28,
+        "length_mm": 12.75,
+        "width_mm": 9.83,
+        "precision": "measured",
+        "note": "Angstronomics / Fritzchens Fritz 實測含切割道 12.75 × 9.83 mm（125.28 mm²，官方標稱淨面積約 122 mm²），整合 2 CU RDNA 2 基礎內顯、DDR5 與 PCIe 5.0 控制器。"
       },
       "release_year": 2022,
       "notes": "跨世代高度共用：Ryzen 7000、Ryzen 9000 桌機版與 Dragon Range / Fire Range 筆電 HX 全面沿用同一顆 cIOD。",
       "sources": [
         "AMD Ryzen 7000 / 9000 Technical Briefs",
-        "TechPowerUp (AM5 cIOD)"
+        "Angstronomics / Fritzchens Fritz / Locuza (AM5 cIOD measurement)"
       ]
     },
     "amd-phoenix": {
@@ -2100,15 +2100,16 @@
       "transistors_billion": null,
       "dimensions": {
         "area_mm2": 86.7,
-        "measured_area_mm2": null,
-        "length_mm": null,
-        "width_mm": null,
-        "precision": "area_only",
-        "note": "面積約 86.7 mm²，整合 DDR5 記憶體控制器、NPU 與媒體顯示引擎。"
+        "measured_area_mm2": 86.58,
+        "length_mm": 10.85,
+        "width_mm": 7.98,
+        "precision": "measured",
+        "note": "Kurnal Insights 實測 10.85 × 7.98 mm（86.58 mm²），整合 DDR5 記憶體控制器、NPU 與媒體顯示引擎。"
       },
       "release_year": 2024,
       "notes": "Core Ultra 200S 桌機與 200HX 筆電系列共用 SoC Tile。",
       "sources": [
+        "Kurnal Insights (Arrow Lake-S Tile Measurements)",
         "TechPowerUp Arrow Lake-S Tile Breakdown"
       ]
     },
@@ -2127,15 +2128,16 @@
       "transistors_billion": null,
       "dimensions": {
         "area_mm2": 24.5,
-        "measured_area_mm2": null,
-        "length_mm": null,
-        "width_mm": null,
-        "precision": "area_only",
-        "note": "面積約 24.5 mm²，負責 PCIe 通道與 Thunderbolt 4 控制器。"
+        "measured_area_mm2": 24.68,
+        "length_mm": 9.04,
+        "width_mm": 2.73,
+        "precision": "measured",
+        "note": "Kurnal Insights 實測 9.04 × 2.73 mm（24.68 mm²），負責 PCIe 通道與 Thunderbolt 4 控制器。"
       },
       "release_year": 2024,
       "notes": "Core Ultra 200S / 200HX 共用 I/O Tile。",
       "sources": [
+        "Kurnal Insights (Arrow Lake-S Tile Measurements)",
         "TechPowerUp Arrow Lake-S Tile Breakdown"
       ]
     },
@@ -2235,17 +2237,18 @@
       },
       "transistors_billion": null,
       "dimensions": {
-        "area_mm2": 54.7,
-        "measured_area_mm2": null,
-        "length_mm": null,
-        "width_mm": null,
-        "precision": "area_only",
-        "note": "採 TSMC N3E 代工的 12 Xe3 高階內顯 Tile，面積約 54.7 mm²，尚待顯微實測精確邊長。"
+        "area_mm2": 54.73,
+        "measured_area_mm2": 54.74,
+        "length_mm": 8.1,
+        "width_mm": 6.76,
+        "precision": "official",
+        "note": "依 Intel 機械藍圖（Chiphell / XFastest，同份藍圖之 Compute Tile 與 Kurnal 顯微實測誤差 <0.4%）記載為 8.097 × 6.760 mm（54.73 mm²），採 TSMC N3E 代工。"
       },
       "release_year": 2026,
       "notes": "高階 Core Ultra X9 388H / X7 358H 與 MSI Claw 8 EX AI+ 掌機使用的 Arc B390 / G3 Extreme 內顯 Tile。",
       "sources": [
-        "TechPowerUp / Igor's LAB (Panther Lake 2026)"
+        "Intel Mechanical Blueprint (Chiphell / XFastest 2026)",
+        "TechPowerUp / Kurnal Insights (Panther Lake 2026)"
       ]
     },
     "intel-ptl-io": {
@@ -5259,7 +5262,9 @@
             "width_mm": null,
             "area_mm2": 273,
             "precision": "sum_of_dies",
-            "note": null
+            "note": null,
+            "layout": "spaced",
+            "arrangement": "ryzen_2ccd"
           },
           "identifiers": {
             "chip_marking": [],
@@ -5311,7 +5316,9 @@
             "width_mm": null,
             "area_mm2": 199,
             "precision": "sum_of_dies",
-            "note": null
+            "note": null,
+            "layout": "spaced",
+            "arrangement": "ryzen_1ccd"
           },
           "identifiers": {
             "chip_marking": [],
@@ -5365,7 +5372,9 @@
             "width_mm": null,
             "area_mm2": 199,
             "precision": "sum_of_dies",
-            "note": null
+            "note": null,
+            "layout": "spaced",
+            "arrangement": "ryzen_1ccd"
           },
           "identifiers": {
             "chip_marking": [],
@@ -5458,7 +5467,9 @@
             "width_mm": null,
             "area_mm2": 286.4,
             "precision": "sum_of_dies",
-            "note": "開蓋後為 2 顆分離 CCD 與 1 顆 cIOD；一般安裝散熱器直接接觸 AM4 頂蓋（37.4 × 37.4 mm）。"
+            "note": "開蓋後為 2 顆分離 CCD 與 1 顆 cIOD；一般安裝散熱器直接接觸 AM4 頂蓋（37.4 × 37.4 mm）。",
+            "layout": "spaced",
+            "arrangement": "ryzen_2ccd"
           },
           "identifiers": {
             "chip_marking": [],
@@ -5509,7 +5520,9 @@
             "width_mm": null,
             "area_mm2": 286.4,
             "precision": "sum_of_dies",
-            "note": null
+            "note": null,
+            "layout": "spaced",
+            "arrangement": "ryzen_2ccd"
           },
           "identifiers": {
             "chip_marking": [],
@@ -5559,7 +5572,9 @@
             "width_mm": null,
             "area_mm2": 205.7,
             "precision": "sum_of_dies",
-            "note": "3D V-Cache 採垂直堆疊，裸晶水平投影大小與標準 Zen 3 CCD 相同。"
+            "note": "3D V-Cache 採垂直堆疊，裸晶水平投影大小與標準 Zen 3 CCD 相同。",
+            "layout": "spaced",
+            "arrangement": "ryzen_1ccd"
           },
           "identifiers": {
             "chip_marking": [],
@@ -5609,7 +5624,9 @@
             "width_mm": null,
             "area_mm2": 205.7,
             "precision": "sum_of_dies",
-            "note": null
+            "note": null,
+            "layout": "spaced",
+            "arrangement": "ryzen_1ccd"
           },
           "identifiers": {
             "chip_marking": [],
@@ -5659,7 +5676,9 @@
             "width_mm": null,
             "area_mm2": 205.7,
             "precision": "sum_of_dies",
-            "note": null
+            "note": null,
+            "layout": "spaced",
+            "arrangement": "ryzen_1ccd"
           },
           "identifiers": {
             "chip_marking": [],
@@ -5709,7 +5728,9 @@
             "width_mm": null,
             "area_mm2": 205.7,
             "precision": "sum_of_dies",
-            "note": null
+            "note": null,
+            "layout": "spaced",
+            "arrangement": "ryzen_1ccd"
           },
           "identifiers": {
             "chip_marking": [],
@@ -5743,7 +5764,9 @@
             "width_mm": null,
             "area_mm2": 286.4,
             "precision": "sum_of_dies",
-            "note": "Igor's LAB 與 1usmus 驗證部分 B0 批次基板上存在第 2 顆實體停用 CCD，開蓋直觸散熱需覆蓋雙 CCD 位置。"
+            "note": "Igor's LAB 與 1usmus 驗證部分 B0 批次基板上存在第 2 顆實體停用 CCD，開蓋直觸散熱需覆蓋雙 CCD 位置。",
+            "layout": "spaced",
+            "arrangement": "ryzen_2ccd"
           },
           "identifiers": {
             "chip_marking": [],
@@ -5793,7 +5816,9 @@
             "width_mm": null,
             "area_mm2": 205.7,
             "precision": "sum_of_dies",
-            "note": null
+            "note": null,
+            "layout": "spaced",
+            "arrangement": "ryzen_1ccd"
           },
           "identifiers": {
             "chip_marking": [],
@@ -5827,7 +5852,9 @@
             "width_mm": null,
             "area_mm2": 286.4,
             "precision": "sum_of_dies",
-            "note": "部分 B0 批次基板上焊有第 2 顆停用 CCD，與標準單 CCD 版實體裸晶數量不同。"
+            "note": "部分 B0 批次基板上焊有第 2 顆停用 CCD，與標準單 CCD 版實體裸晶數量不同。",
+            "layout": "spaced",
+            "arrangement": "ryzen_2ccd"
           },
           "identifiers": {
             "chip_marking": [],
@@ -5877,7 +5904,9 @@
             "width_mm": null,
             "area_mm2": 205.7,
             "precision": "sum_of_dies",
-            "note": null
+            "note": null,
+            "layout": "spaced",
+            "arrangement": "ryzen_1ccd"
           },
           "identifiers": {
             "chip_marking": [],
@@ -6045,7 +6074,9 @@
             "width_mm": null,
             "area_mm2": 264,
             "precision": "sum_of_dies",
-            "note": "一般散熱器接觸 AM5 八爪魚頂蓋（外框約 37 × 37 mm，中央連續平面約 29 × 29 mm）。"
+            "note": "一般散熱器接觸 AM5 八爪魚頂蓋（外框約 37 × 37 mm，中央連續平面約 29 × 29 mm）。",
+            "layout": "spaced",
+            "arrangement": "ryzen_2ccd"
           },
           "identifiers": {
             "chip_marking": [],
@@ -6095,7 +6126,9 @@
             "width_mm": null,
             "area_mm2": 264,
             "precision": "sum_of_dies",
-            "note": null
+            "note": null,
+            "layout": "spaced",
+            "arrangement": "ryzen_2ccd"
           },
           "identifiers": {
             "chip_marking": [],
@@ -6146,7 +6179,9 @@
             "width_mm": null,
             "area_mm2": 264,
             "precision": "sum_of_dies",
-            "note": null
+            "note": null,
+            "layout": "spaced",
+            "arrangement": "ryzen_2ccd"
           },
           "identifiers": {
             "chip_marking": [],
@@ -6196,7 +6231,9 @@
             "width_mm": null,
             "area_mm2": 193,
             "precision": "sum_of_dies",
-            "note": null
+            "note": null,
+            "layout": "spaced",
+            "arrangement": "ryzen_1ccd"
           },
           "identifiers": {
             "chip_marking": [],
@@ -6247,7 +6284,9 @@
             "width_mm": null,
             "area_mm2": 193,
             "precision": "sum_of_dies",
-            "note": null
+            "note": null,
+            "layout": "spaced",
+            "arrangement": "ryzen_1ccd"
           },
           "identifiers": {
             "chip_marking": [],
@@ -6280,7 +6319,9 @@
             "width_mm": null,
             "area_mm2": 264,
             "precision": "sum_of_dies",
-            "note": "少數早期市售批次經開蓋證實焊有兩顆實體 CCD。"
+            "note": "少數早期市售批次經開蓋證實焊有兩顆實體 CCD。",
+            "layout": "spaced",
+            "arrangement": "ryzen_2ccd"
           },
           "identifiers": {
             "chip_marking": [],
@@ -6332,7 +6373,9 @@
             "width_mm": null,
             "area_mm2": 193,
             "precision": "sum_of_dies",
-            "note": null
+            "note": null,
+            "layout": "spaced",
+            "arrangement": "ryzen_1ccd"
           },
           "identifiers": {
             "chip_marking": [],
@@ -6365,7 +6408,9 @@
             "width_mm": null,
             "area_mm2": 264,
             "precision": "sum_of_dies",
-            "note": "der8auer 開蓋實測及 AMD AGESA 1.0.0.4 公告皆證實有雙實體 CCD 批次流向市面，開蓋直觸散熱須注意。"
+            "note": "der8auer 開蓋實測及 AMD AGESA 1.0.0.4 公告皆證實有雙實體 CCD 批次流向市面，開蓋直觸散熱須注意。",
+            "layout": "spaced",
+            "arrangement": "ryzen_2ccd"
           },
           "identifiers": {
             "chip_marking": [],
@@ -6528,7 +6573,9 @@
             "width_mm": null,
             "area_mm2": 263.2,
             "precision": "sum_of_dies",
-            "note": null
+            "note": null,
+            "layout": "spaced",
+            "arrangement": "ryzen_2ccd"
           },
           "identifiers": {
             "chip_marking": [],
@@ -6576,7 +6623,9 @@
             "width_mm": null,
             "area_mm2": 263.2,
             "precision": "sum_of_dies",
-            "note": null
+            "note": null,
+            "layout": "spaced",
+            "arrangement": "ryzen_2ccd"
           },
           "identifiers": {
             "chip_marking": [],
@@ -6625,7 +6674,9 @@
             "width_mm": null,
             "area_mm2": 263.2,
             "precision": "sum_of_dies",
-            "note": null
+            "note": null,
+            "layout": "spaced",
+            "arrangement": "ryzen_2ccd"
           },
           "identifiers": {
             "chip_marking": [],
@@ -6673,7 +6724,9 @@
             "width_mm": null,
             "area_mm2": 192.6,
             "precision": "sum_of_dies",
-            "note": null
+            "note": null,
+            "layout": "spaced",
+            "arrangement": "ryzen_1ccd"
           },
           "identifiers": {
             "chip_marking": [],
@@ -6721,7 +6774,9 @@
             "width_mm": null,
             "area_mm2": 192.6,
             "precision": "sum_of_dies",
-            "note": null
+            "note": null,
+            "layout": "spaced",
+            "arrangement": "ryzen_1ccd"
           },
           "identifiers": {
             "chip_marking": [],
@@ -6769,7 +6824,9 @@
             "width_mm": null,
             "area_mm2": 192.6,
             "precision": "sum_of_dies",
-            "note": null
+            "note": null,
+            "layout": "spaced",
+            "arrangement": "ryzen_1ccd"
           },
           "identifiers": {
             "chip_marking": [],
@@ -7007,7 +7064,9 @@
             "width_mm": null,
             "area_mm2": 264,
             "precision": "sum_of_dies",
-            "note": "直接移植桌機 Ryzen 7950X 同款三顆裸晶至 FL1 筆電基板，無頂蓋，需同時覆蓋 2 顆 CCD 與 1 顆 cIOD。"
+            "note": "直接移植桌機 Ryzen 7950X 同款 3 顆獨立裸晶（2× Zen 4 CCD + 1× 12.75×9.83 mm cIOD）至 40 × 40 mm FL1 無頂蓋筆電基板；晶粒間留有 1–4 mm 實體間距與外露 SMD 電容，建議導熱墊／PTM7950 分顆精裁覆蓋（避免導電石墨片跨接間隙）。",
+            "layout": "spaced",
+            "arrangement": "ryzen_2ccd"
           },
           "identifiers": {
             "chip_marking": [],
@@ -7055,7 +7114,9 @@
             "width_mm": null,
             "area_mm2": 263.2,
             "precision": "sum_of_dies",
-            "note": "與桌機 Ryzen 9 9950X / 9950X3D 共用相同三顆裸晶，移植至筆電 FL1 裸晶封裝。"
+            "note": "與桌機 Ryzen 9 9950X 共用相同 3 顆獨立裸晶（2× Zen 5 CCD + 1× 12.75×9.83 mm cIOD），移植至 40 × 40 mm FL1 無頂蓋筆電基板；晶粒間有實體間距與外露電容，建議分顆覆蓋散熱材料。",
+            "layout": "spaced",
+            "arrangement": "ryzen_2ccd"
           },
           "identifiers": {
             "chip_marking": [],
@@ -7141,8 +7202,10 @@
             "length_mm": 24.03,
             "width_mm": 19.78,
             "area_mm2": 475.3,
-            "precision": "measured",
-            "note": "2 顆 CCD 與 1 顆大型 IOD/iGPU 緊密排列於 FP11 基板，整體裸晶包絡區域實測 24.03 × 19.78 mm（475.3 mm²）。"
+            "precision": "die_shot",
+            "note": "2 顆 Zen 5 CCD（9.06 × 7.33 mm）與 1 顆大型 IOD/iGPU（19.18 × 16.02 mm）緊密排列成 24.03 × 19.78 mm（475.3 mm²，主動矽 ~440–441.7 mm²）之高密度扇出裸晶區塊，安裝於 45.0 × 37.5 mm FP11 基板（外框尺寸源自 XFastest / Techbang 拆解量測圖並與 Kurnal 單晶粒顯微實測高度吻合）。",
+            "layout": "contiguous",
+            "arrangement": "strix_halo_2ccd"
           },
           "identifiers": {
             "chip_marking": [],
@@ -7190,7 +7253,9 @@
             "width_mm": null,
             "area_mm2": 373.9,
             "precision": "sum_of_dies",
-            "note": "僅搭載 1 顆 CCD 搭配同款 307.6 mm² IOD/iGPU 晶粒。"
+            "note": "僅搭載 1 顆 CCD 搭配同款 307.6 mm² IOD/iGPU 晶粒（FP11 45.0 × 37.5 mm 基板，單 CCD 版整體外框是否含假矽尚未有實物驗證）。",
+            "layout": "contiguous",
+            "arrangement": "strix_halo_1ccd"
           },
           "identifiers": {
             "chip_marking": [],
@@ -7486,7 +7551,9 @@
             "width_mm": null,
             "area_mm2": 426,
             "precision": "sum_of_dies",
-            "note": "與桌機 Ryzen 1800X 共用相同 22.05 × 9.66 mm 裸晶，覆蓋於 75.4 × 58.5 mm sTR4 大型頂蓋下。"
+            "note": "與桌機 Ryzen 1800X 共用相同 22.05 × 9.66 mm 裸晶，覆蓋於 75.4 × 58.5 mm sTR4 大型頂蓋下。",
+            "layout": "spaced",
+            "arrangement": "side_by_side_2"
           },
           "identifiers": {
             "chip_marking": [],
@@ -7532,7 +7599,9 @@
             "width_mm": null,
             "area_mm2": 423.4,
             "precision": "sum_of_dies",
-            "note": null
+            "note": null,
+            "layout": "spaced",
+            "arrangement": "side_by_side_2"
           },
           "identifiers": {
             "chip_marking": [],
@@ -7578,7 +7647,9 @@
             "width_mm": null,
             "area_mm2": 846.9,
             "precision": "sum_of_dies",
-            "note": null
+            "note": null,
+            "layout": "spaced",
+            "arrangement": "quad_2x2"
           },
           "identifiers": {
             "chip_marking": [],
@@ -7629,7 +7700,9 @@
             "width_mm": null,
             "area_mm2": 712,
             "precision": "sum_of_dies",
-            "note": null
+            "note": null,
+            "layout": "spaced",
+            "arrangement": "epyc_ccds_siod"
           },
           "identifiers": {
             "chip_marking": [],
@@ -7680,7 +7753,9 @@
             "width_mm": null,
             "area_mm2": 1008,
             "precision": "sum_of_dies",
-            "note": "與伺服器 EPYC 7742 採用完全相同的 8× Zen 2 CCD + 1× Rome sIOD 晶粒組合！"
+            "note": "與伺服器 EPYC 7742 採用完全相同的 8× Zen 2 CCD + 1× Rome sIOD 晶粒組合！",
+            "layout": "spaced",
+            "arrangement": "epyc_ccds_siod"
           },
           "identifiers": {
             "chip_marking": [],
@@ -7730,7 +7805,9 @@
             "width_mm": null,
             "area_mm2": 738.8,
             "precision": "sum_of_dies",
-            "note": null
+            "note": null,
+            "layout": "spaced",
+            "arrangement": "epyc_ccds_siod"
           },
           "identifiers": {
             "chip_marking": [],
@@ -7780,7 +7857,9 @@
             "width_mm": null,
             "area_mm2": 1061.6,
             "precision": "sum_of_dies",
-            "note": "與伺服器 EPYC 7763 共用完全相同的 8× Zen 3 CCD + 1× sIOD 晶粒組合！"
+            "note": "與伺服器 EPYC 7763 共用完全相同的 8× Zen 3 CCD + 1× sIOD 晶粒組合！",
+            "layout": "spaced",
+            "arrangement": "epyc_ccds_siod"
           },
           "identifiers": {
             "chip_marking": [],
@@ -7832,7 +7911,9 @@
             "width_mm": null,
             "area_mm2": 680.6,
             "precision": "sum_of_dies",
-            "note": null
+            "note": null,
+            "layout": "spaced",
+            "arrangement": "epyc_ccds_siod"
           },
           "identifiers": {
             "chip_marking": [],
@@ -7881,7 +7962,9 @@
             "width_mm": null,
             "area_mm2": 964.6,
             "precision": "sum_of_dies",
-            "note": null
+            "note": null,
+            "layout": "spaced",
+            "arrangement": "epyc_ccds_siod"
           },
           "identifiers": {
             "chip_marking": [],
@@ -7929,7 +8012,9 @@
             "width_mm": null,
             "area_mm2": 1248.6,
             "precision": "sum_of_dies",
-            "note": "與伺服器 EPYC 9654 共用完全相同的 12× Zen 4 CCD + 1× Genoa sIOD 晶粒組合（封裝在更緊湊的 sTR5 75.4 × 58.5 mm 基板中）！"
+            "note": "與伺服器 EPYC 9654 共用完全相同的 12× Zen 4 CCD + 1× Genoa sIOD 晶粒組合（封裝在更緊湊的 sTR5 75.4 × 58.5 mm 基板中）！",
+            "layout": "spaced",
+            "arrangement": "epyc_ccds_siod"
           },
           "identifiers": {
             "chip_marking": [],
@@ -7979,7 +8064,9 @@
             "width_mm": null,
             "area_mm2": 679.4,
             "precision": "sum_of_dies",
-            "note": null
+            "note": null,
+            "layout": "spaced",
+            "arrangement": "epyc_ccds_siod"
           },
           "identifiers": {
             "chip_marking": [],
@@ -8028,7 +8115,9 @@
             "width_mm": null,
             "area_mm2": 961.8,
             "precision": "sum_of_dies",
-            "note": null
+            "note": null,
+            "layout": "spaced",
+            "arrangement": "epyc_ccds_siod"
           },
           "identifiers": {
             "chip_marking": [],
@@ -8076,7 +8165,9 @@
             "width_mm": null,
             "area_mm2": 1244.2,
             "precision": "sum_of_dies",
-            "note": "sTR5 旗艦 96 核心 Zen 5 工作站處理器（沿用 sTR5 75.4 × 58.5 mm 封裝）。"
+            "note": "sTR5 旗艦 96 核心 Zen 5 工作站處理器（沿用 sTR5 75.4 × 58.5 mm 封裝）。",
+            "layout": "spaced",
+            "arrangement": "epyc_ccds_siod"
           },
           "identifiers": {
             "chip_marking": [],
@@ -8119,7 +8210,9 @@
             "width_mm": null,
             "area_mm2": 852,
             "precision": "sum_of_dies",
-            "note": null
+            "note": null,
+            "layout": "spaced",
+            "arrangement": "quad_2x2"
           },
           "identifiers": {
             "chip_marking": [],
@@ -8168,7 +8261,9 @@
             "width_mm": null,
             "area_mm2": 1008,
             "precision": "sum_of_dies",
-            "note": null
+            "note": null,
+            "layout": "spaced",
+            "arrangement": "epyc_ccds_siod"
           },
           "identifiers": {
             "chip_marking": [],
@@ -8218,7 +8313,9 @@
             "width_mm": null,
             "area_mm2": 1061.6,
             "precision": "sum_of_dies",
-            "note": null
+            "note": null,
+            "layout": "spaced",
+            "arrangement": "epyc_ccds_siod"
           },
           "identifiers": {
             "chip_marking": [],
@@ -8267,7 +8364,9 @@
             "width_mm": null,
             "area_mm2": 1248.6,
             "precision": "sum_of_dies",
-            "note": "總電晶體約 90B，採用大型 SP5（75.4 × 72.0 mm）封裝。"
+            "note": "總電晶體約 90B，採用大型 SP5（75.4 × 72.0 mm）封裝。",
+            "layout": "spaced",
+            "arrangement": "epyc_ccds_siod"
           },
           "identifiers": {
             "chip_marking": [],
@@ -8315,7 +8414,9 @@
             "width_mm": null,
             "area_mm2": 978.2,
             "precision": "sum_of_dies",
-            "note": "總電晶體約 82B，SP5 腳位相容。"
+            "note": "總電晶體約 82B，SP5 腳位相容。",
+            "layout": "spaced",
+            "arrangement": "epyc_ccds_siod"
           },
           "identifiers": {
             "chip_marking": [],
@@ -8363,7 +8464,9 @@
             "width_mm": null,
             "area_mm2": 687.4,
             "precision": "sum_of_dies",
-            "note": null
+            "note": null,
+            "layout": "spaced",
+            "arrangement": "epyc_ccds_siod"
           },
           "identifiers": {
             "chip_marking": [],
@@ -8411,7 +8514,9 @@
             "width_mm": null,
             "area_mm2": 1526.6,
             "precision": "sum_of_dies",
-            "note": "SP5 封裝下塞入高達 16 顆 Zen 5 CCD + 1 顆 sIOD（共 17 顆裸晶）。"
+            "note": "SP5 封裝下塞入高達 16 顆 Zen 5 CCD + 1 顆 sIOD（共 17 顆裸晶）。",
+            "layout": "spaced",
+            "arrangement": "epyc_ccds_siod"
           },
           "identifiers": {
             "chip_marking": [],
@@ -8459,7 +8564,9 @@
             "width_mm": null,
             "area_mm2": 1411.4,
             "precision": "sum_of_dies",
-            "note": "總電晶體上看 150B，為 SP5 腳位單顆核心數最高型號。"
+            "note": "總電晶體上看 150B，為 SP5 腳位單顆核心數最高型號。",
+            "layout": "spaced",
+            "arrangement": "epyc_ccds_siod"
           },
           "identifiers": {
             "chip_marking": [],
@@ -10452,9 +10559,11 @@
           "assembly_dimensions": {
             "length_mm": null,
             "width_mm": null,
-            "area_mm2": 300,
-            "precision": "estimated",
-            "note": "四大功能 Tile 搭配結構填充矽共同固定於 Foveros 基底中介層上（整體封裝約 300 mm²），日常安裝散熱器接觸 LGA 1851 頂蓋（38.3 × 28.3 mm）。"
+            "area_mm2": 300.9,
+            "precision": "official",
+            "layout": "contiguous",
+            "arrangement": "foveros_4tile",
+            "note": "四大功能 Tile（主動矽合計 ~243–251.8 mm²）搭配結構填充矽接合於 300.9–302.9 mm² Foveros 22FFL 基底中介層上（外框精確長寬尚無一級顯微公開值），日常安裝散熱器接觸 LGA 1851 頂蓋（38.3 × 28.3 mm）。"
           },
           "identifiers": {
             "chip_marking": [],
@@ -10513,9 +10622,11 @@
           "assembly_dimensions": {
             "length_mm": null,
             "width_mm": null,
-            "area_mm2": 300,
-            "precision": "estimated",
-            "note": null
+            "area_mm2": 300.9,
+            "precision": "official",
+            "layout": "contiguous",
+            "arrangement": "foveros_4tile",
+            "note": "四大功能 Tile 接合於 300.9–302.9 mm² Foveros 基底中介層上，與 285K 具完全相同實體封裝。"
           },
           "identifiers": {
             "chip_marking": [],
@@ -10574,9 +10685,11 @@
           "assembly_dimensions": {
             "length_mm": null,
             "width_mm": null,
-            "area_mm2": 300,
-            "precision": "estimated",
-            "note": "與 285K / 265K 共用同一顆 Compute Tile 與整套 Tile 封裝尺寸。"
+            "area_mm2": 300.9,
+            "precision": "official",
+            "layout": "contiguous",
+            "arrangement": "foveros_4tile",
+            "note": "與 285K / 265K 共用同一顆 Compute Tile 與整套 300.9 mm² Foveros Tile 封裝尺寸。"
           },
           "identifiers": {
             "chip_marking": [],
@@ -10749,7 +10862,9 @@
             "width_mm": null,
             "area_mm2": 271.2,
             "precision": "sum_of_dies",
-            "note": "兩顆裸晶分開並排於 50 × 25 mm 基板上，更換散熱材料時主 CPU 裸晶務必完整覆蓋，側邊 PCH 依各筆電散熱模組設計決定是否接觸導熱墊。"
+            "layout": "spaced",
+            "arrangement": "cpu_pch_pair",
+            "note": "兩顆裸晶分開並排於 50 × 25 mm 基板上（非單一拼接面），更換散熱材料時主 CPU 裸晶（20.45 × 10.62 mm）務必完整覆蓋，側邊 PCH 依各筆電散熱模組設計決定是否接觸導熱墊。"
           },
           "identifiers": {
             "chip_marking": [],
@@ -10799,7 +10914,9 @@
             "width_mm": null,
             "area_mm2": 271.2,
             "precision": "sum_of_dies",
-            "note": "沿用與 12 代 H 系列相同的雙裸晶並排封裝。"
+            "layout": "spaced",
+            "arrangement": "cpu_pch_pair",
+            "note": "沿用與 12 代 H 系列相同的雙裸晶分開並排封裝（主 CPU 20.45 × 10.62 mm + 側邊獨立 PCH）。"
           },
           "identifiers": {
             "chip_marking": [],
@@ -10858,8 +10975,10 @@
             "length_mm": null,
             "width_mm": null,
             "area_mm2": 265.7,
-            "precision": "official",
-            "note": "四顆功能 Tile 緊密接合在 265.7 mm² Foveros 基底中介層上，整體形成單一平坦散熱接觸面。"
+            "precision": "estimated",
+            "layout": "contiguous",
+            "arrangement": "foveros_mtl_4strip",
+            "note": "四顆主動 Tile（Kurnal 實測合計 231.5 mm²，橫向四條並排總寬度已達 23.93 mm 以上，含填充矽與間隙）緊密接合於 Foveros 基底中介層上形成單一平坦長條裸晶；網路流傳 23.1 × 11.5 mm 缺乏一級實測依據且小於實測四磚寬度和，故精確外框長寬暫不強填，建議導熱墊預留略大於 25 × 12 mm 之覆蓋空間。"
           },
           "identifiers": {
             "chip_marking": [],
@@ -10910,7 +11029,9 @@
             "width_mm": 13.1,
             "area_mm2": 219.7,
             "precision": "measured",
-            "note": "實測整體多晶片模組頂部接觸區為 16.77 × 13.10 mm（219.7 mm²），所有 200V 型號（226V～288V）共用同一裸晶模組，差異僅在頻率、Xe2 核心啟用數與封裝側邊整合的 16GB/32GB LPDDR5X 記憶體。"
+            "layout": "contiguous",
+            "arrangement": "foveros_2tile",
+            "note": "Kurnal Insights 實測整體 Foveros 拼接裸晶頂部接觸區為 16.77 × 13.10 mm（219.7 mm²，含主動矽 185.3 mm² 與角落填充矽）；所有 200V 型號（226V～288V）共用同一裸晶模組，側邊另有兩顆獨立封裝之 LPDDR5X 記憶體。"
           },
           "identifiers": {
             "chip_marking": [],
@@ -10970,7 +11091,9 @@
             "width_mm": null,
             "area_mm2": 300.9,
             "precision": "official",
-            "note": "2026 年 3 月推出的 Arrow Lake-S Refresh，沿用與 285K/265K/245K 相同的整套物理 Tile 與 LGA 1851 頂蓋尺寸。"
+            "layout": "contiguous",
+            "arrangement": "foveros_4tile",
+            "note": "2026 年 3 月推出的 Arrow Lake-S Refresh，沿用與 285K/265K/245K 相同的整套 300.9 mm² Foveros Tile 與 LGA 1851 頂蓋尺寸。"
           },
           "identifiers": {
             "chip_marking": [],
@@ -11033,7 +11156,9 @@
             "width_mm": null,
             "area_mm2": 300.9,
             "precision": "official",
-            "note": "直接移植桌機 Arrow Lake-S 整套 Tile 封裝至筆電 BGA，含 2026 年 3 月推出之 290HX Plus / 270HX Plus。"
+            "layout": "contiguous",
+            "arrangement": "foveros_4tile",
+            "note": "直接移植桌機 Arrow Lake-S 整套 4-Tile Foveros 模組（基底面積 300.9–302.9 mm²，外框長寬未公開實測）至筆電無頂蓋 BGA，含 2026 年 3 月推出之 290HX Plus / 270HX Plus。"
           },
           "identifiers": {
             "chip_marking": [],
@@ -11086,11 +11211,13 @@
             }
           ],
           "assembly_dimensions": {
-            "length_mm": null,
-            "width_mm": null,
-            "area_mm2": 219.6,
-            "precision": "sum_of_dies",
-            "note": "三大主動邏輯 Tile 總面積約 219 mm²，透過 Foveros-3D 與填充矽構成單一平坦裸晶頂面。"
+            "length_mm": 21.78,
+            "width_mm": 12.59,
+            "area_mm2": 274.2,
+            "precision": "official",
+            "layout": "contiguous",
+            "arrangement": "foveros_3tile",
+            "note": "依 Intel 機械藍圖（Chiphell / XFastest，Compute Tile 與 Kurnal 顯微實測誤差 <0.4%）記載，Foveros-S 整體拼裝裸晶外框為 21.78 × 12.59 mm（274.2 mm²，含 3 顆主動 Tile 合計 ~218.1 mm² 與 2 塊填充矽），構成單一平坦散熱接觸面。"
           },
           "identifiers": {
             "chip_marking": [],
@@ -11144,7 +11271,9 @@
             "width_mm": null,
             "area_mm2": 220.1,
             "precision": "sum_of_dies",
-            "note": "與 X 系列共用同一顆 Intel 18A 16 核 Compute Tile 與 I/O Tile，但內顯 Tile 改採 Intel 3 製程 4 Xe3 版本。"
+            "layout": "contiguous",
+            "arrangement": "foveros_3tile",
+            "note": "與 X 系列共用同一顆 Intel 18A 16 核 Compute Tile 與 I/O Tile，內顯 Tile 改採 Intel 3 製程 4 Xe3 版本（8.14 × 6.78 mm），透過 Foveros-S 與填充矽形成平坦裸晶頂面（4Xe3 整組外框長寬尚未公開量測）。"
           },
           "identifiers": {
             "chip_marking": [],
@@ -11383,7 +11512,9 @@
             "width_mm": null,
             "area_mm2": 1575.5,
             "precision": "sum_of_dies",
-            "note": "透過 10 條 EMIB 矽橋連接 4 顆運算晶粒，與伺服器旗艦 Xeon Platinum 8490H 共用相同核心組件。"
+            "layout": "spaced",
+            "arrangement": "quad_2x2",
+            "note": "透過 10 條 EMIB 矽橋連接 4 顆運算晶粒（2×2 排列，微米級間隙），外部覆蓋大型 LGA 4677 釬焊金屬頂蓋，與伺服器旗艦 Xeon Platinum 8490H 共用相同核心組件。"
           },
           "identifiers": {
             "chip_marking": [],
@@ -11617,7 +11748,9 @@
             "width_mm": null,
             "area_mm2": 1575.5,
             "precision": "sum_of_dies",
-            "note": null
+            "layout": "spaced",
+            "arrangement": "quad_2x2",
+            "note": "4 顆 20.56 × 20.31 mm 運算晶粒採 2×2 EMIB 排列，覆蓋於 LGA 4677 釬焊頂蓋下。"
           },
           "identifiers": {
             "chip_marking": [],
@@ -11698,7 +11831,9 @@
             "width_mm": null,
             "area_mm2": 1526.1,
             "precision": "sum_of_dies",
-            "note": "相較前代 4 磚拼接改為 2 顆近光罩極限大晶粒拼接，延遲更低、L3 容量暴增至 320MB。"
+            "layout": "spaced",
+            "arrangement": "side_by_side_2",
+            "note": "相較前代 4 磚拼接改為 2 顆近光罩極限大晶粒（30.58 × 25.05 mm）並排透過 EMIB 連接，覆蓋於 LGA 4677 頂蓋下。"
           },
           "identifiers": {
             "chip_marking": [],
@@ -11784,7 +11919,9 @@
             "width_mm": null,
             "area_mm2": 2276,
             "precision": "sum_of_dies",
-            "note": "總主動矽面積超過 2,270 mm²，安裝於超巨型 LGA 7529（104.5 × 70.5 mm 基板）500W 封裝中。"
+            "layout": "spaced",
+            "arrangement": "xeon_tiles_io",
+            "note": "總主動矽面積超過 2,270 mm²（中央 3 顆 Compute Tile，上下各 1 顆 I/O Tile，EMIB 互連），安裝於超巨型 LGA 7529（104.5 × 70.5 mm 基板）500W 釬焊頂蓋封裝中。"
           },
           "identifiers": {
             "chip_marking": [],
@@ -11833,7 +11970,9 @@
             "width_mm": null,
             "area_mm2": 1678,
             "precision": "sum_of_dies",
-            "note": "與 6980P 共用同一顆 Intel 3 XCC Compute Tile 與 Birch Stream I/O Tile，改採 2 顆封裝於 LGA 4710。"
+            "layout": "spaced",
+            "arrangement": "xeon_tiles_io",
+            "note": "與 6980P 共用同一顆 Intel 3 XCC Compute Tile 與 Birch Stream I/O Tile，改採 2 顆運算＋2 顆 I/O 封裝於 LGA 4710。"
           },
           "identifiers": {
             "chip_marking": [],
@@ -11883,7 +12022,9 @@
             "width_mm": null,
             "area_mm2": 1060,
             "precision": "sum_of_dies",
-            "note": null
+            "layout": "spaced",
+            "arrangement": "xeon_tiles_io",
+            "note": "中央 1 顆 144E Compute Tile 搭配上下 2 顆 Birch Stream I/O Tile，透過 EMIB 連接於 LGA 4710 頂蓋下。"
           },
           "identifiers": {
             "chip_marking": [],
@@ -13121,7 +13262,9 @@
             "width_mm": null,
             "area_mm2": 522,
             "precision": "sum_of_dies",
-            "note": "總矽晶粒面積約 522–533 mm²（中央 GCD 兩側各緊密排列 3 顆 MCD，整體構成單一散熱接觸區）。"
+            "layout": "contiguous",
+            "arrangement": "navi31_6mcd",
+            "note": "總矽晶粒面積約 522–533 mm²（中央 GCD 兩側各緊密排列 3 顆 MCD，構成單一矩形散熱接觸區；一級實測外框長寬尚未公開，Thermal Grizzly 官方 KryoSheet 對應裁片規格為 29 × 25 mm 供選型參考）。"
           },
           "identifiers": {
             "chip_marking": [
@@ -13175,7 +13318,9 @@
             "width_mm": null,
             "area_mm2": 522,
             "precision": "sum_of_dies",
-            "note": "雖然僅啟用 5 顆 MCD，但第 6 槽仍放入同高度矽假晶粒以維持散熱壓力平衡，實體接觸面積與 RX 7900 XTX 完全相同。"
+            "layout": "contiguous",
+            "arrangement": "navi31_6mcd",
+            "note": "雖然僅啟用 5 顆 MCD，但第 6 槽仍放入同高度矽假晶粒以維持散熱壓力平衡，實體接觸面積與 RX 7900 XTX 完全相同（Thermal Grizzly KryoSheet 對應裁片同為 29 × 25 mm）。"
           },
           "identifiers": {
             "chip_marking": [
@@ -13203,14 +13348,14 @@
       "release_year": 2023,
       "package_id": "gpu-bga-desktop",
       "package_override": {
-        "substrate_length_mm": null,
-        "substrate_width_mm": null,
-        "notes": "採縮小版 Navi 31 封裝基板（尺寸接近 Navi 32 封裝，比 XTX/XT 基板更緊湊）。"
+        "substrate_length_mm": 40,
+        "substrate_width_mm": 40,
+        "notes": "採縮小版方形 Navi 31 XL 封裝基板（40.0 × 40.0 mm，與 Navi 32 基板同大），但中央裸晶區仍保留 6 顆 MCD 槽位（4 顆主動 + 2 顆結構假矽）。"
       },
       "die_configs": [
         {
           "variant_id": "navi31-xl",
-          "label": "Chiplet 緊湊封裝版 (1× GCD + 4× MCD)",
+          "label": "Chiplet 緊湊封裝版 (1× GCD + 4 主動 + 2 結構假晶片 MCD)",
           "status": "primary",
           "dies": [
             {
@@ -13220,16 +13365,18 @@
             },
             {
               "die_id": "amd-rdna3-mcd",
-              "count": 4,
-              "active_note": "4 顆啟用 (256-bit)"
+              "count": 6,
+              "active_note": "4 顆主動啟用 (256-bit) + 2 顆結構假矽維持平整均壓"
             }
           ],
           "assembly_dimensions": {
             "length_mm": null,
             "width_mm": null,
-            "area_mm2": 448,
+            "area_mm2": 522,
             "precision": "sum_of_dies",
-            "note": "核心本體仍為 Navi 31 GCD，但僅配 4 顆 MCD 並改用更小的基板封裝。"
+            "layout": "contiguous",
+            "arrangement": "navi31_6mcd",
+            "note": "TechPowerUp 拆解確認雖僅啟用 4 顆 MCD（主動矽 ~448 mm²）並換成 40 × 40 mm 方形基板，實體仍放滿 2 顆結構假 MCD 維持與 XTX 相同的 7 晶粒接觸外框（KryoSheet 對應規格同為 29 × 25 mm）。"
           },
           "identifiers": {
             "chip_marking": [
@@ -13239,7 +13386,7 @@
             "s_spec": []
           },
           "notes": null,
-          "die_signature": "amd-navi31-gcdx1+amd-rdna3-mcdx4"
+          "die_signature": "amd-navi31-gcdx1+amd-rdna3-mcdx6"
         }
       ]
     },
@@ -13256,7 +13403,11 @@
       "series": "Radeon RX 7000",
       "release_year": 2023,
       "package_id": "gpu-bga-desktop",
-      "package_override": null,
+      "package_override": {
+        "substrate_length_mm": 40,
+        "substrate_width_mm": 40,
+        "notes": "Navi 32 採用 40.0 × 40.0 mm 方形 BGA 封裝基板。"
+      },
       "die_configs": [
         {
           "variant_id": "navi32-xt",
@@ -13279,7 +13430,9 @@
             "width_mm": null,
             "area_mm2": 346,
             "precision": "sum_of_dies",
-            "note": "總有效矽面積約 346–350 mm²（1× 200 mm² GCD + 4× ~37 mm² MCD）。"
+            "layout": "contiguous",
+            "arrangement": "navi32_4mcd",
+            "note": "總有效矽面積約 346–350 mm²（1× 200 mm² GCD 兩側各緊密排列 2 顆 MCD；外框長寬未公開實測，Thermal Grizzly 官方 KryoSheet 對應規格為 25 × 25 mm 供選型參考）。"
           },
           "identifiers": {
             "chip_marking": [
@@ -13306,7 +13459,11 @@
       "series": "Radeon RX 7000",
       "release_year": 2023,
       "package_id": "gpu-bga-desktop",
-      "package_override": null,
+      "package_override": {
+        "substrate_length_mm": 40,
+        "substrate_width_mm": 40,
+        "notes": "與 RX 7800 XT 共用 40.0 × 40.0 mm Navi 32 封裝基板。"
+      },
       "die_configs": [
         {
           "variant_id": "navi32-xl",
@@ -13329,7 +13486,9 @@
             "width_mm": null,
             "area_mm2": 346,
             "precision": "sum_of_dies",
-            "note": "保留第 4 顆結構假晶粒維持平整，實體散熱覆蓋區與 RX 7800 XT 相同。"
+            "layout": "contiguous",
+            "arrangement": "navi32_4mcd",
+            "note": "保留第 4 顆結構假晶粒維持平整，實體散熱覆蓋區與 RX 7800 XT 相同（KryoSheet 參考規格 25 × 25 mm）。"
           },
           "identifiers": {
             "chip_marking": [
@@ -13822,7 +13981,9 @@
             "width_mm": null,
             "area_mm2": 522,
             "precision": "sum_of_dies",
-            "note": "與消費級 RX 7900 XTX / XT 共用 Navi 31 Chiplet 核心。"
+            "layout": "contiguous",
+            "arrangement": "navi31_6mcd",
+            "note": "與消費級 RX 7900 XTX / XT 共用 Navi 31 7 晶粒緊密排列核心。"
           },
           "identifiers": {
             "chip_marking": [
@@ -13872,7 +14033,9 @@
             "width_mm": null,
             "area_mm2": 346,
             "precision": "sum_of_dies",
-            "note": "與 RX 7800 XT / 7700 XT 共用 Navi 32。"
+            "layout": "contiguous",
+            "arrangement": "navi32_4mcd",
+            "note": "與 RX 7800 XT / 7700 XT 共用 Navi 32 5 晶粒緊密排列核心（40.0 × 40.0 mm 基板）。"
           },
           "identifiers": {
             "chip_marking": [
@@ -14074,7 +14237,9 @@
             "width_mm": null,
             "area_mm2": 1448,
             "precision": "sum_of_dies",
-            "note": "兩顆 724 mm² Aldebaran GCD 透過 EFB 矽橋封裝並搭配 8 顆 HBM2e。"
+            "layout": "contiguous",
+            "arrangement": "side_by_side_2",
+            "note": "兩顆 724 mm² Aldebaran GCD 透過 EFB 矽橋並排封裝並搭配 8 顆 HBM2e（OAM 生產版多採無頂蓋裸晶直觸冷板）。"
           },
           "identifiers": {
             "chip_marking": [
@@ -14128,7 +14293,9 @@
             "width_mm": null,
             "area_mm2": 2388,
             "precision": "sum_of_dies",
-            "note": "MI300X (192GB HBM3, 750W) 與 2024 年 MI325X (256GB HBM3e, 1000W) 使用相同 153B 電晶體運算矽組件。"
+            "layout": "contiguous",
+            "arrangement": "mi300_3d",
+            "note": "MI300X (192GB HBM3, 750W) 與 MI325X (256GB HBM3e, 1000W) 採 8× XCD 3D 堆疊於 4× 基底 IOD（29×13 mm）並置於 ~3,000–3,500 mm² CoWoS-S 中介層；TechInsights 實測整體封裝外框 76.8 × 72.0 × 4.9 mm。"
           },
           "identifiers": {
             "chip_marking": [
@@ -14154,7 +14321,11 @@
       "series": "Instinct MI300 (CDNA 3 + Zen 4)",
       "release_year": 2023,
       "package_id": "gpu-datacenter-cowos",
-      "package_override": null,
+      "package_override": {
+        "substrate_length_mm": 75.4,
+        "substrate_width_mm": 72,
+        "notes": "Socket SH5 LGA 有金屬頂蓋（Lidded IHS）封裝，基板尺寸為 75.4 × 72.0 mm（與 SP5 寬度同級）。"
+      },
       "die_configs": [
         {
           "variant_id": "aqua-vanjaram-apu",
@@ -14182,7 +14353,9 @@
             "width_mm": null,
             "area_mm2": 2381,
             "precision": "sum_of_dies",
-            "note": "資料中心旗艦 APU，總電晶體 146B，搭配 128GB 統一 HBM3 記憶體（SH5 腳位）。"
+            "layout": "contiguous",
+            "arrangement": "mi300_3d",
+            "note": "資料中心旗艦 APU，總電晶體 146B，搭配 128GB 統一 HBM3 記憶體，採帶金屬頂蓋之 SH5 75.4 × 72.0 mm 插槽封裝。"
           },
           "identifiers": {
             "chip_marking": [
@@ -14232,7 +14405,9 @@
             "width_mm": null,
             "area_mm2": null,
             "precision": null,
-            "note": "總電晶體 185B，搭配 288GB 12-Hi HBM3e（MI350X 氣冷 1000W / MI355X 液冷 1400W）。"
+            "layout": "contiguous",
+            "arrangement": "mi300_3d",
+            "note": "總電晶體 185B（8× 110 mm² N3P XCD 堆疊於 2× 鏡像 N6 基底 IOD），搭配 288GB 12-Hi HBM3e（MI350X 氣冷 1000W / MI355X 無頂蓋液冷 1400W）。"
           },
           "identifiers": {
             "chip_marking": [
@@ -14279,6 +14454,8 @@
             "width_mm": null,
             "area_mm2": null,
             "precision": null,
+            "layout": "contiguous",
+            "arrangement": null,
             "note": "2026 年 7 月發布、2H 2026 起出貨（Helios 機櫃平台），MI455X 總封裝約 320B 電晶體（含 2× FCD 與 2× IOD），各子晶粒精確面積待後續公開。"
           },
           "identifiers": {
@@ -18445,7 +18622,11 @@
       "series": "NVIDIA Blackwell / Blackwell Ultra Data Center",
       "release_year": 2024,
       "package_id": "gpu-datacenter-cowos",
-      "package_override": null,
+      "package_override": {
+        "substrate_length_mm": 76,
+        "substrate_width_mm": 70,
+        "notes": "TSMC CoWoS-L 無頂蓋直觸液冷封裝（料號 GB100-886N-A1），6-2-6 層 ABF 有機基板尺寸為 76.0 × 70.0 mm（雙運算晶粒實體標記為 GB102-A01）。"
+      },
       "die_configs": [
         {
           "variant_id": "gb100-dual-die",
@@ -18463,7 +18644,9 @@
             "width_mm": null,
             "area_mm2": 1600,
             "precision": "sum_of_dies",
-            "note": "B200/GB200 配 192GB 8-Hi HBM3e (1000–1200W)；2025 下半年 B300/GB300 升級為 288GB 12-Hi HBM3e（最高 1400W 液冷）。"
+            "layout": "contiguous",
+            "arrangement": "side_by_side_2",
+            "note": "兩顆近光罩極限 GB102-A01 透過 NV-HBI 緊密並排封裝於 76.0 × 70.0 mm CoWoS-L 基板（雙晶粒組裝外框長寬尚未由一級文獻公開）；B200/GB200 配 192GB 8-Hi HBM3e，B300/GB300 升級為 288GB 12-Hi HBM3e。"
           },
           "identifiers": {
             "chip_marking": [
@@ -18512,7 +18695,9 @@
             "width_mm": null,
             "area_mm2": null,
             "precision": null,
-            "note": "2026 年下半年量產出貨，單卡採直接液冷無纜線運算托盤設計。"
+            "layout": "contiguous",
+            "arrangement": "side_by_side_2",
+            "note": "2026 年下半年量產出貨，雙光罩級 3nm 運算晶粒緊密封裝於 CoWoS-L 中介層，採直接液冷無纜線運算托盤設計。"
           },
           "identifiers": {
             "chip_marking": [
@@ -19098,8 +19283,10 @@
             "length_mm": null,
             "width_mm": null,
             "area_mm2": 265.7,
-            "precision": "official",
-            "note": "與 Core Ultra 155H 筆電版共用完全相同 4-Tile Foveros 模組。"
+            "precision": "estimated",
+            "layout": "contiguous",
+            "arrangement": "foveros_mtl_4strip",
+            "note": "與 Core Ultra 155H 筆電版共用完全相同 4-Tile 橫向並排 Foveros 模組（主動矽 231.5 mm²＋填充矽構成單一平坦裸晶，建議導熱墊預留 > 25 × 12 mm）。"
           },
           "identifiers": {
             "chip_marking": [
@@ -19150,7 +19337,9 @@
             "width_mm": 13.1,
             "area_mm2": 219.7,
             "precision": "measured",
-            "note": "與筆電 Core Ultra 7 258V 共用同一裸晶模組（16.77 × 13.10 mm）與同基板 LPDDR5X。"
+            "layout": "contiguous",
+            "arrangement": "foveros_2tile",
+            "note": "與筆電 Core Ultra 7 258V 共用同一 Foveros 拼接裸晶模組（實測 16.77 × 13.10 mm）與同基板 LPDDR5X。"
           },
           "identifiers": {
             "chip_marking": [
@@ -19240,11 +19429,13 @@
             }
           ],
           "assembly_dimensions": {
-            "length_mm": null,
-            "width_mm": null,
-            "area_mm2": 219.6,
-            "precision": "sum_of_dies",
-            "note": "2026 年 Panther Lake 世代掌機，改回獨立記憶體設計（非 Lunar Lake MoP）。"
+            "length_mm": 21.78,
+            "width_mm": 12.59,
+            "area_mm2": 274.2,
+            "precision": "official",
+            "layout": "contiguous",
+            "arrangement": "foveros_3tile",
+            "note": "與 Core Ultra X9 388H 共用 12Xe3 Panther Lake 3-Tile Foveros-S 模組（藍圖外框 21.78 × 12.59 mm，含 2 塊填充矽形成平坦接觸面），採獨立記憶體設計。"
           },
           "identifiers": {
             "chip_marking": [
@@ -19393,7 +19584,11 @@
       "series": "Apple M1",
       "release_year": 2022,
       "package_id": "apple-ultrafusion-package",
-      "package_override": null,
+      "package_override": {
+        "substrate_length_mm": 72,
+        "substrate_width_mm": 65,
+        "notes": "TechInsights / Semiconductor Digest 實測封裝與一體式鍍鎳銅質均熱蓋（IHS）尺寸為 72.0 × 65.0 mm（4,680 mm²），涵蓋雙 M1 Max 與 8 顆 LPDDR5；UltraFusion 矽橋為 18.80 × 2.88 mm。"
+      },
       "die_configs": [
         {
           "variant_id": "m1-ultra-2x-max",
@@ -19411,7 +19606,9 @@
             "width_mm": null,
             "area_mm2": 840.5,
             "precision": "sum_of_dies",
-            "note": "兩顆 22.06 × 19.05 mm M1 Max 裸晶並排封裝，外部覆蓋一體式鍍鎳銅質金屬均熱蓋。"
+            "layout": "spaced",
+            "arrangement": "side_by_side_2",
+            "note": "兩顆 22.06 × 19.05 mm M1 Max 沿 19.05 mm 側邊以 UltraFusion（18.80 × 2.88 mm）橋接；實際對外散熱面為覆蓋整塊封裝的一體式鍍鎳銅質均熱蓋（72.0 × 65.0 mm）。"
           },
           "identifiers": {
             "chip_marking": [
@@ -19560,7 +19757,11 @@
       "series": "Apple M2",
       "release_year": 2023,
       "package_id": "apple-ultrafusion-package",
-      "package_override": null,
+      "package_override": {
+        "substrate_length_mm": 68.5,
+        "substrate_width_mm": 68.5,
+        "notes": "TechInsights 拆解紀錄封裝外框為 68.5 × 68.5 mm（4,692 mm²），外部覆蓋一體式鍍鎳銅質均熱蓋。"
+      },
       "die_configs": [
         {
           "variant_id": "m2-ultra-2x-max",
@@ -19578,7 +19779,9 @@
             "width_mm": null,
             "area_mm2": 971.2,
             "precision": "sum_of_dies",
-            "note": "兩顆 M2 Max 裸晶透過 UltraFusion 串接，外部覆蓋一體式金屬均熱蓋。"
+            "layout": "spaced",
+            "arrangement": "side_by_side_2",
+            "note": "兩顆 M2 Max 裸晶透過 UltraFusion 串接，外部覆蓋一體式金屬均熱蓋（封裝外框 68.5 × 68.5 mm）。"
           },
           "identifiers": {
             "chip_marking": [
@@ -19744,7 +19947,9 @@
             "width_mm": null,
             "area_mm2": 1062,
             "precision": "sum_of_dies",
-            "note": "2025 年 3 月與 M4 Max 同場推出於 Mac Studio（跳過 M4 Ultra），兩顆 M3 Max 總矽面積破 1,060 mm²。"
+            "layout": "spaced",
+            "arrangement": "side_by_side_2",
+            "note": "2025 年 3 月與 M4 Max 同場推出於 Mac Studio（跳過 M4 Ultra），兩顆 M3 Max 總矽面積破 1,060 mm²，外部覆蓋一體式金屬均熱蓋。"
           },
           "identifiers": {
             "chip_marking": [
@@ -19955,7 +20160,9 @@
             "width_mm": null,
             "area_mm2": 327.3,
             "precision": "sum_of_dies",
-            "note": "Apple 首代分離式 SoIC-mH 雙裸晶 Pro 晶片，與 M5 Max 共用同一顆 18 核 CPU Tile。"
+            "layout": "spaced",
+            "arrangement": "dual_tile_m5",
+            "note": "Apple 首代分離式 SoIC-mH 雙裸晶 Pro 晶片（CPU 17.98 × 9.28 mm + GPU 19.57 × 8.20 mm），與 M5 Max 共用同一顆 18 核 CPU Tile（整體含間隙包絡外框待實測）。"
           },
           "identifiers": {
             "chip_marking": [
@@ -20005,7 +20212,9 @@
             "width_mm": null,
             "area_mm2": 466.9,
             "precision": "sum_of_dies",
-            "note": "總矽面積約 467–488 mm²。"
+            "layout": "spaced",
+            "arrangement": "dual_tile_m5",
+            "note": "雙裸晶 SoIC-mH 封裝（17.98 × 9.28 mm CPU Tile + ~300 mm² GPU Tile），總矽面積約 467–488 mm²。"
           },
           "identifiers": {
             "chip_marking": [
@@ -20056,6 +20265,8 @@
             "width_mm": null,
             "area_mm2": 933.7,
             "precision": "sum_of_dies",
+            "layout": "spaced",
+            "arrangement": "quad_tile_m5_ultra",
             "note": "2026 年 9 月出貨，以 UltraFusion 連接兩組雙裸晶 M5 Max（共 4 顆主動裸晶），外部覆蓋一體式金屬均熱蓋。"
           },
           "identifiers": {
@@ -24408,7 +24619,7 @@
           "platform": "desktop",
           "release_year": 2023,
           "variant_id": "navi31-xl",
-          "variant_label": "Chiplet 緊湊封裝版 (1× GCD + 4× MCD)",
+          "variant_label": "Chiplet 緊湊封裝版 (1× GCD + 4 主動 + 2 結構假晶片 MCD)",
           "status": "primary",
           "count": 1,
           "active_note": "80 CU",
@@ -24510,10 +24721,10 @@
           "platform": "desktop",
           "release_year": 2023,
           "variant_id": "navi31-xl",
-          "variant_label": "Chiplet 緊湊封裝版 (1× GCD + 4× MCD)",
+          "variant_label": "Chiplet 緊湊封裝版 (1× GCD + 4 主動 + 2 結構假晶片 MCD)",
           "status": "primary",
-          "count": 4,
-          "active_note": "4 顆啟用 (256-bit)",
+          "count": 6,
+          "active_note": "4 顆主動啟用 (256-bit) + 2 顆結構假矽維持平整均壓",
           "is_mixed_die_product": false
         },
         {
@@ -30714,6 +30925,18 @@
             "is_mixed_die_product": false
           },
           {
+            "product_id": "amd-rx-7900-gre",
+            "product_name": "Radeon RX 7900 GRE",
+            "vendor": "AMD",
+            "category": "gpu",
+            "platform": "desktop",
+            "release_year": 2023,
+            "variant_id": "navi31-xl",
+            "variant_label": "Chiplet 緊湊封裝版 (1× GCD + 4 主動 + 2 結構假晶片 MCD)",
+            "status": "primary",
+            "is_mixed_die_product": false
+          },
+          {
             "product_id": "amd-radeon-pro-w7900",
             "product_name": "AMD Radeon PRO W7900 / W7800",
             "vendor": "AMD",
@@ -30722,35 +30945,6 @@
             "release_year": 2023,
             "variant_id": "navi31-pro",
             "variant_label": "工作站 Chiplet 版 (1× Navi 31 GCD + 6× MCD)",
-            "status": "primary",
-            "is_mixed_die_product": false
-          }
-        ]
-      },
-      "amd-navi31-gcdx1+amd-rdna3-mcdx4": {
-        "signature": "amd-navi31-gcdx1+amd-rdna3-mcdx4",
-        "dies": [
-          {
-            "die_id": "amd-navi31-gcd",
-            "codename": "Navi 31 GCD",
-            "count": 1
-          },
-          {
-            "die_id": "amd-rdna3-mcd",
-            "codename": "RDNA 3 MCD",
-            "count": 4
-          }
-        ],
-        "products": [
-          {
-            "product_id": "amd-rx-7900-gre",
-            "product_name": "Radeon RX 7900 GRE",
-            "vendor": "AMD",
-            "category": "gpu",
-            "platform": "desktop",
-            "release_year": 2023,
-            "variant_id": "navi31-xl",
-            "variant_label": "Chiplet 緊湊封裝版 (1× GCD + 4× MCD)",
             "status": "primary",
             "is_mixed_die_product": false
           }
@@ -37021,6 +37215,28 @@
         ]
       },
       {
+        "signature": "amd-navi31-gcdx1+amd-rdna3-mcdx6",
+        "dies": [
+          {
+            "die_id": "amd-navi31-gcd",
+            "codename": "Navi 31 GCD",
+            "count": 1
+          },
+          {
+            "die_id": "amd-rdna3-mcd",
+            "codename": "RDNA 3 MCD",
+            "count": 6
+          }
+        ],
+        "product_count": 4,
+        "product_ids": [
+          "amd-rx-7900-xtx",
+          "amd-rx-7900-xt",
+          "amd-rx-7900-gre",
+          "amd-radeon-pro-w7900"
+        ]
+      },
+      {
         "signature": "amd-navi33x1",
         "dies": [
           {
@@ -37263,27 +37479,6 @@
           "amd-rx-5700-xt",
           "amd-rx-5700",
           "amd-rx-5600-xt"
-        ]
-      },
-      {
-        "signature": "amd-navi31-gcdx1+amd-rdna3-mcdx6",
-        "dies": [
-          {
-            "die_id": "amd-navi31-gcd",
-            "codename": "Navi 31 GCD",
-            "count": 1
-          },
-          {
-            "die_id": "amd-rdna3-mcd",
-            "codename": "RDNA 3 MCD",
-            "count": 6
-          }
-        ],
-        "product_count": 3,
-        "product_ids": [
-          "amd-rx-7900-xtx",
-          "amd-rx-7900-xt",
-          "amd-radeon-pro-w7900"
         ]
       },
       {

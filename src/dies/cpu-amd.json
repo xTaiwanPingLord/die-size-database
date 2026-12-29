@@ -429,17 +429,17 @@
       "transistors_billion": 3.4,
       "dimensions": {
         "area_mm2": 122.0,
-        "measured_area_mm2": null,
-        "length_mm": null,
-        "width_mm": null,
-        "precision": "area_only",
-        "note": "官方標稱面積 122 mm²（含 2 CU RDNA 2 基礎內顯、DDR5 與 PCIe 5.0 控制器）。"
+        "measured_area_mm2": 125.28,
+        "length_mm": 12.75,
+        "width_mm": 9.83,
+        "precision": "measured",
+        "note": "Angstronomics / Fritzchens Fritz 實測含切割道 12.75 × 9.83 mm（125.28 mm²，官方標稱淨面積約 122 mm²），整合 2 CU RDNA 2 基礎內顯、DDR5 與 PCIe 5.0 控制器。"
       },
       "release_year": 2022,
       "notes": "跨世代高度共用：Ryzen 7000、Ryzen 9000 桌機版與 Dragon Range / Fire Range 筆電 HX 全面沿用同一顆 cIOD。",
       "sources": [
         "AMD Ryzen 7000 / 9000 Technical Briefs",
-        "TechPowerUp (AM5 cIOD)"
+        "Angstronomics / Fritzchens Fritz / Locuza (AM5 cIOD measurement)"
       ]
     },
     {

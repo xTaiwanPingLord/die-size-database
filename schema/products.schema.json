@@ -106,6 +106,15 @@
                       "type": ["string", "null"],
                       "enum": ["measured", "die_shot", "official", "estimated", "sum_of_dies", null]
                     },
+                    "layout": {
+                      "type": ["string", "null"],
+                      "enum": ["contiguous", "spaced", null],
+                      "description": "contiguous = tightly stitched/tiled into one continuous flat silicon contact block (Foveros, RDNA 3 GCD+MCD, UltraFusion); spaced = physically separated bare dies on the same substrate (Ryzen CCD+cIOD, CPU+PCH)."
+                    },
+                    "arrangement": {
+                      "type": ["string", "null"],
+                      "description": "Optional schematic layout hint for the 2D blueprint renderer (e.g. foveros_4tile, foveros_3tile, foveros_2tile, navi31_6mcd, navi31_4mcd, navi32_4mcd, ryzen_1ccd, ryzen_2ccd, strix_halo_2ccd, strix_halo_1ccd, epyc_ccds_siod, side_by_side_2, quad_2x2, cpu_pch_pair, xeon_tiles_io, mi300_3d, dual_tile_m5, quad_tile_m5_ultra)."
+                    },
                     "note": { "type": ["string", "null"] }
                   }
                 },

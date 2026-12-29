@@ -201,6 +201,21 @@ for (const file of listJsonFiles(path.join(SRC_DIR, 'products'))) {
         continue;
       }
 
+      if (cfg.assembly_dimensions) {
+        const ad = cfg.assembly_dimensions;
+        const hasL = ad.length_mm !== null && ad.length_mm !== undefined;
+        const hasW = ad.width_mm !== null && ad.width_mm !== undefined;
+        if (hasL !== hasW) {
+          errors.push(
+            `Product "${product.id}" (${cfg.variant_id}) assembly_dimensions must specify BOTH length_mm and width_mm, or neither.`
+          );
+        } else if (hasL && hasW && ad.length_mm < ad.width_mm) {
+          errors.push(
+            `Product "${product.id}" (${cfg.variant_id}) assembly_dimensions violates orientation convention (${ad.length_mm} < ${ad.width_mm}).`
+          );
+        }
+      }
+
       for (const dieRef of cfg.dies) {
         if (!diesMap.has(dieRef.die_id)) {
           errors.push(

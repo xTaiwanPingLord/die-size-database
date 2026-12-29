@@ -1,18 +1,18 @@
 {
   "meta": {
     "schema_version": "1.0.0",
-    "built_at": "2026-12-29T14:48:33.019Z",
+    "built_at": "2026-12-29T15:15:55.812Z",
     "stats": {
       "package_count": 29,
       "desktop_ihs_package_count": 14,
       "die_count": 150,
-      "dies_with_measured_lxw": 87,
-      "dies_area_only": 63,
+      "dies_with_measured_lxw": 91,
+      "dies_area_only": 59,
       "product_count": 336,
       "desktop_cpu_with_ihs_count": 120,
       "multi_die_product_count": 35,
       "shared_die_count": 108,
-      "die_signature_count": 158,
+      "die_signature_count": 157,
       "shared_signature_count": 85,
       "by_vendor": {
         "AMD": 131,
@@ -4283,7 +4283,7 @@
         "amd-rdna3-mcd"
       ],
       "die_signatures": [
-        "amd-navi31-gcdx1+amd-rdna3-mcdx4"
+        "amd-navi31-gcdx1+amd-rdna3-mcdx6"
       ]
     },
     {
@@ -8045,9 +8045,9 @@
       "architecture": "Zen 4 / Zen 5 Client I/O",
       "role": "cpu_iod",
       "area_mm2": 122,
-      "length_mm": null,
-      "width_mm": null,
-      "precision": "area_only",
+      "length_mm": 12.75,
+      "width_mm": 9.83,
+      "precision": "measured",
       "product_count": 14
     },
     {
@@ -8549,9 +8549,9 @@
       "architecture": "Arrow Lake",
       "role": "cpu_soc_tile",
       "area_mm2": 86.7,
-      "length_mm": null,
-      "width_mm": null,
-      "precision": "area_only",
+      "length_mm": 10.85,
+      "width_mm": 7.98,
+      "precision": "measured",
       "product_count": 5
     },
     {
@@ -8563,9 +8563,9 @@
       "architecture": "Arrow Lake",
       "role": "cpu_io_tile",
       "area_mm2": 24.5,
-      "length_mm": null,
-      "width_mm": null,
-      "precision": "area_only",
+      "length_mm": 9.04,
+      "width_mm": 2.73,
+      "precision": "measured",
       "product_count": 5
     },
     {
@@ -8618,10 +8618,10 @@
       "stepping": null,
       "architecture": "Xe3-LPG (Celestial)",
       "role": "cpu_gpu_tile",
-      "area_mm2": 54.7,
-      "length_mm": null,
-      "width_mm": null,
-      "precision": "area_only",
+      "area_mm2": 54.73,
+      "length_mm": 8.1,
+      "width_mm": 6.76,
+      "precision": "official",
       "product_count": 2
     },
     {

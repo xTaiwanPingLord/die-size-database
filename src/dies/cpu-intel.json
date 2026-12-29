@@ -645,15 +645,16 @@
       "transistors_billion": null,
       "dimensions": {
         "area_mm2": 86.7,
-        "measured_area_mm2": null,
-        "length_mm": null,
-        "width_mm": null,
-        "precision": "area_only",
-        "note": "面積約 86.7 mm²，整合 DDR5 記憶體控制器、NPU 與媒體顯示引擎。"
+        "measured_area_mm2": 86.58,
+        "length_mm": 10.85,
+        "width_mm": 7.98,
+        "precision": "measured",
+        "note": "Kurnal Insights 實測 10.85 × 7.98 mm（86.58 mm²），整合 DDR5 記憶體控制器、NPU 與媒體顯示引擎。"
       },
       "release_year": 2024,
       "notes": "Core Ultra 200S 桌機與 200HX 筆電系列共用 SoC Tile。",
       "sources": [
+        "Kurnal Insights (Arrow Lake-S Tile Measurements)",
         "TechPowerUp Arrow Lake-S Tile Breakdown"
       ]
     },
@@ -672,15 +673,16 @@
       "transistors_billion": null,
       "dimensions": {
         "area_mm2": 24.5,
-        "measured_area_mm2": null,
-        "length_mm": null,
-        "width_mm": null,
-        "precision": "area_only",
-        "note": "面積約 24.5 mm²，負責 PCIe 通道與 Thunderbolt 4 控制器。"
+        "measured_area_mm2": 24.68,
+        "length_mm": 9.04,
+        "width_mm": 2.73,
+        "precision": "measured",
+        "note": "Kurnal Insights 實測 9.04 × 2.73 mm（24.68 mm²），負責 PCIe 通道與 Thunderbolt 4 控制器。"
       },
       "release_year": 2024,
       "notes": "Core Ultra 200S / 200HX 共用 I/O Tile。",
       "sources": [
+        "Kurnal Insights (Arrow Lake-S Tile Measurements)",
         "TechPowerUp Arrow Lake-S Tile Breakdown"
       ]
     },
@@ -780,17 +782,18 @@
       },
       "transistors_billion": null,
       "dimensions": {
-        "area_mm2": 54.7,
-        "measured_area_mm2": null,
-        "length_mm": null,
-        "width_mm": null,
-        "precision": "area_only",
-        "note": "採 TSMC N3E 代工的 12 Xe3 高階內顯 Tile，面積約 54.7 mm²，尚待顯微實測精確邊長。"
+        "area_mm2": 54.73,
+        "measured_area_mm2": 54.74,
+        "length_mm": 8.1,
+        "width_mm": 6.76,
+        "precision": "official",
+        "note": "依 Intel 機械藍圖（Chiphell / XFastest，同份藍圖之 Compute Tile 與 Kurnal 顯微實測誤差 <0.4%）記載為 8.097 × 6.760 mm（54.73 mm²），採 TSMC N3E 代工。"
       },
       "release_year": 2026,
       "notes": "高階 Core Ultra X9 388H / X7 358H 與 MSI Claw 8 EX AI+ 掌機使用的 Arc B390 / G3 Extreme 內顯 Tile。",
       "sources": [
-        "TechPowerUp / Igor's LAB (Panther Lake 2026)"
+        "Intel Mechanical Blueprint (Chiphell / XFastest 2026)",
+        "TechPowerUp / Kurnal Insights (Panther Lake 2026)"
       ]
     },
     {

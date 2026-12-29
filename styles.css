@@ -1,4 +1,15 @@
 /* Clean, precise technical datasheet styling */
+@font-face {
+  font-family: "Maple Mono NF TC";
+  src:
+    local("Maple Mono NF TC"),
+    local("MapleMono-NF-TC"),
+    url("./fonts/MapleMono-NF-TC-VF-subset.woff2") format("woff2");
+  font-weight: 100 800;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --bg: #f6f7f9;
   --surface: #ffffff;
@@ -28,6 +39,10 @@
   --ihs-text: #3730a3;
   --ihs-border: #c7d2fe;
 
+  --assembly-bg: #f0fdf4;
+  --assembly-text: #166534;
+  --assembly-border: #86efac;
+
   --svg-grid: #e5e7eb;
   --svg-die-fill: #dbeafe;
   --svg-die-stroke: #1d4ed8;
@@ -35,8 +50,12 @@
   --svg-area-stroke: #64748b;
   --svg-ihs-fill: #f8fafc;
   --svg-ihs-stroke: #475569;
+  --svg-assembly-fill: rgba(16, 185, 129, 0.08);
+  --svg-assembly-stroke: #059669;
+  --svg-filler-fill: rgba(148, 163, 184, 0.16);
+  --svg-filler-stroke: #94a3b8;
 
-  --mono: ui-monospace, "Cascadia Mono", "SFMono-Regular", Menlo, Consolas, monospace;
+  --mono: "Maple Mono NF TC", "Maple Mono NF", ui-monospace, "Cascadia Mono", "SFMono-Regular", Menlo, Consolas, "Noto Sans TC", "Microsoft JhengHei", sans-serif;
   --sans: system-ui, -apple-system, "Segoe UI", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
   --radius: 6px;
 }
@@ -70,6 +89,10 @@
   --ihs-text: #a5b4fc;
   --ihs-border: #353f7a;
 
+  --assembly-bg: #0c2920;
+  --assembly-text: #6ee7b7;
+  --assembly-border: #175440;
+
   --svg-grid: #242c37;
   --svg-die-fill: #1b3152;
   --svg-die-stroke: #60a5fa;
@@ -77,6 +100,10 @@
   --svg-area-stroke: #8b9bb0;
   --svg-ihs-fill: #1c222b;
   --svg-ihs-stroke: #8b9bb0;
+  --svg-assembly-fill: rgba(52, 211, 153, 0.1);
+  --svg-assembly-stroke: #34d399;
+  --svg-filler-fill: rgba(148, 163, 184, 0.12);
+  --svg-filler-stroke: #475569;
 }
 
 *,
@@ -360,6 +387,12 @@ html, body {
   background: var(--ihs-bg);
   color: var(--ihs-text);
   border-color: var(--ihs-border);
+}
+
+.badge-assembly {
+  background: var(--assembly-bg);
+  color: var(--assembly-text);
+  border-color: var(--assembly-border);
 }
 
 .badge-vendor {
@@ -735,6 +768,12 @@ html, body {
   color: var(--ihs-text);
 }
 
+.callout-assembly {
+  background: var(--assembly-bg);
+  border-color: var(--assembly-border);
+  color: var(--assembly-text);
+}
+
 /* Blueprint SVG container */
 .diagram-box {
   background: var(--surface-alt);
@@ -744,6 +783,32 @@ html, body {
   display: flex;
   flex-direction: column;
   gap: 8px;
+}
+
+.diagram-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--border);
+  font-size: 12px;
+}
+
+.diagram-header-title {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.diagram-header-dim {
+  font-family: var(--mono);
+  font-weight: 600;
+  color: var(--assembly-text);
 }
 
 .diagram-caption {

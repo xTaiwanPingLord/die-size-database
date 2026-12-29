@@ -2205,7 +2205,11 @@
       "series": "NVIDIA Blackwell / Blackwell Ultra Data Center",
       "release_year": 2024,
       "package_id": "gpu-datacenter-cowos",
-      "package_override": null,
+      "package_override": {
+        "substrate_length_mm": 76.0,
+        "substrate_width_mm": 70.0,
+        "notes": "TSMC CoWoS-L 無頂蓋直觸液冷封裝（料號 GB100-886N-A1），6-2-6 層 ABF 有機基板尺寸為 76.0 × 70.0 mm（雙運算晶粒實體標記為 GB102-A01）。"
+      },
       "die_configs": [
         {
           "variant_id": "gb100-dual-die",
@@ -2217,7 +2221,9 @@
             "width_mm": null,
             "area_mm2": 1600.0,
             "precision": "sum_of_dies",
-            "note": "B200/GB200 配 192GB 8-Hi HBM3e (1000–1200W)；2025 下半年 B300/GB300 升級為 288GB 12-Hi HBM3e（最高 1400W 液冷）。"
+            "layout": "contiguous",
+            "arrangement": "side_by_side_2",
+            "note": "兩顆近光罩極限 GB102-A01 透過 NV-HBI 緊密並排封裝於 76.0 × 70.0 mm CoWoS-L 基板（雙晶粒組裝外框長寬尚未由一級文獻公開）；B200/GB200 配 192GB 8-Hi HBM3e，B300/GB300 升級為 288GB 12-Hi HBM3e。"
           },
           "identifiers": { "chip_marking": ["GB100", "GB102", "GB300"], "stepping": [], "s_spec": [] },
           "notes": null
@@ -2246,7 +2252,9 @@
             "width_mm": null,
             "area_mm2": null,
             "precision": null,
-            "note": "2026 年下半年量產出貨，單卡採直接液冷無纜線運算托盤設計。"
+            "layout": "contiguous",
+            "arrangement": "side_by_side_2",
+            "note": "2026 年下半年量產出貨，雙光罩級 3nm 運算晶粒緊密封裝於 CoWoS-L 中介層，採直接液冷無纜線運算托盤設計。"
           },
           "identifiers": { "chip_marking": ["R100", "GR100"], "stepping": [], "s_spec": [] },
           "notes": null

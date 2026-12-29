@@ -610,7 +610,7 @@
       "has_ihs": false,
       "substrate_mm": null,
       "ihs": null,
-      "notes": "Apple M1 / M2 / M3 / M5 Ultra 專用高階桌機封裝：透過 UltraFusion 矽橋接雙倍核心，外部覆蓋一體式鍍鎳銅質大型金屬均熱蓋（同時涵蓋多顆裸晶與四周統一記憶體顆粒；官方未公布精確金屬蓋長寬 mm）。",
+      "notes": "Apple M1 / M2 / M3 / M5 Ultra 專用高階桌機封裝：透過 UltraFusion 矽橋接雙倍核心，外部覆蓋一體式鍍鎳銅質大型金屬均熱蓋（同時涵蓋多顆裸晶與四周統一記憶體顆粒；TechInsights 實測 M1 Ultra 均熱蓋／封裝為 72.0 × 65.0 mm，M2 Ultra 封裝為 68.5 × 68.5 mm）。",
       "sources": [
         "TechInsights / Apple Mac Studio Teardowns"
       ]

@@ -181,6 +181,670 @@ function buildSearchCaches() {
 
 /* ==================== Precision Blueprint SVG Renderers ==================== */
 
+function shortSvgLabel(txt, max = 18) {
+  if (!txt) return '';
+  return txt.length > max ? `${txt.slice(0, max - 1)}…` : txt;
+}
+
+function getDieApproxSize(die) {
+  const d = die?.dimensions;
+  if (d?.length_mm && d?.width_mm) {
+    return {
+      w: d.length_mm,
+      h: d.width_mm,
+      measured: true,
+      area: d.area_mm2 ?? d.measured_area_mm2 ?? d.length_mm * d.width_mm
+    };
+  }
+  const area = d?.area_mm2 ?? d?.measured_area_mm2 ?? 100;
+  const side = Math.sqrt(area);
+  return { w: side, h: side, measured: false, area };
+}
+
+function shortTileRoleName(die) {
+  if (!die) return 'Die';
+  const roleMap = {
+    cpu_compute_tile: 'Compute',
+    cpu_soc_tile: 'SoC',
+    cpu_gpu_tile: 'GPU',
+    cpu_io_tile: 'I/O',
+    pch_die: 'PCH',
+    cpu_ccd: 'CCD',
+    cpu_iod: 'IOD',
+    gpu_gcd: 'GCD',
+    gpu_mcd: 'MCD',
+    gpu_xcd: 'XCD',
+    gpu_iod: 'IOD'
+  };
+  if (roleMap[die.role]) return roleMap[die.role];
+  const cleaned = die.codename
+    .replace(/\s*\([^)]*\)/g, '')
+    .replace(/^(AMD|Intel|NVIDIA|Apple)\s+/i, '')
+    .trim();
+  return shortSvgLabel(cleaned, 14);
+}
+
+function renderIhsShapeSvg(elements, s, x, y, rw, rh, cx, cy, baselineY, effectiveScale) {
+  const shapeType = s.ihsData.shape;
+  if (shapeType === 'notched_square') {
+    const n = rw * 0.14;
+    const c = rw * 0.27;
+    const pts = [
+      [x + c, y], [x + rw - c, y],
+      [x + rw - c, y + n], [x + rw - n, y + n], [x + rw - n, y + c], [x + rw, y + c],
+      [x + rw, y + rh - c], [x + rw - n, y + rh - c], [x + rw - n, y + rh - n], [x + rw - c, y + rh - n],
+      [x + rw - c, y + rh], [x + c, y + rh],
+      [x + c, y + rh - n], [x + n, y + rh - n], [x + n, y + rh - c], [x, y + rh - c],
+      [x, y + c], [x + n, y + c], [x + n, y + n], [x + c, y + n]
+    ]
+      .map((pt) => `${pt[0].toFixed(1)},${pt[1].toFixed(1)}`)
+      .join(' ');
+    elements.push(
+      `<polygon points="${pts}" fill="var(--svg-ihs-fill)" stroke="var(--svg-ihs-stroke)" stroke-width="1.5" />`
+    );
+    if (s.ihsData.contact_length_mm && s.ihsData.contact_width_mm) {
+      const cw = s.ihsData.contact_length_mm * effectiveScale;
+      const ch = s.ihsData.contact_width_mm * effectiveScale;
+      elements.push(
+        `<rect x="${(cx - cw / 2).toFixed(1)}" y="${(cy - ch / 2).toFixed(1)}" width="${cw.toFixed(1)}" height="${ch.toFixed(1)}" fill="none" stroke="var(--accent)" stroke-width="1" stroke-dasharray="3 2" />`
+      );
+    }
+  } else {
+    elements.push(
+      `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${rw.toFixed(1)}" height="${rh.toFixed(1)}" rx="3" fill="var(--svg-ihs-fill)" stroke="var(--svg-ihs-stroke)" stroke-width="1.5" />`
+    );
+  }
+
+  elements.push(
+    `<text x="${cx.toFixed(1)}" y="${(y - 7).toFixed(1)}" text-anchor="middle" font-size="10.5" font-weight="600" fill="var(--text-secondary)">${esc(shortSvgLabel(s.label, 20))}</text>`
+  );
+  elements.push(
+    `<text x="${cx.toFixed(1)}" y="${(cy + 3).toFixed(1)}" text-anchor="middle" font-family="var(--mono)" font-size="10" fill="var(--text-secondary)">${fmtNum(s.w)}×${fmtNum(s.h)}</text>`
+  );
+  elements.push(
+    `<text x="${cx.toFixed(1)}" y="${(baselineY + 15).toFixed(1)}" text-anchor="middle" font-size="10" fill="var(--text-muted)">${esc(s.sublabel || '')}</text>`
+  );
+}
+
+/**
+ * Builds a 2D physical layout model (in mm) for a multi-die / multi-tile configuration.
+ * Returns { envW, envH, isMeasuredEnv, isContiguous, tiles: [{x,y,w,h,label,measured,isFiller}], topTitle, bottomDim }.
+ */
+function buildMultiDieLayoutModel(cfg) {
+  const ad = cfg.assembly_dimensions ?? null;
+  const arrangement = ad?.arrangement ?? null;
+  const isContiguous = ad?.layout === 'contiguous';
+  const hasMeasuredEnv = Boolean(ad?.length_mm && ad?.width_mm);
+  const totalDiesCount = cfg.dies.reduce((acc, r) => acc + r.count, 0);
+
+  const byRole = (role) => {
+    const ref = cfg.dies.find((r) => DB.dies[r.die_id]?.role === role);
+    return ref ? { ref, die: DB.dies[ref.die_id], sz: getDieApproxSize(DB.dies[ref.die_id]) } : null;
+  };
+
+  let tiles = [];
+  let rawW = 0;
+  let rawH = 0;
+
+  if (arrangement === 'foveros_mtl_4strip') {
+    // Meteor Lake-H Foveros physical floorplan: 4 vertical strips side-by-side
+    // Left -> Right: GPU | Compute (+ filler) | SoC | I/O (+ filler)
+    const comp = byRole('cpu_compute_tile');
+    const soc = byRole('cpu_soc_tile');
+    const gpu = byRole('cpu_gpu_tile');
+    const io = byRole('cpu_io_tile');
+    const gap = 0.35;
+    // Each strip stands vertically (shorter side = X width, longer side = Y height)
+    const gW = gpu ? gpu.sz.h : 4.2;
+    const gH = gpu ? gpu.sz.w : 9.97;
+    const cW = comp ? comp.sz.h : 7.93;
+    const cH = comp ? comp.sz.w : 8.59;
+    const sW = soc ? soc.sz.h : 9.07;
+    const sH = soc ? soc.sz.w : 10.67;
+    const iW = io ? io.sz.h : 2.98;
+    const iH = io ? io.sz.w : 9.2;
+
+    rawH = Math.max(gH, cH, sH, iH);
+    let xCur = 0;
+    const strips = [
+      { obj: gpu, w: gW, h: gH, label: 'GPU' },
+      { obj: comp, w: cW, h: cH, label: 'Compute' },
+      { obj: soc, w: sW, h: sH, label: 'SoC' },
+      { obj: io, w: iW, h: iH, label: 'I/O' }
+    ];
+    for (const st of strips) {
+      if (!st.obj) continue;
+      tiles.push({ x: xCur, y: 0, w: st.w, h: st.h, label: st.label, measured: st.obj.sz.measured });
+      if (rawH - st.h > 0.6) {
+        tiles.push({ x: xCur, y: st.h + gap * 0.6, w: st.w, h: rawH - st.h - gap * 0.6, label: '', isFiller: true });
+      }
+      xCur += st.w + gap;
+    }
+    rawW = Math.max(0, xCur - gap);
+  } else if (arrangement === 'foveros_4tile') {
+    const comp = byRole('cpu_compute_tile');
+    const soc = byRole('cpu_soc_tile');
+    const gpu = byRole('cpu_gpu_tile');
+    const io = byRole('cpu_io_tile');
+    const gap = 0.4;
+    // Arrow Lake-S / -HX Foveros 4-tile floorplan:
+    // Top row: Compute (15.01×7.82) + SoC (10.85×7.98); Bottom row: I/O + GPU + Fillers
+    const cW = comp ? comp.sz.w : 15.01;
+    const cH = comp ? comp.sz.h : 7.82;
+    const sW = soc ? soc.sz.w : 10.85;
+    const sH = soc ? soc.sz.h : 7.98;
+    const gW = gpu ? gpu.sz.w : 10.15;
+    const gH = gpu ? gpu.sz.h : 2.28;
+    const iW = io ? io.sz.w : 9.04;
+    const iH = io ? io.sz.h : 2.73;
+
+    const topW = cW + gap + sW;
+    const topH = Math.max(cH, sH);
+    const botH = Math.max(gH, iH);
+    rawW = Math.max(topW, iW + gap + gW);
+    rawH = topH + gap + botH;
+
+    if (comp) tiles.push({ x: 0, y: 0, w: cW, h: cH, label: 'Compute', measured: comp.sz.measured });
+    if (soc) tiles.push({ x: cW + gap, y: 0, w: sW, h: sH, label: 'SoC', measured: soc.sz.measured });
+    if (io) tiles.push({ x: 0, y: topH + gap, w: iW, h: iH, label: 'I/O', measured: io.sz.measured });
+    if (gpu) tiles.push({ x: rawW - gW, y: topH + gap, w: gW, h: gH, label: 'GPU', measured: gpu.sz.measured });
+    const midFillerW = rawW - iW - gW - gap * 2;
+    if (midFillerW > 0.8) {
+      tiles.push({ x: iW + gap, y: topH + gap, w: midFillerW, h: botH, label: 'Filler', isFiller: true });
+    }
+  } else if (arrangement === 'foveros_3tile') {
+    const comp = byRole('cpu_compute_tile');
+    const gpu = byRole('cpu_gpu_tile');
+    const io = byRole('cpu_io_tile');
+    const gap = 0.4;
+    // Panther Lake Foveros-S floorplan (21.78 × 12.59 mm for 12Xe3):
+    // Top: Compute (14.32×8.04) + GPU (6.76×8.10); Bottom: PCT/IO (12.44×4.00) + Fillers
+    const cW = comp ? comp.sz.w : 14.32;
+    const cH = comp ? comp.sz.h : 8.04;
+    const gW = gpu ? gpu.sz.h : 6.76;
+    const gH = gpu ? gpu.sz.w : 8.10;
+    const iW = io ? io.sz.w : 12.44;
+    const iH = io ? io.sz.h : 4.0;
+    const topW = cW + gap + gW;
+    const topH = Math.max(cH, gH);
+    rawW = Math.max(topW, iW);
+    rawH = topH + gap + iH;
+    if (comp) tiles.push({ x: 0, y: 0, w: cW, h: cH, label: 'Compute', measured: comp.sz.measured });
+    if (gpu) tiles.push({ x: cW + gap, y: 0, w: gW, h: gH, label: 'GPU', measured: gpu.sz.measured });
+    if (io) tiles.push({ x: 0, y: topH + gap, w: iW, h: iH, label: 'I/O', measured: io.sz.measured });
+    if (rawW - iW > 0.8) {
+      tiles.push({ x: iW + gap, y: topH + gap, w: rawW - iW - gap, h: iH, label: 'Filler', isFiller: true });
+    }
+  } else if (arrangement === 'foveros_2tile') {
+    const comp = byRole('cpu_compute_tile');
+    const pct = byRole('cpu_soc_tile') || byRole('cpu_io_tile');
+    const gap = 0.4;
+    // Lunar Lake (16.77 × 13.10 mm): Compute (16.27×8.58) top + PCT (11.51×3.97) bottom-left + Filler bottom-right
+    const cW = comp ? comp.sz.w : 16.27;
+    const cH = comp ? comp.sz.h : 8.58;
+    const pW = pct ? pct.sz.w : 11.51;
+    const pH = pct ? pct.sz.h : 3.97;
+    rawW = Math.max(cW, pW);
+    rawH = cH + gap + pH;
+    if (comp) tiles.push({ x: 0, y: 0, w: cW, h: cH, label: 'Compute', measured: comp.sz.measured });
+    if (pct) tiles.push({ x: 0, y: cH + gap, w: pW, h: pH, label: 'PCT', measured: pct.sz.measured });
+    if (rawW - pW > 0.8) {
+      tiles.push({ x: pW + gap, y: cH + gap, w: rawW - pW - gap, h: pH, label: 'Filler', isFiller: true });
+    }
+  } else if (arrangement === 'navi31_6mcd' || arrangement === 'navi31_4mcd' || arrangement === 'navi32_4mcd') {
+    const gcd = byRole('gpu_gcd');
+    const mcd = byRole('gpu_mcd');
+    const mcdCount = mcd?.ref.count ?? (arrangement === 'navi31_6mcd' ? 6 : 4);
+    const perSide = Math.ceil(mcdCount / 2);
+    const gap = 0.45;
+    // On RDNA 3, GCD long side is vertical (parallel to the column of MCDs)
+    const gcdH = gcd ? gcd.sz.w : 23;
+    const gcdW = gcd ? gcd.sz.h : 13;
+    const mcdH = mcd ? mcd.sz.w : 7.3;
+    const mcdW = mcd ? mcd.sz.h : 5.0;
+    const colH = perSide * mcdH + (perSide - 1) * gap;
+    rawH = Math.max(gcdH, colH);
+    rawW = mcdW + gap + gcdW + gap + mcdW;
+    const mcdStartY = (rawH - colH) / 2;
+    const gcdStartY = (rawH - gcdH) / 2;
+    for (let i = 0; i < perSide; i++) {
+      const yy = mcdStartY + i * (mcdH + gap);
+      tiles.push({ x: 0, y: yy, w: mcdW, h: mcdH, label: 'MCD', measured: mcd?.sz.measured ?? true });
+      tiles.push({ x: mcdW + gap + gcdW + gap, y: yy, w: mcdW, h: mcdH, label: 'MCD', measured: mcd?.sz.measured ?? true });
+    }
+    tiles.push({ x: mcdW + gap, y: gcdStartY, w: gcdW, h: gcdH, label: 'GCD', measured: gcd?.sz.measured ?? true });
+  } else if (arrangement === 'ryzen_2ccd' || arrangement === 'ryzen_1ccd' || arrangement === 'strix_halo_2ccd' || arrangement === 'strix_halo_1ccd') {
+    const ccd = byRole('cpu_ccd');
+    const iod = byRole('cpu_iod') || byRole('cpu_soc_tile') || byRole('gpu_iod');
+    const ccdCount = ccd?.ref.count ?? 1;
+
+    if (arrangement.startsWith('strix_halo')) {
+      // Strix Halo physical floorplan (24.03 × 19.78 mm):
+      // Two CCDs stacked vertically on left (7.33×9.06 each), large IOD/iGPU vertically on right (16.02×19.18)
+      const gap = 0.65;
+      const cW = ccd ? ccd.sz.h : 7.33;
+      const cH = ccd ? ccd.sz.w : 9.06;
+      const iW = iod ? iod.sz.h : 16.02;
+      const iH = iod ? iod.sz.w : 19.18;
+      const leftH = ccdCount * cH + (ccdCount - 1) * gap;
+      rawH = Math.max(leftH, iH);
+      rawW = cW + gap + iW;
+      const startY = ccdCount > 1 ? (rawH - leftH) / 2 : 0;
+      for (let i = 0; i < ccdCount; i++) {
+        tiles.push({ x: 0, y: startY + i * (cH + gap), w: cW, h: cH, label: ccdCount > 1 ? `CCD #${i + 1}` : 'CCD', measured: ccd?.sz.measured ?? true });
+      }
+      tiles.push({ x: cW + gap, y: (rawH - iH) / 2, w: iW, h: iH, label: 'IOD/iGPU', measured: iod?.sz.measured ?? true });
+    } else {
+      // Authentic AM4 / AM5 / FL1 (Dragon Range / Fire Range) physical floorplan:
+      // Large cIOD horizontally on top; 1 or 2 CCDs placed side-by-side below with physical gap
+      const gapX = 1.8;
+      const gapY = 2.4;
+      const cW = ccd ? ccd.sz.w : 10.36;
+      const cH = ccd ? ccd.sz.h : 6.71;
+      const iW = iod ? iod.sz.w : 12.75;
+      const iH = iod ? iod.sz.h : 9.83;
+      const botW = ccdCount * cW + (ccdCount - 1) * gapX;
+      rawW = Math.max(iW, botW);
+      rawH = iH + gapY + cH;
+      tiles.push({ x: (rawW - iW) / 2, y: 0, w: iW, h: iH, label: 'cIOD', measured: iod?.sz.measured ?? true });
+      if (ccdCount === 1) {
+        // Single CCD sits offset to one side on AM4/AM5 substrates
+        tiles.push({ x: 0, y: iH + gapY, w: cW, h: cH, label: 'CCD', measured: ccd?.sz.measured ?? true });
+      } else {
+        const startX = (rawW - botW) / 2;
+        for (let i = 0; i < ccdCount; i++) {
+          tiles.push({ x: startX + i * (cW + gapX), y: iH + gapY, w: cW, h: cH, label: `CCD #${i + 1}`, measured: ccd?.sz.measured ?? true });
+        }
+      }
+    }
+  } else if (arrangement === 'epyc_ccds_siod') {
+    const ccd = byRole('cpu_ccd');
+    const siod = byRole('cpu_iod');
+    const ccdCount = ccd?.ref.count ?? 8;
+    const gap = 1.6;
+    const cW = ccd ? ccd.sz.w : 10.4;
+    const cH = ccd ? ccd.sz.h : 6.7;
+    // sIOD sits vertically in center
+    const iH = siod ? siod.sz.w : 24.8;
+    const iW = siod ? siod.sz.h : 16.0;
+    const perSide = Math.ceil(ccdCount / 2);
+    const colsPerSide = perSide > 4 ? 2 : 1;
+    const rowsPerCol = Math.ceil(perSide / colsPerSide);
+    const bankW = colsPerSide * cW + (colsPerSide - 1) * gap;
+    const bankH = rowsPerCol * cH + (rowsPerCol - 1) * gap;
+    rawH = Math.max(bankH, iH);
+    rawW = bankW + gap * 1.5 + iW + gap * 1.5 + bankW;
+    const startY = (rawH - bankH) / 2;
+    let placed = 0;
+    for (let side = 0; side < 2; side++) {
+      const baseX = side === 0 ? 0 : bankW + gap * 1.5 + iW + gap * 1.5;
+      for (let col = 0; col < colsPerSide; col++) {
+        for (let row = 0; row < rowsPerCol; row++) {
+          if (placed >= ccdCount) break;
+          tiles.push({
+            x: baseX + col * (cW + gap),
+            y: startY + row * (cH + gap),
+            w: cW,
+            h: cH,
+            label: 'CCD',
+            measured: ccd?.sz.measured ?? true
+          });
+          placed++;
+        }
+      }
+    }
+    tiles.push({
+      x: bankW + gap * 1.5,
+      y: (rawH - iH) / 2,
+      w: iW,
+      h: iH,
+      label: 'sIOD',
+      measured: siod?.sz.measured ?? false
+    });
+  } else if (arrangement === 'side_by_side_2') {
+    const ref = cfg.dies[0];
+    const die = DB.dies[ref.die_id];
+    const sz = getDieApproxSize(die);
+    const gap = isContiguous ? 0.4 : 2.5;
+    // Place side-by-side along long axis (like UltraFusion / B200 / MI250X / EMR 2-tile)
+    const tileW = sz.h;
+    const tileH = sz.w;
+    rawW = tileW * 2 + gap;
+    rawH = tileH;
+    const nm = shortTileRoleName(die);
+    tiles.push({ x: 0, y: 0, w: tileW, h: tileH, label: `${nm} #1`, measured: sz.measured });
+    tiles.push({ x: tileW + gap, y: 0, w: tileW, h: tileH, label: `${nm} #2`, measured: sz.measured });
+  } else if (arrangement === 'quad_2x2') {
+    const ref = cfg.dies[0];
+    const die = DB.dies[ref.die_id];
+    const sz = getDieApproxSize(die);
+    const gap = isContiguous ? 0.5 : 2.0;
+    const nm = shortTileRoleName(die);
+    rawW = sz.w * 2 + gap;
+    rawH = sz.h * 2 + gap;
+    let idx = 1;
+    for (let r = 0; r < 2; r++) {
+      for (let c = 0; c < 2; c++) {
+        tiles.push({ x: c * (sz.w + gap), y: r * (sz.h + gap), w: sz.w, h: sz.h, label: `${nm} #${idx++}`, measured: sz.measured });
+      }
+    }
+  } else if (arrangement === 'cpu_pch_pair') {
+    const cpuRef = cfg.dies.find((r) => DB.dies[r.die_id]?.role !== 'pch_die') ?? cfg.dies[0];
+    const pchRef = cfg.dies.find((r) => DB.dies[r.die_id]?.role === 'pch_die') ?? cfg.dies[1];
+    const cDie = DB.dies[cpuRef.die_id];
+    const pDie = DB.dies[pchRef.die_id];
+    const cSz = getDieApproxSize(cDie);
+    const pSz = getDieApproxSize(pDie);
+    const gap = 4.5; // Clearly separated on 50x25 BGA substrate
+    rawW = cSz.w + gap + pSz.w;
+    rawH = Math.max(cSz.h, pSz.h);
+    tiles.push({ x: 0, y: (rawH - cSz.h) / 2, w: cSz.w, h: cSz.h, label: 'CPU', measured: cSz.measured });
+    tiles.push({ x: cSz.w + gap, y: (rawH - pSz.h) / 2, w: pSz.w, h: pSz.h, label: 'PCH', measured: pSz.measured });
+  } else if (arrangement === 'xeon_tiles_io') {
+    const comp = byRole('cpu_compute_tile');
+    const io = byRole('cpu_io_tile');
+    const cCount = comp?.ref.count ?? 2;
+    const gap = 1.0;
+    const cW = comp ? comp.sz.w : 24;
+    const cH = comp ? comp.sz.h : 24;
+    const iW = io ? Math.max(io.sz.w, cW) : cW;
+    const iH = io ? Math.min(io.sz.h, 11) : 10;
+    rawW = Math.max(cW, iW);
+    rawH = iH + gap + cCount * cH + (cCount - 1) * gap + gap + iH;
+    tiles.push({ x: (rawW - iW) / 2, y: 0, w: iW, h: iH, label: 'I/O #1', measured: io?.sz.measured ?? false });
+    let curY = iH + gap;
+    for (let i = 0; i < cCount; i++) {
+      tiles.push({ x: (rawW - cW) / 2, y: curY, w: cW, h: cH, label: `Compute #${i + 1}`, measured: comp?.sz.measured ?? false });
+      curY += cH + gap;
+    }
+    tiles.push({ x: (rawW - iW) / 2, y: curY, w: iW, h: iH, label: 'I/O #2', measured: io?.sz.measured ?? false });
+  } else if (arrangement === 'dual_tile_m5' || arrangement === 'quad_tile_m5_ultra') {
+    const cpu = byRole('cpu_compute_tile') || { die: DB.dies[cfg.dies[0].die_id], sz: getDieApproxSize(DB.dies[cfg.dies[0].die_id]) };
+    const gpu = byRole('cpu_gpu_tile') || { die: DB.dies[cfg.dies[1]?.die_id], sz: getDieApproxSize(DB.dies[cfg.dies[1]?.die_id]) };
+    const gap = 0.45;
+    const pairCount = arrangement === 'quad_tile_m5_ultra' ? 2 : 1;
+    const pairW = Math.max(cpu.sz.w, gpu.sz.w);
+    const pairH = cpu.sz.h + gap + gpu.sz.h;
+    rawW = pairCount * pairW + (pairCount - 1) * 0.6;
+    rawH = pairH;
+    for (let p = 0; p < pairCount; p++) {
+      const bx = p * (pairW + 0.6);
+      tiles.push({ x: bx, y: 0, w: cpu.sz.w, h: cpu.sz.h, label: pairCount > 1 ? `CPU #${p + 1}` : 'CPU Tile', measured: cpu.sz.measured });
+      tiles.push({ x: bx, y: cpu.sz.h + gap, w: gpu.sz.w, h: gpu.sz.h, label: pairCount > 1 ? `GPU #${p + 1}` : 'GPU Tile', measured: gpu.sz.measured });
+    }
+  } else if (arrangement === 'mi300_3d') {
+    const iod = byRole('gpu_iod');
+    const xcd = byRole('gpu_xcd');
+    const ccd = byRole('cpu_ccd');
+    const iCount = iod?.ref.count ?? 4;
+    const gap = 1.2;
+    const iW = iod ? iod.sz.w : 29;
+    const iH = iod ? iod.sz.h : 13;
+    const cols = 2;
+    const rows = Math.ceil(iCount / cols);
+    rawW = cols * iW + (cols - 1) * gap;
+    rawH = rows * iH + (rows - 1) * gap;
+    for (let r = 0; r < rows; r++) {
+      for (let c = 0; c < cols; c++) {
+        if (r * cols + c >= iCount) break;
+        const bx = c * (iW + gap);
+        const by = r * (iH + gap);
+        tiles.push({ x: bx, y: by, w: iW, h: iH, label: 'IOD', measured: iod?.sz.measured ?? true, isFiller: true });
+        // Stacked XCD / CCD top label
+        const topLabel = ccd && r === 0 ? 'XCD/CCD' : '2× XCD';
+        tiles.push({ x: bx + 2, y: by + 2, w: iW - 4, h: iH - 4, label: topLabel, measured: xcd?.sz.measured ?? false });
+      }
+    }
+  } else {
+    // Generic multi-die schematic fallback: draw every real die instance (up to 16) in a clean grid
+    const instances = [];
+    for (const ref of cfg.dies) {
+      const die = DB.dies[ref.die_id];
+      const sz = getDieApproxSize(die);
+      const shortName = shortTileRoleName(die);
+      for (let i = 0; i < ref.count; i++) {
+        instances.push({
+          w: sz.w,
+          h: sz.h,
+          measured: sz.measured,
+          label: ref.count > 1 ? `${shortName} #${i + 1}` : shortName
+        });
+      }
+    }
+    const gap = isContiguous ? 0.5 : 2.2;
+    const maxCols = instances.length <= 3 ? instances.length : Math.ceil(Math.sqrt(instances.length));
+    let curX = 0;
+    let curY = 0;
+    let rowH = 0;
+    for (let i = 0; i < instances.length; i++) {
+      if (i > 0 && i % maxCols === 0) {
+        curX = 0;
+        curY += rowH + gap;
+        rowH = 0;
+      }
+      const inst = instances[i];
+      tiles.push({ x: curX, y: curY, w: inst.w, h: inst.h, label: inst.label, measured: inst.measured });
+      curX += inst.w + gap;
+      rawW = Math.max(rawW, curX - gap);
+      rowH = Math.max(rowH, inst.h);
+    }
+    rawH = curY + rowH;
+  }
+
+  // Fit internal tile schematic smoothly inside verified outer assembly dimensions (if present)
+  let envW = rawW;
+  let envH = rawH;
+  if (hasMeasuredEnv) {
+    // Preserve orientation consistency: if internal layout is wider than tall, put length_mm on X; else adapt
+    const targetW = rawW >= rawH ? ad.length_mm : ad.width_mm;
+    const targetH = rawW >= rawH ? ad.width_mm : ad.length_mm;
+    const pad = isContiguous ? 0.35 : 0.8;
+    const innerTargetW = Math.max(1, targetW - pad * 2);
+    const innerTargetH = Math.max(1, targetH - pad * 2);
+    const sx = innerTargetW / Math.max(rawW, 1);
+    const sy = innerTargetH / Math.max(rawH, 1);
+    tiles = tiles.map((t) => ({
+      ...t,
+      x: pad + t.x * sx,
+      y: pad + t.y * sy,
+      w: t.w * sx,
+      h: t.h * sy
+    }));
+    envW = targetW;
+    envH = targetH;
+  } else {
+    const pad = isContiguous ? 0.5 : 1.5;
+    tiles = tiles.map((t) => ({ ...t, x: t.x + pad, y: t.y + pad }));
+    envW = rawW + pad * 2;
+    envH = rawH + pad * 2;
+  }
+
+  const totalArea = ad?.area_mm2 ?? getConfigPrimaryArea(cfg);
+  const topTitle = isContiguous
+    ? (hasMeasuredEnv ? '整體拼接裸晶' : '緊密拼接組合（示意）')
+    : (hasMeasuredEnv ? '多 Die 包絡外框' : '多 Die 分散排列示意');
+  const bottomDim = hasMeasuredEnv
+    ? `${fmtNum(ad.length_mm)} × ${fmtNum(ad.width_mm)} mm`
+    : (totalArea ? `總矽面積約 ${fmtNum(totalArea, 1)} mm²（外框未實測）` : `共 ${totalDiesCount} 顆晶粒`);
+
+  return {
+    envW,
+    envH,
+    isMeasuredEnv: hasMeasuredEnv,
+    isContiguous,
+    tiles,
+    topTitle,
+    bottomDim,
+    totalDiesCount,
+    totalArea
+  };
+}
+
+function renderMultiDieBlueprintSvg(cfg, { ihs = null } = {}) {
+  const layout = buildMultiDieLayoutModel(cfg);
+  const ad = cfg.assembly_dimensions ?? null;
+
+  const dieSummaryParts = cfg.dies.map((ref) => {
+    const die = DB.dies[ref.die_id];
+    const name = shortTileRoleName(die);
+    return `${ref.count}× ${name}`;
+  });
+  const totalCount = layout.totalDiesCount;
+  const headerBadge = layout.isContiguous
+    ? '<span class="badge badge-assembly">緊密拼接單一平面</span>'
+    : '<span class="badge badge-mixed">多 Die 獨立分散組合</span>';
+  const headerDimText = layout.isMeasuredEnv
+    ? `${layout.isContiguous ? '整體拼接' : '包絡範圍'} ${fmtNum(ad.length_mm)} × ${fmtNum(ad.width_mm)} mm`
+    : (layout.totalArea ? `合計矽面積 ${fmtNum(layout.totalArea, 1)} mm²` : '');
+
+  const blocks = [];
+  if (ihs) {
+    blocks.push({
+      kind: 'ihs',
+      label: ihs.title,
+      sublabel: ihs.subtitle,
+      w: ihs.outer_length_mm,
+      h: ihs.outer_width_mm,
+      ihsData: ihs
+    });
+  }
+  blocks.push({
+    kind: 'assembly',
+    w: layout.envW,
+    h: layout.envH,
+    layout
+  });
+
+  const pxPerMm = 5.4;
+  const padX = 28;
+  const padTop = 36;
+  const padBottom = 46;
+  const gapMm = 12;
+
+  const slotWidthsMm = blocks.map((b) => Math.max(b.w, 34));
+  const totalMmW = slotWidthsMm.reduce((a, b) => a + b, 0) + gapMm * Math.max(0, blocks.length - 1);
+  const maxMmH = Math.max(...blocks.map((b) => b.h), 14);
+
+  const targetMaxW = 560;
+  const effectiveScale = Math.min(pxPerMm, (targetMaxW - padX * 2) / Math.max(totalMmW, 1));
+  const contentW = totalMmW * effectiveScale;
+  const svgW = Math.max(360, Math.round(contentW + padX * 2));
+  const svgH = Math.round(maxMmH * effectiveScale + padTop + padBottom);
+
+  const baselineY = padTop + maxMmH * effectiveScale;
+  const elements = [];
+
+  // Subtle 10mm reference grid
+  const gridStep = 10 * effectiveScale;
+  if (gridStep >= 14) {
+    for (let x = padX; x <= svgW - padX + 1; x += gridStep) {
+      elements.push(
+        `<line x1="${x.toFixed(1)}" y1="${padTop - 8}" x2="${x.toFixed(1)}" y2="${baselineY}" stroke="var(--svg-grid)" stroke-width="0.75" />`
+      );
+    }
+    for (let y = baselineY; y >= padTop - 8; y -= gridStep) {
+      elements.push(
+        `<line x1="${padX}" y1="${y.toFixed(1)}" x2="${svgW - padX}" y2="${y.toFixed(1)}" stroke="var(--svg-grid)" stroke-width="0.75" />`
+      );
+    }
+  }
+
+  let cursorX = Math.max(padX, (svgW - contentW) / 2);
+  for (let idx = 0; idx < blocks.length; idx++) {
+    const b = blocks[idx];
+    const slotW = slotWidthsMm[idx] * effectiveScale;
+    const rw = b.w * effectiveScale;
+    const rh = b.h * effectiveScale;
+    const x = cursorX + (slotW - rw) / 2;
+    const y = baselineY - rh;
+    const cx = cursorX + slotW / 2;
+    const cy = y + rh / 2;
+
+    if (b.kind === 'ihs') {
+      renderIhsShapeSvg(elements, b, x, y, rw, rh, cx, cy, baselineY, effectiveScale);
+    } else {
+      const m = b.layout;
+      // Outer assembly / substrate enclosure frame
+      const envStroke = m.isMeasuredEnv ? 'var(--svg-assembly-stroke)' : 'var(--svg-area-stroke)';
+      const envFill = m.isContiguous ? 'var(--svg-assembly-fill)' : 'none';
+      const envDash = m.isMeasuredEnv && m.isContiguous ? '' : 'stroke-dasharray="5 3"';
+      elements.push(
+        `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${rw.toFixed(1)}" height="${rh.toFixed(1)}" rx="3" fill="${envFill}" stroke="${envStroke}" stroke-width="${m.isMeasuredEnv ? '1.8' : '1.3'}" ${envDash} />`
+      );
+
+      // Internal individual tiles at real scale
+      for (const t of m.tiles) {
+        const tx = x + t.x * effectiveScale;
+        const ty = y + t.y * effectiveScale;
+        const tw = Math.max(2, t.w * effectiveScale);
+        const th = Math.max(2, t.h * effectiveScale);
+        if (t.isFiller) {
+          elements.push(
+            `<rect x="${tx.toFixed(1)}" y="${ty.toFixed(1)}" width="${tw.toFixed(1)}" height="${th.toFixed(1)}" rx="1" fill="var(--svg-filler-fill)" stroke="var(--svg-filler-stroke)" stroke-width="0.9" stroke-dasharray="2 2" />`
+          );
+        } else {
+          const fill = t.measured ? 'var(--svg-die-fill)' : 'var(--svg-area-fill)';
+          const stroke = t.measured ? 'var(--svg-die-stroke)' : 'var(--svg-area-stroke)';
+          const dash = t.measured ? '' : 'stroke-dasharray="3 2"';
+          elements.push(
+            `<rect x="${tx.toFixed(1)}" y="${ty.toFixed(1)}" width="${tw.toFixed(1)}" height="${th.toFixed(1)}" rx="1.2" fill="${fill}" stroke="${stroke}" stroke-width="1.2" ${dash} />`
+          );
+        }
+        if (t.label && tw >= 22 && th >= 11) {
+          const fontSize = tw >= 46 && th >= 18 ? 9.5 : 8;
+          const lbl = shortSvgLabel(t.label, Math.max(3, Math.floor(tw / 5.5)));
+          elements.push(
+            `<text x="${(tx + tw / 2).toFixed(1)}" y="${(ty + th / 2 + fontSize * 0.35).toFixed(1)}" text-anchor="middle" font-family="var(--mono)" font-size="${fontSize}" fill="${t.isFiller ? 'var(--text-muted)' : (t.measured ? 'var(--text)' : 'var(--text-secondary)')}">${esc(lbl)}</text>`
+          );
+        }
+      }
+
+      // Top title & bottom dimension
+      elements.push(
+        `<text x="${cx.toFixed(1)}" y="${(y - 8).toFixed(1)}" text-anchor="middle" font-size="10.5" font-weight="600" fill="${m.isMeasuredEnv ? 'var(--assembly-text)' : 'var(--text)'}">${esc(m.topTitle)}</text>`
+      );
+      elements.push(
+        `<text x="${cx.toFixed(1)}" y="${(baselineY + 16).toFixed(1)}" text-anchor="middle" font-family="var(--mono)" font-size="10.5" font-weight="${m.isMeasuredEnv ? '600' : '400'}" fill="${m.isMeasuredEnv ? 'var(--assembly-text)' : 'var(--text-secondary)'}">${esc(m.bottomDim)}</text>`
+      );
+    }
+
+    cursorX += slotW + gapMm * effectiveScale;
+  }
+
+  // Scale bar (10 mm)
+  const scaleLen = 10 * effectiveScale;
+  const sbY = svgH - 11;
+  elements.push(
+    `<line x1="${padX}" y1="${sbY}" x2="${(padX + scaleLen).toFixed(1)}" y2="${sbY}" stroke="var(--text-secondary)" stroke-width="1.5" />` +
+      `<line x1="${padX}" y1="${sbY - 3}" x2="${padX}" y2="${sbY + 3}" stroke="var(--text-secondary)" stroke-width="1.5" />` +
+      `<line x1="${(padX + scaleLen).toFixed(1)}" y1="${sbY - 3}" x2="${(padX + scaleLen).toFixed(1)}" y2="${sbY + 3}" stroke="var(--text-secondary)" stroke-width="1.5" />` +
+      `<text x="${(padX + scaleLen + 6).toFixed(1)}" y="${sbY + 3.5}" font-family="var(--mono)" font-size="10" fill="var(--text-muted)">10 mm 同比例尺</text>`
+  );
+
+  return `
+    <div class="diagram-box">
+      <div class="diagram-header">
+        <span class="diagram-header-title">
+          ${headerBadge}
+          <span>共 ${totalCount} 顆主動裸晶（${esc(dieSummaryParts.join(' + '))}）</span>
+        </span>
+        ${headerDimText ? `<span class="diagram-header-dim">${esc(headerDimText)}</span>` : ''}
+      </div>
+      <svg class="blueprint-svg" viewBox="0 0 ${svgW} ${svgH}" role="img" aria-label="多晶粒等比例排列與拼接尺寸示意圖">
+        ${elements.join('')}
+      </svg>
+      <div class="diagram-caption">
+        <span>${
+          layout.isContiguous
+            ? '綠框＝多晶粒緊密拼接外框；內部實線藍框＝實測子晶粒、虛線灰框＝僅面積／填充矽（示意排列）'
+            : '外虛線框＝多顆獨立裸晶於基板之排列範圍示意（晶粒間有實體間距）；詳細單顆尺寸見下方列表'
+        }</span>
+        <span class="mono">比例 1 mm ≈ ${effectiveScale.toFixed(1)} px</span>
+      </div>
+    </div>
+  `;
+}
+
 function renderDieBlueprintSvg(items, { ihs = null } = {}) {
   // items: [{ label, sublabel, length_mm, width_mm, area_mm2, isAreaOnly, count }]
   // Renders all shapes to the EXACT SAME mm scale for honest side-by-side comparison.
@@ -240,12 +904,11 @@ function renderDieBlueprintSvg(items, { ihs = null } = {}) {
   // Scale down only if total width exceeds 560px so everything stays sharp and proportional
   const targetMaxW = 560;
   const effectiveScale = Math.min(pxPerMm, (targetMaxW - padX * 2) / Math.max(totalMmW, 1));
-  const svgW = Math.max(320, Math.round(totalMmW * effectiveScale + padX * 2));
+  const contentW = totalMmW * effectiveScale;
+  const svgW = Math.max(320, Math.round(contentW + padX * 2));
   const svgH = Math.round(maxMmH * effectiveScale + padTop + padBottom);
 
-  const shortSvgLabel = (txt, max = 18) => (txt.length > max ? `${txt.slice(0, max - 1)}…` : txt);
-
-  let cursorX = padX;
+  let cursorX = Math.max(padX, (svgW - contentW) / 2);
   const baselineY = padTop + maxMmH * effectiveScale;
   const elements = [];
 
@@ -275,51 +938,13 @@ function renderDieBlueprintSvg(items, { ihs = null } = {}) {
     const cy = y + rh / 2;
 
     if (s.kind === 'ihs') {
-      const shapeType = s.ihsData.shape;
-      if (shapeType === 'notched_square') {
-        // Stylized accurate AM5 8-cutout IHS footprint
-        const n = rw * 0.14;
-        const c = rw * 0.27;
-        const pts = [
-          [x + c, y], [x + rw - c, y],
-          [x + rw - c, y + n], [x + rw - n, y + n], [x + rw - n, y + c], [x + rw, y + c],
-          [x + rw, y + rh - c], [x + rw - n, y + rh - c], [x + rw - n, y + rh - n], [x + rw - c, y + rh - n],
-          [x + rw - c, y + rh], [x + c, y + rh],
-          [x + c, y + rh - n], [x + n, y + rh - n], [x + n, y + rh - c], [x, y + rh - c],
-          [x, y + c], [x + n, y + c], [x + n, y + n], [x + c, y + n]
-        ]
-          .map((pt) => `${pt[0].toFixed(1)},${pt[1].toFixed(1)}`)
-          .join(' ');
-        elements.push(
-          `<polygon points="${pts}" fill="var(--svg-ihs-fill)" stroke="var(--svg-ihs-stroke)" stroke-width="1.5" />`
-        );
-        if (s.ihsData.contact_length_mm && s.ihsData.contact_width_mm) {
-          const cw = s.ihsData.contact_length_mm * effectiveScale;
-          const ch = s.ihsData.contact_width_mm * effectiveScale;
-          elements.push(
-            `<rect x="${(cx - cw / 2).toFixed(1)}" y="${(cy - ch / 2).toFixed(1)}" width="${cw.toFixed(1)}" height="${ch.toFixed(1)}" fill="none" stroke="var(--accent)" stroke-width="1" stroke-dasharray="3 2" />`
-          );
-        }
-      } else {
-        elements.push(
-          `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${rw.toFixed(1)}" height="${rh.toFixed(1)}" rx="3" fill="var(--svg-ihs-fill)" stroke="var(--svg-ihs-stroke)" stroke-width="1.5" />`
-        );
-      }
-
-      elements.push(
-        `<text x="${cx.toFixed(1)}" y="${(y - 7).toFixed(1)}" text-anchor="middle" font-size="10.5" font-weight="600" fill="var(--text-secondary)">${esc(shortSvgLabel(s.label))}</text>`
-      );
-      elements.push(
-        `<text x="${cx.toFixed(1)}" y="${(cy + 3).toFixed(1)}" text-anchor="middle" font-family="var(--mono)" font-size="10" fill="var(--text-secondary)">${fmtNum(s.w)}×${fmtNum(s.h)}</text>`
-      );
-      elements.push(
-        `<text x="${cx.toFixed(1)}" y="${(baselineY + 14).toFixed(1)}" text-anchor="middle" font-size="10" fill="var(--text-muted)">${esc(s.sublabel || '')}</text>`
-      );
+      renderIhsShapeSvg(elements, s, x, y, rw, rh, cx, cy, baselineY, effectiveScale);
     } else if (s.kind === 'measured') {
       elements.push(
         `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${rw.toFixed(1)}" height="${rh.toFixed(1)}" rx="1.5" fill="var(--svg-die-fill)" stroke="var(--svg-die-stroke)" stroke-width="1.5" />`
       );
-      const topLabel = shortSvgLabel(s.count > 1 ? `${s.label} ×${s.count}` : s.label);
+      const countPrefix = s.count > 1 ? `${s.count}× ` : '';
+      const topLabel = `${countPrefix}${shortSvgLabel(s.label, 18 - countPrefix.length)}`;
       elements.push(
         `<text x="${cx.toFixed(1)}" y="${(y - 7).toFixed(1)}" text-anchor="middle" font-size="10.5" font-weight="600" fill="var(--text)">${esc(topLabel)}</text>`
       );
@@ -335,7 +960,8 @@ function renderDieBlueprintSvg(items, { ihs = null } = {}) {
       elements.push(
         `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${rw.toFixed(1)}" height="${rh.toFixed(1)}" rx="1.5" fill="var(--svg-area-fill)" stroke="var(--svg-area-stroke)" stroke-width="1.3" stroke-dasharray="4 3" />`
       );
-      const topLabel = shortSvgLabel(s.count > 1 ? `${s.label} ×${s.count}` : s.label);
+      const countPrefix = s.count > 1 ? `${s.count}× ` : '';
+      const topLabel = `${countPrefix}${shortSvgLabel(s.label, 18 - countPrefix.length)}`;
       elements.push(
         `<text x="${cx.toFixed(1)}" y="${(y - 7).toFixed(1)}" text-anchor="middle" font-size="10.5" font-weight="600" fill="var(--text-secondary)">${esc(topLabel)}</text>`
       );
@@ -422,6 +1048,12 @@ function renderProductsView() {
           const prefix = isMixed
             ? `<span class="badge badge-mixed">${esc(STATUS_LABELS[cfg.status] || cfg.status)}</span>`
             : '';
+          const isMultiCfg = cfg.dies.length > 1 || cfg.dies.some((r) => r.count > 1);
+          const ad = cfg.assembly_dimensions;
+          const assemblyBanner =
+            isMultiCfg && ad?.length_mm && ad?.width_mm
+              ? `<div class="die-inline-item"><span class="badge badge-assembly">${ad.layout === 'contiguous' ? '整體拼接' : '多 Die 包絡'}</span> <span class="dim-text"><strong>${fmtNum(ad.length_mm)} × ${fmtNum(ad.width_mm)} mm</strong></span></div>`
+              : '';
           const parts = cfg.dies
             .map((ref) => {
               const die = DB.dies[ref.die_id];
@@ -436,7 +1068,7 @@ function renderProductsView() {
               `;
             })
             .join(' <span class="dim-muted">+</span> ');
-          return `<div class="die-inline-item">${prefix}${parts}</div>`;
+          return `${assemblyBanner}<div class="die-inline-item">${prefix}${parts}</div>`;
         })
         .join('');
 
@@ -455,10 +1087,14 @@ function renderProductsView() {
         pkgHtml = `<span class="cell-sub">${esc(pkg.socket)}（裸晶）</span>`;
       }
 
+      const firstCfg = p.die_configs[0];
+      const firstIsMulti = firstCfg.dies.length > 1 || firstCfg.dies.some((r) => r.count > 1);
       const statusHtml = isMixed
         ? `<span class="badge badge-mixed">混用 ${p.die_configs.length} 種 Die</span>`
-        : p.die_configs[0].dies.length > 1 || p.die_configs[0].dies[0].count > 1
-        ? `<span class="badge">多晶粒組合</span>`
+        : firstIsMulti
+        ? firstCfg.assembly_dimensions?.layout === 'contiguous'
+          ? `<span class="badge badge-assembly">緊密拼接多 Die</span>`
+          : `<span class="badge">多 Die 分散組合</span>`
         : `<span class="dim-muted">單一標準</span>`;
 
       return `
@@ -733,7 +1369,14 @@ function renderProductDetail(productId) {
   const pkg = DB.packages[p.package_id];
   const isMixed = p.die_configs.length > 1;
 
-  // Build blueprint items: if mixed-die, compare all variants side-by-side; otherwise show dies in config
+  const isSingleMultiTile =
+    !isMixed &&
+    (p.die_configs[0].dies.length > 1 || p.die_configs[0].dies.some((r) => r.count > 1));
+
+  // Build blueprint diagram:
+  // - Single-config multi-die / multi-tile -> 2D physical layout & combined assembly blueprint
+  // - Mixed-die -> side-by-side variant comparison
+  // - Monolithic single-die -> 1:1 die (+ IHS) blueprint
   const diagramItems = [];
   if (isMixed) {
     for (const cfg of p.die_configs) {
@@ -758,7 +1401,7 @@ function renderProductDetail(productId) {
         });
       }
     }
-  } else {
+  } else if (!isSingleMultiTile) {
     const cfg = p.die_configs[0];
     for (const ref of cfg.dies) {
       const die = DB.dies[ref.die_id];
@@ -784,6 +1427,36 @@ function renderProductDetail(productId) {
           contact_width_mm: pkg.ihs.contact_width_mm
         }
       : null;
+
+  const diagramHtml = isSingleMultiTile
+    ? renderMultiDieBlueprintSvg(p.die_configs[0], { ihs: ihsVisual })
+    : renderDieBlueprintSvg(diagramItems, { ihs: ihsVisual });
+
+  const singleAd = isSingleMultiTile ? p.die_configs[0].assembly_dimensions : null;
+  const assemblyCalloutSection =
+    isSingleMultiTile && !pkg?.has_ihs
+      ? `
+        <div class="detail-section">
+          <h3>${singleAd?.layout === 'contiguous' ? '整體拼接裸晶尺寸（散熱接觸面）' : '多 Die 裸晶封裝與散熱接觸說明'}</h3>
+          <div class="callout ${singleAd?.length_mm ? 'callout-assembly' : ''}">
+            ${
+              singleAd?.length_mm && singleAd?.width_mm
+                ? `<strong>${singleAd.layout === 'contiguous' ? '整體拼裝外框' : '裸晶包絡範圍'}：<span class="mono">${fmtNum(singleAd.length_mm)} × ${fmtNum(singleAd.width_mm)} mm</span></strong>${
+                    singleAd.area_mm2 ? `（面積約 <span class="mono">${fmtNum(singleAd.area_mm2, 1)} mm²</span>）` : ''
+                  }。`
+                : `<strong>多晶粒無頂蓋封裝</strong>（${
+                    singleAd?.layout === 'contiguous'
+                      ? '多顆晶粒緊密拼接形成平坦散熱接觸面'
+                      : '多顆獨立裸晶並排於基板上，彼此間有實體間距'
+                  }${
+                    singleAd?.area_mm2 ? `，總矽面積約 <span class="mono">${fmtNum(singleAd.area_mm2, 1)} mm²</span>` : ''
+                  }）。`
+            }
+            ${singleAd?.note ? `<div style="margin-top:4px;">${esc(singleAd.note)}</div>` : ''}
+          </div>
+        </div>
+      `
+      : '';
 
   const ihsSection = pkg?.has_ihs && pkg.ihs
     ? `
@@ -937,7 +1610,8 @@ function renderProductDetail(productId) {
         : ''
     }
 
-    ${renderDieBlueprintSvg(diagramItems, { ihs: ihsVisual })}
+    ${diagramHtml}
+    ${assemblyCalloutSection}
     ${ihsSection}
 
     <div class="detail-section">
