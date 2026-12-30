@@ -13,6 +13,34 @@ const PLATFORM_LABELS = {
   universal: '通用'
 };
 
+const PLATFORM_ORDER = {
+  desktop: 1,
+  mobile: 2,
+  handheld: 3,
+  tablet: 4,
+  workstation: 5,
+  server: 6,
+  universal: 7
+};
+
+const PRODUCT_SORT_DEFAULTS = {
+  name: 'asc',
+  platform: 'asc',
+  year: 'desc',
+  area: 'desc',
+  ihs: 'desc',
+  status: 'desc'
+};
+
+const DIE_SORT_DEFAULTS = {
+  name: 'asc',
+  process: 'asc',
+  year: 'desc',
+  lxw: 'desc',
+  area: 'desc',
+  shared: 'desc'
+};
+
 const CATEGORY_LABELS = {
   gpu: 'GPU',
   cpu: 'CPU',
@@ -1003,6 +1031,79 @@ function renderDieBlueprintSvg(items, { ihs = null } = {}) {
 
 /* ==================== View Renderers ==================== */
 
+function parseSortValue(val) {
+  const idx = val.lastIndexOf('_');
+  if (idx === -1) return { key: val, dir: 'asc' };
+  return { key: val.slice(0, idx), dir: val.slice(idx + 1) === 'asc' ? 'asc' : 'desc' };
+}
+
+function comparePositiveNum(aVal, bVal, dir) {
+  const aValid = aVal > 0;
+  const bValid = bVal > 0;
+  if (aValid !== bValid) return aValid ? -1 : 1; // Always keep missing/unknown values at bottom
+  if (!aValid && !bValid) return 0;
+  return dir === 'asc' ? aVal - bVal : bVal - aVal;
+}
+
+function getProductIhsArea(product) {
+  const pkg = DB.packages[product.package_id];
+  if (pkg?.has_ihs && pkg.ihs?.outer_length_mm && pkg.ihs?.outer_width_mm) {
+    return pkg.ihs.outer_length_mm * pkg.ihs.outer_width_mm;
+  }
+  return 0;
+}
+
+function getProductStatusRank(product) {
+  if (product.die_configs.length > 1) return 30 + product.die_configs.length;
+  const cfg = product.die_configs[0];
+  const isMulti = cfg.dies.length > 1 || cfg.dies.some((r) => r.count > 1);
+  if (!isMulti) return 0;
+  return cfg.assembly_dimensions?.layout === 'contiguous' ? 20 : 10;
+}
+
+function parseProcessNodeNm(nodeStr) {
+  if (!nodeStr) return 999;
+  const angstrom = nodeStr.match(/(\d+(?:\.\d+)?)\s*A\b/i);
+  if (angstrom) return Number(angstrom[1]) / 10;
+  const num = nodeStr.match(/(\d+(?:\.\d+)?)/);
+  return num ? Number(num[1]) : 999;
+}
+
+function updateSortHeaderIndicators(tableName, sortValue) {
+  const { key, dir } = parseSortValue(sortValue);
+  document.querySelectorAll(`th.sortable[data-sort-table="${tableName}"]`).forEach((th) => {
+    if (th.dataset.sortKey === key) {
+      th.setAttribute('aria-sort', dir === 'asc' ? 'ascending' : 'descending');
+    } else {
+      th.setAttribute('aria-sort', 'none');
+    }
+  });
+  const sel = tableName === 'products' ? $('#sort-products') : $('#sort-dies');
+  if (sel && sel.value !== sortValue && [...sel.options].some((o) => o.value === sortValue)) {
+    sel.value = sortValue;
+  }
+}
+
+function toggleTableSort(tableName, key) {
+  const isProducts = tableName === 'products';
+  const current = parseSortValue(isProducts ? state.pSort : state.dSort);
+  const defaults = isProducts ? PRODUCT_SORT_DEFAULTS : DIE_SORT_DEFAULTS;
+  const nextDir =
+    current.key === key
+      ? current.dir === 'asc'
+        ? 'desc'
+        : 'asc'
+      : defaults[key] || 'asc';
+  const nextVal = `${key}_${nextDir}`;
+  if (isProducts) {
+    state.pSort = nextVal;
+    renderProductsView();
+  } else {
+    state.dSort = nextVal;
+    renderDiesView();
+  }
+}
+
 function renderProductsView() {
   const tokens = tokenize(state.q);
   let rows = Object.values(DB.products).filter((p) => {
@@ -1014,22 +1115,44 @@ function renderProductsView() {
     return matchesTokens(productSearchCache.get(p.id) ?? '', tokens);
   });
 
+  const { key: sortKey, dir: sortDir } = parseSortValue(state.pSort);
+  const mul = sortDir === 'asc' ? 1 : -1;
+
   rows.sort((a, b) => {
-    switch (state.pSort) {
-      case 'year_asc':
-        return a.release_year - b.release_year || a.name.localeCompare(b.name);
-      case 'area_desc':
-        return getProductMaxArea(b) - getProductMaxArea(a) || b.release_year - a.release_year;
-      case 'area_asc':
-        return getProductMaxArea(a) - getProductMaxArea(b) || b.release_year - a.release_year;
-      case 'name_asc':
-        return a.name.localeCompare(b.name);
-      case 'year_desc':
+    let cmp = 0;
+    switch (sortKey) {
+      case 'name':
+        cmp = a.name.localeCompare(b.name) * mul;
+        break;
+      case 'platform':
+        cmp = ((PLATFORM_ORDER[a.platform] ?? 99) - (PLATFORM_ORDER[b.platform] ?? 99)) * mul;
+        break;
+      case 'area':
+        cmp = comparePositiveNum(getProductMaxArea(a), getProductMaxArea(b), sortDir);
+        break;
+      case 'ihs': {
+        const ia = getProductIhsArea(a);
+        const ib = getProductIhsArea(b);
+        cmp = (ia - ib) * mul;
+        if (cmp === 0) {
+          const sa = DB.packages[a.package_id]?.socket ?? '';
+          const sb = DB.packages[b.package_id]?.socket ?? '';
+          cmp = sa.localeCompare(sb) * mul;
+        }
+        break;
+      }
+      case 'status':
+        cmp = (getProductStatusRank(a) - getProductStatusRank(b)) * mul;
+        break;
+      case 'year':
       default:
-        return b.release_year - a.release_year || a.vendor.localeCompare(b.vendor) || a.name.localeCompare(b.name);
+        cmp = (a.release_year - b.release_year) * mul;
+        break;
     }
+    return cmp || b.release_year - a.release_year || a.vendor.localeCompare(b.vendor) || a.name.localeCompare(b.name);
   });
 
+  updateSortHeaderIndicators('products', state.pSort);
   $('#result-count').textContent = `顯示 ${rows.length} / ${DB.meta.stats.product_count} 款型號`;
   const tbody = $('#products-tbody');
 
@@ -1133,23 +1256,45 @@ function renderDiesView() {
   const sharedCount = (d) =>
     new Set((DB.indexes.products_by_die[d.id] ?? []).map((x) => x.product_id)).size;
   const dieArea = (d) => d.dimensions.area_mm2 ?? d.dimensions.measured_area_mm2 ?? 0;
+  const dieLxwArea = (d) =>
+    d.dimensions.length_mm && d.dimensions.width_mm
+      ? d.dimensions.length_mm * d.dimensions.width_mm
+      : 0;
+
+  const { key: sortKey, dir: sortDir } = parseSortValue(state.dSort);
+  const mul = sortDir === 'asc' ? 1 : -1;
 
   rows.sort((a, b) => {
-    switch (state.dSort) {
-      case 'area_desc':
-        return dieArea(b) - dieArea(a);
-      case 'area_asc':
-        return dieArea(a) - dieArea(b);
-      case 'year_desc':
-        return b.release_year - a.release_year || a.codename.localeCompare(b.codename);
-      case 'name_asc':
-        return a.codename.localeCompare(b.codename);
-      case 'shared_desc':
+    let cmp = 0;
+    switch (sortKey) {
+      case 'name':
+        cmp = a.codename.localeCompare(b.codename) * mul;
+        break;
+      case 'process': {
+        cmp = (parseProcessNodeNm(a.process.node) - parseProcessNodeNm(b.process.node)) * mul;
+        if (cmp === 0) {
+          cmp = `${a.process.foundry} ${a.process.node}`.localeCompare(`${b.process.foundry} ${b.process.node}`) * mul;
+        }
+        break;
+      }
+      case 'year':
+        cmp = (a.release_year - b.release_year) * mul;
+        break;
+      case 'lxw':
+        cmp = comparePositiveNum(dieLxwArea(a), dieLxwArea(b), sortDir);
+        break;
+      case 'area':
+        cmp = comparePositiveNum(dieArea(a), dieArea(b), sortDir);
+        break;
+      case 'shared':
       default:
-        return sharedCount(b) - sharedCount(a) || dieArea(b) - dieArea(a);
+        cmp = (sharedCount(a) - sharedCount(b)) * mul;
+        break;
     }
+    return cmp || dieArea(b) - dieArea(a) || a.codename.localeCompare(b.codename);
   });
 
+  updateSortHeaderIndicators('dies', state.dSort);
   $('#result-count').textContent = `顯示 ${rows.length} / ${DB.meta.stats.die_count} 顆矽晶粒`;
   const tbody = $('#dies-tbody');
 
@@ -2018,8 +2163,14 @@ function bindEvents() {
   $('#mixed-filter-category').addEventListener('change', (e) => { state.mCategory = e.target.value; renderMixedView(); $('#clear-filters').hidden = !hasActiveFilters(); });
   $('#mixed-filter-vendor').addEventListener('change', (e) => { state.mVendor = e.target.value; renderMixedView(); $('#clear-filters').hidden = !hasActiveFilters(); });
 
-  // Delegated click handler for opening products, dies, packages
+  // Delegated click handler for sortable headers + opening products, dies, packages
   document.addEventListener('click', (e) => {
+    const sortTh = e.target.closest('th.sortable[data-sort-table]');
+    if (sortTh) {
+      e.stopPropagation();
+      toggleTableSort(sortTh.dataset.sortTable, sortTh.dataset.sortKey);
+      return;
+    }
     const dieBtn = e.target.closest('[data-open-die]');
     if (dieBtn) {
       e.stopPropagation();

@@ -76,9 +76,16 @@
         <select id="sort-products" aria-label="排序方式">
           <option value="year_desc">年份：新 → 舊</option>
           <option value="year_asc">年份：舊 → 新</option>
+          <option value="name_asc">型號：A → Z</option>
+          <option value="name_desc">型號：Z → A</option>
+          <option value="platform_asc">平台：桌機 → 伺服器</option>
+          <option value="platform_desc">平台：伺服器 → 桌機</option>
           <option value="area_desc">裸晶面積：大 → 小</option>
           <option value="area_asc">裸晶面積：小 → 大</option>
-          <option value="name_asc">名稱：A → Z</option>
+          <option value="ihs_desc">頂蓋 IHS：大 → 裸晶</option>
+          <option value="ihs_asc">頂蓋 IHS：裸晶 → 大</option>
+          <option value="status_desc">狀態：混用／多 Die 優先</option>
+          <option value="status_asc">狀態：單一標準優先</option>
         </select>
         <label class="checkbox-label">
           <input id="filter-only-mixed" type="checkbox" />
@@ -109,10 +116,17 @@
         </select>
         <select id="sort-dies" aria-label="排序方式">
           <option value="shared_desc">共用型號數：多 → 少</option>
+          <option value="shared_asc">共用型號數：少 → 多</option>
           <option value="area_desc">面積：大 → 小</option>
           <option value="area_asc">面積：小 → 大</option>
+          <option value="lxw_desc">實測長寬：大 → 小</option>
+          <option value="lxw_asc">實測長寬：小 → 大</option>
           <option value="year_desc">年份：新 → 舊</option>
+          <option value="year_asc">年份：舊 → 新</option>
+          <option value="process_asc">製程：先進 → 成熟</option>
+          <option value="process_desc">製程：成熟 → 先進</option>
           <option value="name_asc">代號：A → Z</option>
+          <option value="name_desc">代號：Z → A</option>
         </select>
         <label class="checkbox-label">
           <input id="die-only-shared" type="checkbox" />
@@ -154,12 +168,24 @@
         <table class="data-table">
           <thead>
             <tr>
-              <th>型號 / 系列</th>
-              <th>平台</th>
-              <th>年份</th>
-              <th>使用 Die（實測長寬 / 面積）</th>
-              <th>頂蓋 IHS / 封裝</th>
-              <th>狀態</th>
+              <th class="sortable" data-sort-table="products" data-sort-key="name" aria-sort="none">
+                <button type="button" class="th-sort-btn"><span>型號 / 系列</span><span class="sort-indicator" aria-hidden="true"></span></button>
+              </th>
+              <th class="sortable" data-sort-table="products" data-sort-key="platform" aria-sort="none">
+                <button type="button" class="th-sort-btn"><span>平台</span><span class="sort-indicator" aria-hidden="true"></span></button>
+              </th>
+              <th class="sortable" data-sort-table="products" data-sort-key="year" aria-sort="descending">
+                <button type="button" class="th-sort-btn"><span>年份</span><span class="sort-indicator" aria-hidden="true"></span></button>
+              </th>
+              <th class="sortable" data-sort-table="products" data-sort-key="area" aria-sort="none">
+                <button type="button" class="th-sort-btn"><span>使用 Die（實測長寬 / 面積）</span><span class="sort-indicator" aria-hidden="true"></span></button>
+              </th>
+              <th class="sortable" data-sort-table="products" data-sort-key="ihs" aria-sort="none">
+                <button type="button" class="th-sort-btn"><span>頂蓋 IHS / 封裝</span><span class="sort-indicator" aria-hidden="true"></span></button>
+              </th>
+              <th class="sortable" data-sort-table="products" data-sort-key="status" aria-sort="none">
+                <button type="button" class="th-sort-btn"><span>狀態</span><span class="sort-indicator" aria-hidden="true"></span></button>
+              </th>
             </tr>
           </thead>
           <tbody id="products-tbody"></tbody>
@@ -173,12 +199,24 @@
         <table class="data-table">
           <thead>
             <tr>
-              <th>Die 代號 / 架構</th>
-              <th>製程</th>
-              <th>年份</th>
-              <th class="num">實測長 × 寬 (mm)</th>
-              <th class="num">面積 (mm²)</th>
-              <th class="num">共用型號</th>
+              <th class="sortable" data-sort-table="dies" data-sort-key="name" aria-sort="none">
+                <button type="button" class="th-sort-btn"><span>Die 代號 / 架構</span><span class="sort-indicator" aria-hidden="true"></span></button>
+              </th>
+              <th class="sortable" data-sort-table="dies" data-sort-key="process" aria-sort="none">
+                <button type="button" class="th-sort-btn"><span>製程</span><span class="sort-indicator" aria-hidden="true"></span></button>
+              </th>
+              <th class="sortable" data-sort-table="dies" data-sort-key="year" aria-sort="none">
+                <button type="button" class="th-sort-btn"><span>年份</span><span class="sort-indicator" aria-hidden="true"></span></button>
+              </th>
+              <th class="sortable num" data-sort-table="dies" data-sort-key="lxw" aria-sort="none">
+                <button type="button" class="th-sort-btn"><span>實測長 × 寬 (mm)</span><span class="sort-indicator" aria-hidden="true"></span></button>
+              </th>
+              <th class="sortable num" data-sort-table="dies" data-sort-key="area" aria-sort="none">
+                <button type="button" class="th-sort-btn"><span>面積 (mm²)</span><span class="sort-indicator" aria-hidden="true"></span></button>
+              </th>
+              <th class="sortable num" data-sort-table="dies" data-sort-key="shared" aria-sort="descending">
+                <button type="button" class="th-sort-btn"><span>共用型號</span><span class="sort-indicator" aria-hidden="true"></span></button>
+              </th>
               <th>代表型號預覽</th>
             </tr>
           </thead>
